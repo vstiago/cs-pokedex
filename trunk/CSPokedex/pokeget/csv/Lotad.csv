@@ -1,0 +1,68 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração ADV; Geração DP;
+ Lv.01; Astonish; Astonish;
+ Lv.03; Growl; Growl;
+ Lv.05;; Absorb;
+ Lv.07; Absorb; Nature Power;
+ Lv.11;; Mist;
+ Lv.13; Nature Power;;
+ Lv.15;; Natural Gift;
+ Lv.19;; Mega Drain;
+ Lv.21; Mist;;
+ Lv.27;; Zen Headbutt;
+ Lv.31; Rain Dance;;
+ Lv.35;; Rain Dance;
+ Lv.43; Mega Drain; Energy Ball;
+
+  Egg Moves 
+ Golpe; Geração ADV; Geração DP;
+ Flail; ✓; ✓;
+ Leech Seed; ✓; ✓;
+ Razor Leaf; ✓; ✓;
+ Sweet Scent; ✓; ✓;
+ Synthesis; ✓; ✓;
+ Tickle;; ✓;
+ Water Gun; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração ADV; Geração DP;
+ TM03; Water Pulse; Water Pulse;
+ TM06; Toxic; Toxic;
+ TM07; Hail; Hail;
+ TM09; Bullet Seed; Bullet Seed;
+ TM10; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day;
+ TM13; Ice Beam; Ice Beam;
+ TM14; Blizzard; Blizzard;
+ TM17; Protect; Protect;
+ TM18; Rain Dance; Rain Dance;
+ TM19; Giga Drain; Giga Drain;
+ TM21; Frustration; Frustration;
+ TM22; SolarBeam; SolarBeam;
+ TM27; Return; Return;
+ TM32; Double Team; Double Team;
+ TM42; Facade; Facade;
+ TM43; Secret Power; Secret Power;
+ TM44; Rest; Rest;
+ TM45; Attract; Attract;
+ TM46; Thief; Thief;
+ TM53;; Energy Ball;
+ TM58;; Endure;
+ TM70;; Flash;
+ TM75;; Swords Dance;
+ TM78;; Captivate;
+ TM82;; Sleep Talk;
+ TM83;; Natural Gift;
+ TM86;; Grass Knot;
+ TM87;; Swagger;
+ TM90;; Substitute;
+ HM03; Surf; Surf;
+ HM05; Flash;;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Double-Edge; Mimic; Substitute; Swords Dance
+Pokémon Emerald
+Body Slam; Double-Edge; Endure; Icy Wind; Mimic; Sleep Talk; Snore; Substitute; Swagger; Swords Dance
+Pokémon XD
+Body Slam; Double-Edge; Icy Wind; Mimic; Substitute; Swagger*

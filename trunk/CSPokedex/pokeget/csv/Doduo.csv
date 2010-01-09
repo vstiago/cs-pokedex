@@ -1,0 +1,83 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Peck; Growl*Peck; Growl*Peck; Growl*Peck;
+ Lv.05;;;; Quick Attack;
+ Lv.09;; Pursuit; Pursuit;;
+ Lv.10;;;; Rage;
+ Lv.13;; Fury Attack; Fury Attack;;
+ Lv.14;;;; Fury Attack;
+ Lv.19;;;; Pursuit;
+ Lv.20; Growl;;;;
+ Lv.21;; Tri Attack; Tri Attack;;
+ Lv.23;;;; Uproar;
+ Lv.24; Fury Attack;;;;
+ Lv.25;; Rage; Rage;;
+ Lv.28;;;; Acupressure;
+ Lv.30; Drill Peck;;;;
+ Lv.32;;;; Double Hit;
+ Lv.33;; Drill Peck; Uproar;;
+ Lv.36; Rage;;;;
+ Lv.37;; Agility; Drill Peck; Agility;
+ Lv.40; Tri Attack;;;;
+ Lv.41;;;; Drill Peck;
+ Lv.44; Agility;;;;
+ Lv.45;;; Agility;;
+ Lv.46;;;; Endeavor;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Brave Bird;;; ✓;
+ Endeavor;; ✓; ✓;
+ Faint Attack; ✓; ✓; ✓;
+ Flail; ✓; ✓; ✓;
+ Haze; ✓; ✓; ✓;
+ Mirror Move;;; ✓;
+ Quick Attack; ✓; ✓; ✓;
+ Supersonic; ✓; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ TM03;; Curse;;;
+ TM04; Whirlwind;;;;
+ TM06; Toxic; Toxic; Toxic; Toxic;
+ TM08; Body Slam;;;;
+ TM09; Take Down;;;;
+ TM10; Double-Edge; Hidden Power; Hidden Power; Hidden Power;
+ TM11;; Sunny Day; Sunny Day; Sunny Day;
+ TM13;; Snore;;;
+ TM17;; Protect; Protect; Protect;
+ TM20; Rage; Endure;;;
+ TM21;; Frustration; Frustration; Frustration;
+ TM27;; Return; Return; Return;
+ TM31; Mimic; Mud-Slap;;;
+ TM32; Double Team; Double Team; Double Team; Double Team;
+ TM33; Reflect;;;;
+ TM34; Bide; Swagger;;;
+ TM35;; Sleep Talk;;;
+ TM39;; Swift;;;
+ TM40; Skull Bash;; Aerial Ace; Aerial Ace;
+ TM42;;; Facade; Facade;
+ TM43; Sky Attack;; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest; Rest;
+ TM45;; Attract; Attract; Attract;
+ TM46;; Thief; Thief; Thief;
+ TM47;; Steel Wing; Steel Wing; Steel Wing;
+ TM49; Tri Attack;;;;
+ TM50; Substitute;;;;
+ TM51;;;; Roost;
+ TM58;;;; Endure;
+ TM78;;;; Captivate;
+ TM82;;;; Sleep Talk;
+ TM83;;;; Natural Gift;
+ TM87;;;; Swagger;
+ TM88;;;; Pluck;
+ TM90;;;; Substitute;
+ HM02; Fly; Fly; Fly; Fly;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Double-Edge; Mimic; Substitute
+Pokémon Emerald
+Body Slam; Double-Edge; Endure; Mimic; Mud-Slap; Sleep Talk; Snore; Substitute; Swagger; Swift
+Pokémon XD
+Body Slam; Double-Edge; Mimic; Sky Attack; Substitute; Swagger*

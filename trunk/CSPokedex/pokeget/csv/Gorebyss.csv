@@ -1,0 +1,62 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração ADV; Geração DP;
+ Lv.01; Whirlpool; Whirlpool;
+ Lv.06;; Confusion;
+ Lv.08; Confusion;;
+ Lv.10;; Agility;
+ Lv.15; Agility; Water Pulse;
+ Lv.19;; Amnesia;
+ Lv.22; Water Pulse;;
+ Lv.24;; Aqua Ring;
+ Lv.28;; Captivate;
+ Lv.29; Amnesia;;
+ Lv.33;; Baton Pass;
+ Lv.36; Psychic;;
+ Lv.37;; Dive;
+ Lv.42;; Psychic;
+ Lv.43; Baton Pass;;
+ Lv.46;; Aqua Tail;
+ Lv.50; Hydro Pump;;
+ Lv.51;; Hydro Pump;
+
+  TMs e HMs 
+ TM; Geração ADV; Geração DP;
+ TM03; Water Pulse; Water Pulse;
+ TM06; Toxic; Toxic;
+ TM07; Hail; Hail;
+ TM10; Hidden Power; Hidden Power;
+ TM13; Ice Beam; Ice Beam;
+ TM14; Blizzard; Blizzard;
+ TM15; Hyper Beam; Hyper Beam;
+ TM17; Protect; Protect;
+ TM18; Rain Dance; Rain Dance;
+ TM20; Safeguard; Safeguard;
+ TM21; Frustration; Frustration;
+ TM27; Return; Return;
+ TM29; Psychic; Psychic;
+ TM30; Shadow Ball; Shadow Ball;
+ TM32; Double Team; Double Team;
+ TM42; Facade; Facade;
+ TM43; Secret Power; Secret Power;
+ TM44; Rest; Rest;
+ TM45; Attract; Attract;
+ TM55;; Brine;
+ TM58;; Endure;
+ TM68;; Giga Impact;
+ TM77;; Psych Up;
+ TM78;; Captivate;
+ TM82;; Sleep Talk;
+ TM83;; Natural Gift;
+ TM87;; Swagger;
+ TM90;; Substitute;
+ HM03; Surf; Surf;
+ HM07; Waterfall; Waterfall;
+ HM08; Dive;;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Double-Edge; Mimic; Substitute
+Pokémon Emerald
+Body Slam; Double-Edge; Endure; Icy Wind; Mimic; Mud-Slap; Sleep Talk; Snore; Substitute; Swagger; Swift
+Pokémon XD
+Body Slam; Double-Edge; Icy Wind; Mimic; Substitute; Swagger*

@@ -1,0 +1,93 @@
+ Golpes que aprende Level-up
+ Nível; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Tackle*Growl; Tackle; Tackle; Tackle;
+ Lv.03;;;; Growl;
+ Lv.04;; Growl; Growl;;
+ Lv.07; Leech Seed; Leech Seed; Leech Seed; Leech Seed;
+ Lv.09;;;; Vine Whip;
+ Lv.10;; Vine Whip; Vine Whip;;
+ Lv.13; Vine Whip;;; PoisonPowder*Sleep Powder;
+ Lv.15;; PoisonPowder*Sleep Powder; PoisonPowder*Sleep Powder; Take Down;
+ Lv.19;;;; Razor Leaf;
+ Lv.20; PoisonPowder; Razor Leaf; Razor Leaf;;
+ Lv.21;;;; Sweet Scent;
+ Lv.25;; Sweet Scent; Sweet Scent; Growth;
+ Lv.27; Razor Leaf;;; Double-Edge;
+ Lv.31;;;; Worry Seed;
+ Lv.32;; Growth; Growth;;
+ Lv.33;;;; Synthesis;
+ Lv.34; Growth;;;;
+ Lv.37;;;; Seed Bomb;
+ Lv.39;; Synthesis; Synthesis;;
+ Lv.41; Sleep Powder;;;;
+ Lv.46;; SolarBeam; SolarBeam;;
+ Lv.48; SolarBeam;;;;
+
+ Egg Moves
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Amnesia;;; ✓;
+ Charm;; ✓; ✓;
+ Curse;; ✓; ✓;
+ GrassWhistle;; ✓; ✓;
+ Ingrain;;; ✓;
+ Leaf Storm;;; ✓;
+ Light Screen; ✓; ✓; ✓;
+ Magical Leaf;; ✓; ✓;
+ Nature Power;;; ✓;
+ Petal Dance; ✓; ✓; ✓;
+ Razor Wind; ✓;;;
+ Safeguard; ✓; ✓; ✓;
+ Skull Bash; ✓; ✓; ✓;
+
+ TMs e HMs
+ TM; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ TM02;; Headbutt;;;
+ TM03; Swords Dance; Curse;;;
+ TM06; Toxic; Toxic; Toxic; Toxic;
+ TM08; Body Slam;;;;
+ TM09; Take Down;; Bullet Seed; Bullet Seed;
+ TM10; Double-Edge; Hidden Power; Hidden Power; Hidden Power;
+ TM11;; Sunny Day; Sunny Day; Sunny Day;
+ TM12;; Sweet Scent;;;
+ TM13;; Snore;;;
+ TM17;; Protect; Protect; Protect;
+ TM19;; Giga Drain; Giga Drain; Giga Drain;
+ TM20; Rage; Endure;;;
+ TM21; Mega Drain; Frustration; Frustration; Frustration;
+ TM22; SolarBeam; SolarBeam; SolarBeam; SolarBeam;
+ TM27;; Return; Return; Return;
+ TM31; Mimic; Mud-Slap;;;
+ TM32; Double Team; Double Team; Double Team; Double Team;
+ TM33; Reflect;;;;
+ TM34; Bide; Swagger;;;
+ TM35;; Sleep Talk;;;
+ TM36;;; Sludge Bomb; Sludge Bomb;
+ TM40;; Defense Curl;;;
+ TM42;;; Facade; Facade;
+ TM43;;; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest; Rest;
+ TM45;; Attract; Attract; Attract;
+ TM49;; Fury Cutter;;;
+ TM50; Substitute;;;;
+ TM53;;;; Energy Ball;
+ TM58;;;; Endure;
+ TM70;;;; Flash;
+ TM75;;;; Swords Dance;
+ TM78;;;; Captivate;
+ TM82;;;; Sleep Talk;
+ TM83;;;; Natural Gift;
+ TM86;;;; Grass Knot;
+ TM87;;;; Swagger;
+ TM90;;;; Substitute;
+ HM01; Cut; Cut; Cut; Cut;
+ HM04;;; Strength; Strength;
+ HM05;; Flash; Flash;;
+ HM06;;; Rock Smash; Rock Smash;
+
+* Tutores
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Double-Edge; Mimic; Substitute; Swords Dance
+Pokémon Emerald
+Body Slam; Defense Curl; Double-Edge; Endure; Fury Cutter; Mimic; Mud-Slap; Sleep Talk; Snore; Substitute; Swagger; Swords Dance
+Pokémon XD
+Body Slam; Double-Edge; Mimic; Substitute; Swagger

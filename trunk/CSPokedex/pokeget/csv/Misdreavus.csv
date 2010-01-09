@@ -1,0 +1,98 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Growl*Psywave; Growl*Psywave; Growl*Psywave;
+ Lv.05;;; Spite;
+ Lv.06; Spite; Spite;;
+ Lv.10;;; Astonish;
+ Lv.11;; Astonish;;
+ Lv.12; Confuse Ray;;;
+ Lv.14;;; Confuse Ray;
+ Lv.17;; Confuse Ray;;
+ Lv.19; Mean Look;; Mean Look;
+ Lv.23;; Mean Look; Psybeam;
+ Lv.27; Psybeam;;;
+ Lv.28;;; Pain Split;
+ Lv.30;; Psybeam;;
+ Lv.32;;; Payback;
+ Lv.36; Pain Split;;;
+ Lv.37;; Pain Split; Shadow Ball;
+ Lv.41;;; Perish Song;
+ Lv.45;; Perish Song;;
+ Lv.46; Perish Song;; Grudge;
+ Lv.53;; Grudge;;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Curse;;; ✓;
+ Destiny Bond; ✓; ✓; ✓;
+ Imprison;; ✓; ✓;
+ Memento;;; ✓;
+ Ominous Wind;;; ✓;
+ Psych Up;; ✓; ✓;
+ Screech; ✓; ✓; ✓;
+ Shadow Sneak;;; ✓;
+ Spite;;; ✓;
+ Sucker Punch;;; ✓;
+
+  TMs e HMs 
+ TM; Geração GSC; Geração ADV; Geração DP;
+ TM02; Headbutt;;;
+ TM03; Curse;;;
+ TM04;; Calm Mind; Calm Mind;
+ TM06; Toxic; Toxic; Toxic;
+ TM07; Zap Cannon;;;
+ TM09; Psych Up;;;
+ TM10; Hidden Power; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day; Sunny Day;
+ TM12;; Taunt; Taunt;
+ TM13; Snore;;;
+ TM17; Protect; Protect; Protect;
+ TM18; Rain Dance; Rain Dance; Rain Dance;
+ TM20; Endure;;;
+ TM21; Frustration; Frustration; Frustration;
+ TM24;; Thunderbolt; Thunderbolt;
+ TM25; Thunder; Thunder; Thunder;
+ TM27; Return; Return; Return;
+ TM29; Psychic; Psychic; Psychic;
+ TM30; Shadow Ball; Shadow Ball; Shadow Ball;
+ TM32; Double Team; Double Team; Double Team;
+ TM34; Swagger; Shock Wave; Shock Wave;
+ TM35; Sleep Talk;;;
+ TM39; Swift;;;
+ TM40; Defense Curl; Aerial Ace; Aerial Ace;
+ TM41;; Torment; Torment;
+ TM42; Dream Eater; Facade; Facade;
+ TM43;; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest;
+ TM45; Attract; Attract; Attract;
+ TM46; Thief; Thief; Thief;
+ TM48;; Skill Swap; Skill Swap;
+ TM49;; Snatch; Snatch;
+ TM50; Nightmare;;;
+ TM57;;; Charge Beam;
+ TM58;;; Endure;
+ TM61;;; Will-O-Wisp;
+ TM63;;; Embargo;
+ TM66;;; Payback;
+ TM70;;; Flash;
+ TM73;;; Thunder Wave;
+ TM77;;; Psych Up;
+ TM78;;; Captivate;
+ TM79;;; Dark Pulse;
+ TM82;;; Sleep Talk;
+ TM83;;; Natural Gift;
+ TM85;;; Dream Eater;
+ TM87;;; Swagger;
+ TM90;;; Substitute;
+ TM92;;; Trick Room;
+ HM05; Flash; Flash;;
+
+  Tutores 
+Pokémon Crystal
+Thunderbolt
+Pokémon FireRed / Pokémon LeafGreen
+Double-Edge; Dream Eater; Mimic; Substitute; Thunder Wave
+Pokémon Emerald
+Defense Curl; Double-Edge; Dream Eater; Endure; Mimic; Psych Up; Sleep Talk; Snore; Substitute; Swagger; Swift; Thunder Wave
+Pokémon XD
+Double-Edge; Dream Eater; Mimic; Nightmare; Substitute; Swagger; Thunder Wave*

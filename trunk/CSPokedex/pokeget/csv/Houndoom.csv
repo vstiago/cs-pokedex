@@ -1,0 +1,86 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Leer*Ember; Leer*Ember*Howl; Leer*Ember*Smog*Howl*Thunder Fang;
+ Lv.04;;; Howl;
+ Lv.07; Roar; Howl;;
+ Lv.09;;; Smog;
+ Lv.13; Smog; Smog;;
+ Lv.14;;; Roar;
+ Lv.17;;; Bite;
+ Lv.19;; Roar;;
+ Lv.20; Bite;;;
+ Lv.22;;; Odor Sleuth;
+ Lv.27;; Bite;;
+ Lv.28;;; Beat Up;
+ Lv.30; Faint Attack;;;
+ Lv.32;;; Fire Fang;
+ Lv.35;; Odor Sleuth;;
+ Lv.38;;; Faint Attack;
+ Lv.41; Flamethrower;;;
+ Lv.43;; Faint Attack;;
+ Lv.44;;; Embargo;
+ Lv.48;;; Flamethrower;
+ Lv.51;; Flamethrower;;
+ Lv.52; Crunch;;;
+ Lv.54;;; Crunch;
+ Lv.59;; Crunch;;
+ Lv.60;;; Nasty Plot;
+
+  TMs e HMs 
+ TM; Geração GSC; Geração ADV; Geração DP;
+ TM02; Headbutt;;;
+ TM03; Curse;;;
+ TM05; Roar; Roar; Roar;
+ TM06; Toxic; Toxic; Toxic;
+ TM08; Rock Smash;;;
+ TM10; Hidden Power; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day; Sunny Day;
+ TM12;; Taunt; Taunt;
+ TM13; Snore;;;
+ TM15; Hyper Beam; Hyper Beam; Hyper Beam;
+ TM17; Protect; Protect; Protect;
+ TM20; Endure;;;
+ TM21; Frustration; Frustration; Frustration;
+ TM22; SolarBeam; SolarBeam; SolarBeam;
+ TM23; Iron Tail; Iron Tail; Iron Tail;
+ TM27; Return; Return; Return;
+ TM30; Shadow Ball; Shadow Ball; Shadow Ball;
+ TM31; Mud-Slap;;;
+ TM32; Double Team; Double Team; Double Team;
+ TM34; Swagger;;;
+ TM35; Sleep Talk; Flamethrower; Flamethrower;
+ TM36; Sludge Bomb; Sludge Bomb; Sludge Bomb;
+ TM38; Fire Blast; Fire Blast; Fire Blast;
+ TM39; Swift;;;
+ TM41;; Torment; Torment;
+ TM42; Dream Eater; Facade; Facade;
+ TM43; Detect; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest;
+ TM45; Attract; Attract; Attract;
+ TM46; Thief; Thief; Thief;
+ TM49;; Snatch; Snatch;
+ TM50; Nightmare; Overheat; Overheat;
+ TM58;;; Endure;
+ TM61;;; Will-O-Wisp;
+ TM63;;; Embargo;
+ TM66;;; Payback;
+ TM68;;; Giga Impact;
+ TM78;;; Captivate;
+ TM79;;; Dark Pulse;
+ TM82;;; Sleep Talk;
+ TM83;;; Natural Gift;
+ TM85;;; Dream Eater;
+ TM87;;; Swagger;
+ TM90;;; Substitute;
+ HM04; Strength; Strength; Strength;
+ HM06;; Rock Smash; Rock Smash;
+
+  Tutores 
+Pokémon Crystal
+Flamethrower
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Counter; Double-Edge; Dream Eater; Mimic; Substitute
+Pokémon Emerald
+Body Slam; Counter; Double-Edge; Dream Eater; Endure; Mimic; Mud-Slap; Sleep Talk; Snore; Substitute; Swagger; Swift
+Pokémon XD
+Body Slam; Double-Edge; Dream Eater; Mimic; Nightmare; Substitute; Swagger*

@@ -1,0 +1,71 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração ADV; Geração DP;
+ Lv.01; Tackle; Tackle;
+ Lv.07; Harden; Harden;
+ Lv.13; Rock Throw; Rock Throw;
+ Lv.16; Block;;
+ Lv.19;; Block;
+ Lv.22; Thunder Wave;;
+ Lv.25;; Thunder Wave;
+ Lv.28; Rock Slide;;
+ Lv.31; Sandstorm; Rock Slide;
+ Lv.37; Rest; Sandstorm;
+ Lv.43; Zap Cannon; Rest;
+ Lv.46; Lock-On;;
+ Lv.49;; Discharge;
+ Lv.55;; Stone Edge;
+ Lv.61;; Zap Cannon;
+ Lv.67;; Lock-On;
+ Lv.73;; Earth Power;
+
+  Egg Moves 
+ Golpe; Geração ADV; Geração DP;
+ Block;; ✓;
+ Double-Edge;; ✓;
+ Explosion; ✓; ✓;
+ Magnitude; ✓; ✓;
+ Rollout; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração ADV; Geração DP;
+ TM06; Toxic; Toxic;
+ TM10; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day;
+ TM12; Taunt; Taunt;
+ TM17; Protect; Protect;
+ TM21; Frustration; Frustration;
+ TM24; Thunderbolt; Thunderbolt;
+ TM25; Thunder; Thunder;
+ TM26; Earthquake; Earthquake;
+ TM27; Return; Return;
+ TM32; Double Team; Double Team;
+ TM34; Shock Wave; Shock Wave;
+ TM37; Sandstorm; Sandstorm;
+ TM39; Rock Tomb; Rock Tomb;
+ TM41; Torment; Torment;
+ TM42; Facade; Facade;
+ TM43; Secret Power; Secret Power;
+ TM44; Rest; Rest;
+ TM45; Attract; Attract;
+ TM58;; Endure;
+ TM64;; Explosion;
+ TM69;; Rock Polish;
+ TM71;; Stone Edge;
+ TM73;; Thunder Wave;
+ TM76;; Stealth Rock;
+ TM78;; Captivate;
+ TM80;; Rock Slide;
+ TM82;; Sleep Talk;
+ TM83;; Natural Gift;
+ TM87;; Swagger;
+ TM90;; Substitute;
+ HM04; Strength; Strength;
+ HM06; Rock Smash; Rock Smash;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Double-Edge; Explosion; Mimic; Rock Slide; Substitute; Thunder Wave
+Pokémon Emerald
+Body Slam; Defense Curl; Double-Edge; DynamicPunch; Endure; Explosion; Fire Punch; Ice Punch; Mimic; Mud-Slap; Rock Slide; Rollout; Sleep Talk; Snore; Substitute; Swagger; Thunder Wave; ThunderPunch
+Pokémon XD
+Body Slam; Double-Edge; Mimic; Selfdestruct; Substitute; Swagger; Thunder Wave*

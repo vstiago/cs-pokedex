@@ -1,0 +1,89 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Tackle*Leer; Tackle*Leer; Horn Attack*Tackle*Leer*Endure*Night Slash;
+ Lv.06; Horn Attack; Horn Attack;;
+ Lv.07;;; Fury Attack;
+ Lv.11;; Endure;;
+ Lv.12; Endure;;;
+ Lv.13;;; Aerial Ace;
+ Lv.17;; Fury Attack;;
+ Lv.19; Fury Attack;; Brick Break;
+ Lv.23;; Brick Break;;
+ Lv.25;;; Counter;
+ Lv.27; Counter;;;
+ Lv.30;; Counter;;
+ Lv.31;;; Take Down;
+ Lv.35; Take Down;;;
+ Lv.37;; Take Down; Close Combat;
+ Lv.43;;; Reversal;
+ Lv.44; Reversal;;;
+ Lv.45;; Reversal;;
+ Lv.49;;; Feint;
+ Lv.53;; Megahorn;;
+ Lv.54; Megahorn;;;
+ Lv.55;;; Megahorn;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Bide; ✓; ✓; ✓;
+ Double-Edge;;; ✓;
+ False Swipe;; ✓; ✓;
+ Flail; ✓; ✓; ✓;
+ Harden; ✓; ✓; ✓;
+ Pursuit;;; ✓;
+ Revenge;;; ✓;
+
+  TMs e HMs 
+ TM; Geração GSC; Geração ADV; Geração DP;
+ TM01;; Focus Punch; Focus Punch;
+ TM02; Headbutt;;;
+ TM03; Curse;;;
+ TM06; Toxic; Toxic; Toxic;
+ TM08; Rock Smash; Bulk Up; Bulk Up;
+ TM10; Hidden Power; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day; Sunny Day;
+ TM13; Snore;;;
+ TM15;; Hyper Beam; Hyper Beam;
+ TM17; Protect; Protect; Protect;
+ TM18;; Rain Dance; Rain Dance;
+ TM20; Endure;;;
+ TM21; Frustration; Frustration; Frustration;
+ TM26; Earthquake; Earthquake; Earthquake;
+ TM27; Return; Return; Return;
+ TM28;; Dig; Dig;
+ TM31;; Brick Break; Brick Break;
+ TM32; Double Team; Double Team; Double Team;
+ TM34; Swagger;;;
+ TM35; Sleep Talk;;;
+ TM39;; Rock Tomb; Rock Tomb;
+ TM40;;; Aerial Ace;
+ TM42;; Facade; Facade;
+ TM43; Detect; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest;
+ TM45; Attract; Attract; Attract;
+ TM46; Thief; Thief; Thief;
+ TM49; Fury Cutter;;;
+ TM52;;; Focus Blast;
+ TM56;;; Fling;
+ TM58;;; Endure;
+ TM65;;; Shadow Claw;
+ TM68;;; Giga Impact;
+ TM71;;; Stone Edge;
+ TM75;;; Swords Dance;
+ TM78;;; Captivate;
+ TM80;;; Rock Slide;
+ TM82;;; Sleep Talk;
+ TM83;;; Natural Gift;
+ TM87;;; Swagger;
+ TM90;;; Substitute;
+ HM01; Cut; Cut; Cut;
+ HM04; Strength; Strength; Strength;
+ HM06;; Rock Smash; Rock Smash;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Counter; Double-Edge; Mimic; Rock Slide; Seismic Toss; Substitute; Swords Dance
+Pokémon Emerald
+Body Slam; Counter; Double-Edge; Endure; Fury Cutter; Mimic; Rock Slide; Seismic Toss; Sleep Talk; Snore; Substitute; Swagger; Swords Dance
+Pokémon XD
+Body Slam; Double-Edge; Mimic; Seismic Toss; Substitute; Swagger*

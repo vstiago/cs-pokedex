@@ -1,0 +1,72 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração ADV; Geração DP;
+ Lv.01; Growl; Growl;
+ Lv.03;; Thunder Wave;
+ Lv.04; Thunder Wave;;
+ Lv.07;; Quick Attack;
+ Lv.10; Quick Attack; Helping Hand;
+ Lv.13; Helping Hand;;
+ Lv.15;; Spark;
+ Lv.17;; Encore;
+ Lv.19; Spark;;
+ Lv.21;; Fake Tears;
+ Lv.22; Encore;;
+ Lv.24;; Copycat;
+ Lv.28; Fake Tears;;
+ Lv.29;; Swift;
+ Lv.31; Charge; Fake Tears;
+ Lv.35;; Charge;
+ Lv.37; Thunder;;
+ Lv.38;; Thunder;
+ Lv.40; Baton Pass;;
+ Lv.42;; Baton Pass;
+ Lv.44;; Agility;
+ Lv.47; Agility;;
+ Lv.48;; Last Resort;
+ Lv.51;; Nasty Plot;
+
+  Egg Moves 
+ Golpe; Geração ADV; Geração DP;
+ Sing;; ✓;
+ Substitute; ✓; ✓;
+ Sweet Kiss;; ✓;
+ Wish; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração ADV; Geração DP;
+ TM06; Toxic; Toxic;
+ TM10; Hidden Power; Hidden Power;
+ TM16; Light Screen; Light Screen;
+ TM17; Protect; Protect;
+ TM18; Rain Dance; Rain Dance;
+ TM21; Frustration; Frustration;
+ TM23; Iron Tail; Iron Tail;
+ TM24; Thunderbolt; Thunderbolt;
+ TM25; Thunder; Thunder;
+ TM27; Return; Return;
+ TM32; Double Team; Double Team;
+ TM34; Shock Wave; Shock Wave;
+ TM42; Facade; Facade;
+ TM43; Secret Power; Secret Power;
+ TM44; Rest; Rest;
+ TM45; Attract; Attract;
+ TM56;; Fling;
+ TM57;; Charge Beam;
+ TM58;; Endure;
+ TM70;; Flash;
+ TM73;; Thunder Wave;
+ TM78;; Captivate;
+ TM82;; Sleep Talk;
+ TM83;; Natural Gift;
+ TM86;; Grass Knot;
+ TM87;; Swagger;
+ TM90;; Substitute;
+ HM05; Flash;;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Counter; Double-Edge; Mega Kick; Mega Punch; Metronome; Mimic; Seismic Toss; Substitute; Thunder Wave
+Pokémon Emerald
+Body Slam; Counter; Defense Curl; Double-Edge; DynamicPunch; Endure; Ice Punch; Mega Kick; Mega Punch; Metronome; Mimic; Mud-Slap; Rollout; Seismic Toss; Sleep Talk; Snore; Substitute; Swagger; Swift; Thunder Wave
+Pokémon XD
+Body Slam; Double-Edge; Mimic; Seismic Toss; Substitute; Swagger; Thunder Wave*

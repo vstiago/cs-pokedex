@@ -1,0 +1,87 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração RBY; Geração GSC; Geração ADV; Geração ADV; Geração DP;
+ Ru/Sa/Em; Fire/Leaf;
+ Lv.01; Bite*Screech*Leech Life; Supersonic*Screech*Leech Life; Supersonic*Screech*Leech Life*Astonish; SupersonicScreechLeech LifeAstonish; Supersonic*Screech*Leech Life*Astonish;
+ Lv.05;;;;; Supersonic;
+ Lv.06;; Supersonic; Supersonic; Astonish;;
+ Lv.09;;;;; Astonish;
+ Lv.10; Supersonic;;;;;
+ Lv.11;;; Astonish; Supersonic;;
+ Lv.12;; Bite;;;;
+ Lv.13;;;;; Bite;
+ Lv.15; Bite;;;;;
+ Lv.16;;; Bite; Bite;;
+ Lv.17;;;;; Wing Attack;
+ Lv.19;; Confuse Ray;;;;
+ Lv.21; Confuse Ray;; Wing Attack; Wing Attack; Confuse Ray;
+ Lv.27;;;;; Air Cutter;
+ Lv.28;;; Confuse Ray; Confuse Ray;;
+ Lv.30;; Wing Attack;;;;
+ Lv.32; Wing Attack;;;;;
+ Lv.33;;;;; Mean Look;
+ Lv.35;;; Air Cutter; Air Cutter;;
+ Lv.39;;;;; Poison Fang;
+ Lv.42;; Mean Look; Mean Look; Mean Look;;
+ Lv.43; Haze;;;;;
+ Lv.45;;;;; Haze;
+ Lv.49;;; Poison Fang; Poison Fang;;
+ Lv.51;;;;; Air Slash;
+ Lv.55;; Haze;;;;
+ Lv.56;;; Haze; Haze;;
+
+  TMs e HMs 
+ TM; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ TM02; Razor Wind;;;;
+ TM03;; Curse;;;
+ TM04; Whirlwind;;;;
+ TM06; Toxic; Toxic; Toxic; Toxic;
+ TM09; Take Down;;;;
+ TM10; Double-Edge; Hidden Power; Hidden Power; Hidden Power;
+ TM11;; Sunny Day; Sunny Day; Sunny Day;
+ TM12;;; Taunt; Taunt;
+ TM13;; Snore;;;
+ TM15; Hyper Beam; Hyper Beam; Hyper Beam; Hyper Beam;
+ TM17;; Protect; Protect; Protect;
+ TM18;;; Rain Dance; Rain Dance;
+ TM19;; Giga Drain; Giga Drain; Giga Drain;
+ TM20; Rage; Endure;;;
+ TM21; Mega Drain; Frustration; Frustration; Frustration;
+ TM27;; Return; Return; Return;
+ TM30;;; Shadow Ball; Shadow Ball;
+ TM31; Mimic;;;;
+ TM32; Double Team; Double Team; Double Team; Double Team;
+ TM34; Bide; Swagger;;;
+ TM35;; Sleep Talk;;;
+ TM36;;; Sludge Bomb; Sludge Bomb;
+ TM39; Swift; Swift;;;
+ TM40;;; Aerial Ace; Aerial Ace;
+ TM41;;; Torment; Torment;
+ TM42;;; Facade; Facade;
+ TM43;; Detect; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest; Rest;
+ TM45;; Attract; Attract; Attract;
+ TM46;; Thief; Thief; Thief;
+ TM47;; Steel Wing; Steel Wing; Steel Wing;
+ TM49;;; Snatch; Snatch;
+ TM50; Substitute;;;;
+ TM51;;;; Roost;
+ TM58;;;; Endure;
+ TM66;;;; Payback;
+ TM68;;;; Giga Impact;
+ TM78;;;; Captivate;
+ TM82;;;; Sleep Talk;
+ TM83;;;; Natural Gift;
+ TM87;;;; Swagger;
+ TM88;;;; Pluck;
+ TM89;;;; U-turn;
+ TM90;;;; Substitute;
+ HM02;;;; Fly;
+ HM05;;;; Defog;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Double-Edge; Mimic; Substitute
+Pokémon Emerald
+Double-Edge; Endure; Mimic; Sleep Talk; Snore; Substitute; Swagger; Swift
+Pokémon XD
+Double-Edge; Mimic; Substitute; Swagger*

@@ -1,0 +1,95 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração RBY; Geração GSC; Geração ADV; Geração ADV; Geração DP;
+ Ru/Sa/Em; Fire/Leaf;
+ Lv.01; Tackle*Withdraw; Tackle*Withdraw; Tackle*Withdraw; TackleWithdraw; Tackle;
+ Lv.04;;;;; Withdraw;
+ Lv.08;;;; Icicle Spear; Supersonic;
+ Lv.09;; Supersonic; Supersonic;;;
+ Lv.13;;;;; Icicle Spear;
+ Lv.15;;;; Supersonic;;
+ Lv.16;;;;; Protect;
+ Lv.17;; Aurora Beam; Aurora Beam;;;
+ Lv.18; Supersonic;;;;;
+ Lv.20;;;;; Leer;
+ Lv.22;;;; Aurora Beam;;
+ Lv.23; Clamp;;;;;
+ Lv.25;; Protect; Protect;; Clamp;
+ Lv.28;;;;; Ice Shard;
+ Lv.29;;;; Protect;;
+ Lv.30; Aurora Beam;;;;;
+ Lv.32;;;;; Aurora Beam;
+ Lv.33;; Leer; Leer;;;
+ Lv.36;;;; Leer;;
+ Lv.37;;;;; Whirlpool;
+ Lv.39; Leer;;;;;
+ Lv.40;;;;; Iron Defense;
+ Lv.41;; Clamp; Clamp;;;
+ Lv.43;;;; Clamp;;
+ Lv.44;;;;; Brine;
+ Lv.49;; Ice Beam; Ice Beam;; Ice Beam;
+ Lv.50; Ice Beam;;; Ice Beam;;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Barrier; ✓; ✓; ✓;
+ BubbleBeam; ✓; ✓; ✓;
+ Icicle Spear;; ✓; ✓;
+ Mud Shot;;; ✓;
+ Rapid Spin; ✓; ✓; ✓;
+ Screech; ✓; ✓; ✓;
+ Take Down; ✓; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ TM03;; Curse; Water Pulse; Water Pulse;
+ TM06; Toxic; Toxic; Toxic; Toxic;
+ TM07;;; Hail; Hail;
+ TM09; Take Down;;;;
+ TM10; Double-Edge; Hidden Power; Hidden Power; Hidden Power;
+ TM11; BubbleBeam;;;;
+ TM12; Water Gun;;;;
+ TM13; Ice Beam; Snore; Ice Beam; Ice Beam;
+ TM14; Blizzard; Blizzard; Blizzard; Blizzard;
+ TM16;; Icy Wind;;;
+ TM17;; Protect; Protect; Protect;
+ TM18;; Rain Dance; Rain Dance; Rain Dance;
+ TM20; Rage; Endure;;;
+ TM21;; Frustration; Frustration; Frustration;
+ TM27;; Return; Return; Return;
+ TM30; Teleport;;;;
+ TM31; Mimic;;;;
+ TM32; Double Team; Double Team; Double Team; Double Team;
+ TM33; Reflect;;;;
+ TM34; Bide; Swagger;;;
+ TM35;; Sleep Talk;;;
+ TM36; Selfdestruct;;;;
+ TM39; Swift; Swift;;;
+ TM42;;; Facade; Facade;
+ TM43;;; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest; Rest;
+ TM45;; Attract; Attract; Attract;
+ TM47; Explosion;;;;
+ TM49; Tri Attack;;;;
+ TM50; Substitute;;;;
+ TM55;;;; Brine;
+ TM58;;;; Endure;
+ TM64;;;; Explosion;
+ TM66;;;; Payback;
+ TM78;;;; Captivate;
+ TM82;;;; Sleep Talk;
+ TM83;;;; Natural Gift;
+ TM87;;;; Swagger;
+ TM90;;;; Substitute;
+ HM03; Surf; Surf; Surf; Surf;
+ HM06;; Whirlpool;;;
+ HM08;;; Dive;;
+
+  Tutores 
+Pokémon Crystal
+Ice Beam
+Pokémon FireRed / Pokémon LeafGreen
+Double-Edge; Explosion; Mimic; Substitute
+Pokémon Emerald
+Double-Edge; Endure; Explosion; Icy Wind; Mimic; Sleep Talk; Snore; Substitute; Swagger; Swift
+Pokémon XD
+Double-Edge; Icy Wind; Mimic; Selfdestruct; Substitute; Swagger*

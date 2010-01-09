@@ -1,0 +1,86 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Tackle*Growl; Tackle*Growl; Tackle*Growl;
+ Lv.05;;; Foresight;
+ Lv.06; Foresight; Foresight;;
+ Lv.09;;; Hypnosis;
+ Lv.11; Peck; Peck;;
+ Lv.13;;; Peck;
+ Lv.16; Hypnosis; Hypnosis;;
+ Lv.17;;; Reflect;
+ Lv.21;;; Confusion;
+ Lv.22; Reflect; Reflect;;
+ Lv.25;;; Take Down;
+ Lv.28; Take Down; Take Down;;
+ Lv.29;;; Air Slash;
+ Lv.33;;; Zen Headbutt;
+ Lv.34; Confusion; Confusion;;
+ Lv.37;;; Extrasensory;
+ Lv.41;;; Psycho Shift;
+ Lv.45;;; Roost;
+ Lv.48; Dream Eater; Dream Eater;;
+ Lv.49;;; Dream Eater;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração GSC; Geração ADV; Geração DP;
+ Gold/Silver; Crystal;
+ Agility;;;; ✓;
+ Faint Attack; ✓; ✓; ✓; ✓;
+ FeatherDance;;; ✓; ✓;
+ Mirror Move; ✓; ✓; ✓; ✓;
+ Night Shade;;;; ✓;
+ Sky Attack;; ✓; ✓; ✓;
+ Supersonic; ✓; ✓; ✓; ✓;
+ Whirlwind; ✓; ✓; ✓; ✓;
+ Wing Attack; ✓; ✓; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração GSC; Geração ADV; Geração DP;
+ TM03; Curse;;;
+ TM06; Toxic; Toxic; Toxic;
+ TM10; Hidden Power; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day; Sunny Day;
+ TM13; Snore;;;
+ TM17; Protect; Protect; Protect;
+ TM18;; Rain Dance; Rain Dance;
+ TM20; Endure;;;
+ TM21; Frustration; Frustration; Frustration;
+ TM27; Return; Return; Return;
+ TM29;; Psychic; Psychic;
+ TM30;; Shadow Ball; Shadow Ball;
+ TM31; Mud-Slap;;;
+ TM32; Double Team; Double Team; Double Team;
+ TM33;; Reflect; Reflect;
+ TM34; Swagger;;;
+ TM35; Sleep Talk;;;
+ TM39; Swift;;;
+ TM40;; Aerial Ace; Aerial Ace;
+ TM42; Dream Eater; Facade; Facade;
+ TM43; Detect; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest;
+ TM45; Attract; Attract; Attract;
+ TM46; Thief; Thief; Thief;
+ TM47; Steel Wing; Steel Wing; Steel Wing;
+ TM50; Nightmare;;;
+ TM51;;; Roost;
+ TM58;;; Endure;
+ TM62;;; Silver Wind;
+ TM67;;; Recycle;
+ TM77;;; Psych Up;
+ TM78;;; Captivate;
+ TM82;;; Sleep Talk;
+ TM83;;; Natural Gift;
+ TM85;;; Dream Eater;
+ TM87;;; Swagger;
+ TM88;;; Pluck;
+ TM90;;; Substitute;
+ HM02; Fly; Fly; Fly;
+ HM05; Flash; Flash; Defog;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Double-Edge; Dream Eater; Mimic; Substitute
+Pokémon Emerald
+Double-Edge; Dream Eater; Endure; Mimic; Mud-Slap; Sleep Talk; Snore; Substitute; Swagger; Swift
+Pokémon XD
+Double-Edge; Dream Eater; Mimic; Nightmare; Sky Attack; Substitute; Swagger*

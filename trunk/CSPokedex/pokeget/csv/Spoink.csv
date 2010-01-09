@@ -1,0 +1,82 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração ADV; Geração DP;
+ Lv.01; Splash; Splash;
+ Lv.07; Psywave; Psywave;
+ Lv.10; Odor Sleuth; Odor Sleuth;
+ Lv.14;; Psybeam;
+ Lv.15;; Psych Up;
+ Lv.16; Psybeam;;
+ Lv.18;; Confuse Ray;
+ Lv.19; Psych Up;;
+ Lv.21;; Magic Coat;
+ Lv.25; Confuse Ray;;
+ Lv.26;; Zen Headbutt;
+ Lv.28; Magic Coat;;
+ Lv.29;; Rest*Snore;
+ Lv.34; Psychic; Payback;
+ Lv.37; Rest*Snore;;
+ Lv.41;; Psychic;
+ Lv.43; Bounce;;
+ Lv.46;; Power Gem;
+ Lv.48;; Bounce;
+
+  Egg Moves 
+ Golpe; Geração ADV; Geração DP;
+ Amnesia;; ✓;
+ Extrasensory; ✓; ✓;
+ Future Sight; ✓; ✓;
+ Mirror Coat;; ✓;
+ Substitute; ✓; ✓;
+ Trick; ✓; ✓;
+ Zen Headbutt;; ✓;
+
+  TMs e HMs 
+ TM; Geração ADV; Geração DP;
+ TM04; Calm Mind; Calm Mind;
+ TM06; Toxic; Toxic;
+ TM10; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day;
+ TM12; Taunt; Taunt;
+ TM16; Light Screen; Light Screen;
+ TM17; Protect; Protect;
+ TM18; Rain Dance; Rain Dance;
+ TM21; Frustration; Frustration;
+ TM23; Iron Tail; Iron Tail;
+ TM27; Return; Return;
+ TM29; Psychic; Psychic;
+ TM30; Shadow Ball; Shadow Ball;
+ TM32; Double Team; Double Team;
+ TM33; Reflect; Reflect;
+ TM34; Shock Wave; Shock Wave;
+ TM41; Torment; Torment;
+ TM42; Facade; Facade;
+ TM43; Secret Power; Secret Power;
+ TM44; Rest; Rest;
+ TM45; Attract; Attract;
+ TM46; Thief; Thief;
+ TM48; Skill Swap; Skill Swap;
+ TM49; Snatch; Snatch;
+ TM57;; Charge Beam;
+ TM58;; Endure;
+ TM66;; Payback;
+ TM67;; Recycle;
+ TM70;; Flash;
+ TM73;; Thunder Wave;
+ TM77;; Psych Up;
+ TM78;; Captivate;
+ TM82;; Sleep Talk;
+ TM83;; Natural Gift;
+ TM85;; Dream Eater;
+ TM86;; Grass Knot;
+ TM87;; Swagger;
+ TM90;; Substitute;
+ TM92;; Trick Room;
+ HM05; Flash;;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Double-Edge; Dream Eater; Mimic; Substitute
+Pokémon Emerald
+Body Slam; Double-Edge; Dream Eater; Endure; Icy Wind; Mimic; Psych Up; Sleep Talk; Snore; Substitute; Swagger; Swift
+Pokémon XD
+Body Slam; Double-Edge; Dream Eater; Icy Wind; Mimic; Substitute; Swagger*

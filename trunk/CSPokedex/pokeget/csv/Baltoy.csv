@@ -1,0 +1,69 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração ADV; Geração DP;
+ Lv.01; Confusion; Confusion;
+ Lv.03; Harden; Harden;
+ Lv.05; Rapid Spin; Rapid Spin;
+ Lv.07; Mud-Slap; Mud-Slap;
+ Lv.11; Psybeam; Psybeam;
+ Lv.15; Rock Tomb; Rock Tomb;
+ Lv.19; Selfdestruct; Selfdestruct;
+ Lv.25; AncientPower; AncientPower;
+ Lv.31; Sandstorm; Power Trick;
+ Lv.37; Cosmic Power; Sandstorm;
+ Lv.45; Explosion; Cosmic Power;
+ Lv.53;; Earth Power;
+ Lv.61;; Heal Block;
+ Lv.71;; Explosion;
+
+  TMs e HMs 
+ TM; Geração ADV; Geração DP;
+ TM04;; Calm Mind;
+ TM06; Toxic; Toxic;
+ TM10; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day;
+ TM13; Ice Beam; Ice Beam;
+ TM16; Light Screen; Light Screen;
+ TM17; Protect; Protect;
+ TM18; Rain Dance; Rain Dance;
+ TM20;; Safeguard;
+ TM21; Frustration; Frustration;
+ TM22; SolarBeam; SolarBeam;
+ TM26; Earthquake; Earthquake;
+ TM27; Return; Return;
+ TM28; Dig; Dig;
+ TM29; Psychic; Psychic;
+ TM30; Shadow Ball; Shadow Ball;
+ TM32; Double Team; Double Team;
+ TM33; Reflect; Reflect;
+ TM37; Sandstorm; Sandstorm;
+ TM39; Rock Tomb; Rock Tomb;
+ TM42; Facade; Facade;
+ TM43; Secret Power; Secret Power;
+ TM44; Rest; Rest;
+ TM48; Skill Swap; Skill Swap;
+ TM57;; Charge Beam;
+ TM58;; Endure;
+ TM64;; Explosion;
+ TM67;; Recycle;
+ TM69;; Rock Polish;
+ TM70;; Flash;
+ TM74;; Gyro Ball;
+ TM76;; Stealth Rock;
+ TM77;; Psych Up;
+ TM80;; Rock Slide;
+ TM82;; Sleep Talk;
+ TM83;; Natural Gift;
+ TM85;; Dream Eater;
+ TM86;; Grass Knot;
+ TM87;; Swagger;
+ TM90;; Substitute;
+ TM92;; Trick Room;
+ HM05; Flash;;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Double-Edge; Dream Eater; Explosion; Mimic; Rock Slide; Substitute
+Pokémon Emerald
+Double-Edge; Dream Eater; Endure; Explosion; Mimic; Mud-Slap; Psych Up; Rock Slide; Sleep Talk; Snore; Substitute; Swagger
+Pokémon XD
+Double-Edge; Dream Eater; Mimic; Selfdestruct; Substitute; Swagger*

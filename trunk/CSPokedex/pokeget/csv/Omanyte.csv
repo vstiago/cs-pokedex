@@ -1,0 +1,92 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Water Gun*Withdraw; Withdraw*Constrict; Withdraw*Constrict; Withdraw*Constrict;
+ Lv.07;;;; Bite;
+ Lv.10;;;; Water Gun;
+ Lv.13;; Bite; Bite;;
+ Lv.16;;;; Rollout;
+ Lv.19;; Water Gun; Water Gun; Leer;
+ Lv.25;;; Mud Shot; Mud Shot;
+ Lv.28;;;; Brine;
+ Lv.31;; Leer; Leer;;
+ Lv.34; Horn Attack;;; Protect;
+ Lv.37;; Protect; Protect; AncientPower;
+ Lv.39; Leer;;;;
+ Lv.43;;; Tickle; Tickle;
+ Lv.46; Spike Cannon;;; Rock Blast;
+ Lv.49;; AncientPower; AncientPower;;
+ Lv.52;;;; Hydro Pump;
+ Lv.53; Hydro Pump;;;;
+ Lv.55;; Hydro Pump; Hydro Pump;;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Aurora Beam; ✓; ✓; ✓;
+ BubbleBeam; ✓; ✓; ✓;
+ Haze; ✓; ✓; ✓;
+ Knock Off;;; ✓;
+ Rock Slide;; ✓; ✓;
+ Slam; ✓; ✓; ✓;
+ Spikes;; ✓; ✓;
+ Supersonic; ✓; ✓; ✓;
+ Toxic Spikes;;; ✓;
+ Wring Out;;; ✓;
+
+  TMs e HMs 
+ TM; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ TM02;; Headbutt;;;
+ TM03;; Curse; Water Pulse; Water Pulse;
+ TM04;; Rollout;;;
+ TM06; Toxic; Toxic; Toxic; Toxic;
+ TM07;;; Hail; Hail;
+ TM08; Body Slam; Rock Smash;;;
+ TM09; Take Down;;;;
+ TM10; Double-Edge; Hidden Power; Hidden Power; Hidden Power;
+ TM11; BubbleBeam;;;;
+ TM12; Water Gun;;;;
+ TM13; Ice Beam; Snore; Ice Beam; Ice Beam;
+ TM14; Blizzard; Blizzard; Blizzard; Blizzard;
+ TM16;; Icy Wind;;;
+ TM17;; Protect; Protect; Protect;
+ TM18;; Rain Dance; Rain Dance; Rain Dance;
+ TM20; Rage; Endure;;;
+ TM21;; Frustration; Frustration; Frustration;
+ TM27;; Return; Return; Return;
+ TM31; Mimic;;;;
+ TM32; Double Team; Double Team; Double Team; Double Team;
+ TM33; Reflect;;;;
+ TM34; Bide; Swagger;;;
+ TM35;; Sleep Talk;;;
+ TM37;; Sandstorm; Sandstorm; Sandstorm;
+ TM39;;; Rock Tomb; Rock Tomb;
+ TM42;;; Facade; Facade;
+ TM43;;; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest; Rest;
+ TM45;; Attract; Attract; Attract;
+ TM46;; Thief; Thief; Thief;
+ TM50; Substitute;;;;
+ TM55;;;; Brine;
+ TM58;;;; Endure;
+ TM69;;;; Rock Polish;
+ TM74;;;; Gyro Ball;
+ TM76;;;; Stealth Rock;
+ TM78;;;; Captivate;
+ TM80;;;; Rock Slide;
+ TM82;;;; Sleep Talk;
+ TM83;;;; Natural Gift;
+ TM87;;;; Swagger;
+ TM90;;;; Substitute;
+ HM03; Surf; Surf; Surf; Surf;
+ HM06;; Whirlpool; Rock Smash; Rock Smash;
+ HM07;;; Waterfall; Waterfall;
+ HM08;;; Dive;;
+
+  Tutores 
+Pokémon Crystal
+Ice Beam
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Double-Edge; Mimic; Rock Slide; Substitute
+Pokémon Emerald
+Body Slam; Double-Edge; Endure; Icy Wind; Mimic; Rock Slide; Rollout; Sleep Talk; Snore; Substitute; Swagger
+Pokémon XD
+Body Slam; Double-Edge; Icy Wind; Mimic; Substitute; Swagger*

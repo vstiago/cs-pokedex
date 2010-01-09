@@ -1,0 +1,83 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração ADV; Geração DP;
+ Lv.01; Astonish; Astonish;
+ Lv.06; Fake Tears; Fake Tears;
+ Lv.11; Bite; Bite;
+ Lv.16; Sweet Scent; Sweet Scent;
+ Lv.21; ViceGrip; ViceGrip;
+ Lv.26; Faint Attack; Faint Attack;
+ Lv.31; Baton Pass; Baton Pass;
+ Lv.36; Crunch; Crunch;
+ Lv.41; Iron Defense; Iron Defense;
+ Lv.46; Stockpile*Spit Up*Swallow; Sucker Punch;
+ Lv.51;; Stockpile*Spit Up*Swallow;
+ Lv.56;; Iron Head;
+
+  Egg Moves 
+ Golpe; Geração ADV; Geração DP;
+ AncientPower; ✓; ✓;
+ False Swipe; ✓; ✓;
+ Fire Fang;; ✓;
+ Ice Fang;; ✓;
+ Poison Fang; ✓; ✓;
+ Psych Up; ✓; ✓;
+ Punishment;; ✓;
+ Sucker Punch;; ✓;
+ Swords Dance; ✓; ✓;
+ Thunder Fang;; ✓;
+ Tickle; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração ADV; Geração DP;
+ TM01; Focus Punch; Focus Punch;
+ TM06; Toxic; Toxic;
+ TM10; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day;
+ TM12; Taunt; Taunt;
+ TM13; Ice Beam; Ice Beam;
+ TM15; Hyper Beam; Hyper Beam;
+ TM17; Protect; Protect;
+ TM18; Rain Dance; Rain Dance;
+ TM21; Frustration; Frustration;
+ TM22; SolarBeam; SolarBeam;
+ TM27; Return; Return;
+ TM30;; Shadow Ball;
+ TM31; Brick Break; Brick Break;
+ TM32; Double Team; Double Team;
+ TM35; Flamethrower; Flamethrower;
+ TM36; Sludge Bomb; Sludge Bomb;
+ TM37; Sandstorm; Sandstorm;
+ TM38; Fire Blast; Fire Blast;
+ TM39; Rock Tomb; Rock Tomb;
+ TM41; Torment; Torment;
+ TM42; Facade; Facade;
+ TM43; Secret Power; Secret Power;
+ TM44; Rest; Rest;
+ TM45; Attract; Attract;
+ TM52;; Focus Blast;
+ TM56;; Fling;
+ TM57;; Charge Beam;
+ TM58;; Endure;
+ TM63;; Embargo;
+ TM66;; Payback;
+ TM68;; Giga Impact;
+ TM75;; Swords Dance;
+ TM78;; Captivate;
+ TM79;; Dark Pulse;
+ TM80;; Rock Slide;
+ TM82;; Sleep Talk;
+ TM83;; Natural Gift;
+ TM86;; Grass Knot;
+ TM87;; Swagger;
+ TM90;; Substitute;
+ TM91;; Flash Cannon;
+ HM04; Strength; Strength;
+ HM06; Rock Smash; Rock Smash;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Counter; Double-Edge; Mega Kick; Mega Punch; Mimic; Rock Slide; Seismic Toss; Substitute; Swords Dance
+Pokémon Emerald
+Body Slam; Counter; Double-Edge; DynamicPunch; Endure; Ice Punch; Icy Wind; Mega Kick; Mega Punch; Mimic; Mud-Slap; Psych Up; Rock Slide; Seismic Toss; Sleep Talk; Snore; Substitute; Swagger; Swords Dance; ThunderPunch
+Pokémon XD
+Body Slam; Double-Edge; Icy Wind; Mimic; Seismic Toss; Substitute; Swagger*

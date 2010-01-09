@@ -1,0 +1,82 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração ADV; Geração ADV; Geração DP;
+ Ru/Sa/Em; Fire/Leaf;
+ Lv.01; Fire Punch*Ice Punch*ThunderPunch*Confusion*Meditate*Bide*Detect; Fire PunchIce PunchThunderPunchConfusionMeditateBideDetect; Fire Punch*Ice Punch*ThunderPunch*Confusion*Meditate*Bide*Detect;
+ Lv.04; Meditate; Meditate; Meditate;
+ Lv.08;;; Confusion;
+ Lv.09; Confusion; Confusion;;
+ Lv.11;;; Detect;
+ Lv.12; Detect; Detect;;
+ Lv.15;;; Hidden Power;
+ Lv.17;; Hidden Power;;
+ Lv.18; Hidden Power;; Mind Reader;
+ Lv.20;; Swagger;;
+ Lv.22; Mind Reader;; Feint;
+ Lv.25;; Mind Reader; Calm Mind;
+ Lv.28; Calm Mind; Calm Mind;;
+ Lv.29;;; Force Palm;
+ Lv.32; Hi Jump Kick;; Hi Jump Kick;
+ Lv.33;; Hi Jump Kick;;
+ Lv.36;; Psych Up; Psych Up;
+ Lv.40; Psych Up;;;
+ Lv.42;;; Power Trick;
+ Lv.46; Reversal;;;
+ Lv.47;; Reversal;;
+ Lv.49;;; Reversal;
+ Lv.54; Recover;;;
+ Lv.55;;; Recover;
+ Lv.56;; Recover;;
+
+  TMs e HMs 
+ TM; Geração ADV; Geração DP;
+ TM01; Focus Punch; Focus Punch;
+ TM04; Calm Mind; Calm Mind;
+ TM06; Toxic; Toxic;
+ TM08; Bulk Up; Bulk Up;
+ TM10; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day;
+ TM15; Hyper Beam; Hyper Beam;
+ TM16; Light Screen; Light Screen;
+ TM17; Protect; Protect;
+ TM18; Rain Dance; Rain Dance;
+ TM21; Frustration; Frustration;
+ TM27; Return; Return;
+ TM29; Psychic; Psychic;
+ TM30; Shadow Ball; Shadow Ball;
+ TM31; Brick Break; Brick Break;
+ TM32; Double Team; Double Team;
+ TM33; Reflect; Reflect;
+ TM39; Rock Tomb; Rock Tomb;
+ TM42; Facade; Facade;
+ TM43; Secret Power; Secret Power;
+ TM44; Rest; Rest;
+ TM45; Attract; Attract;
+ TM52;; Focus Blast;
+ TM53;; Energy Ball;
+ TM56;; Fling;
+ TM58;; Endure;
+ TM60;; Drain Punch;
+ TM67;; Recycle;
+ TM68;; Giga Impact;
+ TM70;; Flash;
+ TM77;; Psych Up;
+ TM78;; Captivate;
+ TM80;; Rock Slide;
+ TM82;; Sleep Talk;
+ TM83;; Natural Gift;
+ TM84;; Poison Jab;
+ TM85;; Dream Eater;
+ TM86;; Grass Knot;
+ TM87;; Swagger;
+ TM90;; Substitute;
+ HM04; Strength; Strength;
+ HM05; Flash;;
+ HM06; Rock Smash; Rock Smash;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Counter; Double-Edge; Dream Eater; Mega Kick; Mega Punch; Metronome; Mimic; Rock Slide; Seismic Toss; Substitute
+Pokémon Emerald
+Body Slam; Counter; Double-Edge; Dream Eater; DynamicPunch; Endure; Fire Punch; Ice Punch; Mega Kick; Mega Punch; Metronome; Mimic; Mud-Slap; Psych Up; Rock Slide; Seismic Toss; Sleep Talk; Snore; Substitute; Swagger; Swift; ThunderPunch
+Pokémon XD
+Body Slam; Double-Edge; Dream Eater; Mimic; Seismic Toss; Substitute; Swagger*

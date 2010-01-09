@@ -1,0 +1,101 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Poison Sting; Poison Sting; Poison Sting;
+ Lv.05;;; Sand-Attack;
+ Lv.06; Sand-Attack; Sand-Attack;;
+ Lv.09;;; Harden;
+ Lv.12;;; Knock Off;
+ Lv.13; Harden; Harden;;
+ Lv.16;;; Quick Attack;
+ Lv.20; Quick Attack; Quick Attack; Fury Cutter;
+ Lv.23;;; Faint Attack;
+ Lv.27;;; Screech;
+ Lv.28; Faint Attack; Faint Attack;;
+ Lv.31;;; Slash;
+ Lv.34;;; Swords Dance;
+ Lv.36; Slash; Slash;;
+ Lv.38;;; U-turn;
+ Lv.42;;; X-Scissor;
+ Lv.44; Screech; Screech;;
+ Lv.45;;; Guillotine;
+ Lv.52; Guillotine; Guillotine;;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Agility;;; ✓;
+ Baton Pass;;; ✓;
+ Counter; ✓; ✓; ✓;
+ Cross Poison;;; ✓;
+ Double-Edge;;; ✓;
+ Feint;;; ✓;
+ Metal Claw; ✓; ✓; ✓;
+ Night Slash;;; ✓;
+ Razor Wind; ✓; ✓; ✓;
+ Sand Tomb;; ✓; ✓;
+ Wing Attack; ✓; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração GSC; Geração ADV; Geração DP;
+ TM02; Headbutt;;;
+ TM03; Curse;;;
+ TM06; Toxic; Toxic; Toxic;
+ TM08; Rock Smash;;;
+ TM10; Hidden Power; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day; Sunny Day;
+ TM12;;; Taunt;
+ TM13; Snore;;;
+ TM17; Protect; Protect; Protect;
+ TM18;; Rain Dance; Rain Dance;
+ TM20; Endure;;;
+ TM21; Frustration; Frustration; Frustration;
+ TM23; Iron Tail; Iron Tail; Iron Tail;
+ TM26;; Earthquake; Earthquake;
+ TM27; Return; Return; Return;
+ TM28;; Dig; Dig;
+ TM31;;; Brick Break;
+ TM32; Double Team; Double Team; Double Team;
+ TM34; Swagger;;;
+ TM35; Sleep Talk;;;
+ TM36; Sludge Bomb; Sludge Bomb; Sludge Bomb;
+ TM37; Sandstorm; Sandstorm; Sandstorm;
+ TM39; Swift; Rock Tomb; Rock Tomb;
+ TM40;; Aerial Ace; Aerial Ace;
+ TM41;;; Torment;
+ TM42;; Facade; Facade;
+ TM43; Detect; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest;
+ TM45; Attract; Attract; Attract;
+ TM46; Thief; Thief; Thief;
+ TM47;; Steel Wing; Steel Wing;
+ TM49; Fury Cutter;;;
+ TM51;;; Roost;
+ TM54;;; False Swipe;
+ TM56;;; Fling;
+ TM58;;; Endure;
+ TM66;;; Payback;
+ TM69;;; Rock Polish;
+ TM71;;; Stone Edge;
+ TM75;;; Swords Dance;
+ TM76;;; Stealth Rock;
+ TM78;;; Captivate;
+ TM79;;; Dark Pulse;
+ TM80;;; Rock Slide;
+ TM81;;; X-Scissor;
+ TM82;;; Sleep Talk;
+ TM83;;; Natural Gift;
+ TM84;;; Poison Jab;
+ TM87;;; Swagger;
+ TM89;;; U-turn;
+ TM90;;; Substitute;
+ HM01; Cut; Cut; Cut;
+ HM04; Strength; Strength; Strength;
+ HM05;;; Defog;
+ HM06;; Rock Smash; Rock Smash;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Counter; Double-Edge; Dream Eater; Mimic; Rock Slide; Substitute; Swords Dance
+Pokémon Emerald
+Counter; Double-Edge; Dream Eater; Endure; Fury Cutter; Mimic; Rock Slide; Sleep Talk; Snore; Substitute; Swagger; Swift; Swords Dance
+Pokémon XD
+Double-Edge; Dream Eater; Mimic; Substitute; Swagger*

@@ -1,0 +1,102 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Tackle*Tail Whip; Tackle; Tackle; Tackle;
+ Lv.04;; Tail Whip; Tail Whip; Tail Whip;
+ Lv.07;; Bubble; Bubble; Bubble;
+ Lv.08; Bubble;;;;
+ Lv.10;; Withdraw; Withdraw; Withdraw;
+ Lv.13;; Water Gun; Water Gun; Water Gun;
+ Lv.15; Water Gun;;;;
+ Lv.16;;;; Bite;
+ Lv.18;; Bite; Bite;;
+ Lv.19;;;; Rapid Spin;
+ Lv.22; Bite;;; Protect;
+ Lv.23;; Rapid Spin; Rapid Spin;;
+ Lv.25;;;; Water Pulse;
+ Lv.28; Withdraw; Protect; Protect; Aqua Tail;
+ Lv.31;;;; Skull Bash;
+ Lv.33;; Rain Dance; Rain Dance;;
+ Lv.34;;;; Rain Dance;
+ Lv.35; Skull Bash;;;;
+ Lv.37;;;; Hydro Pump;
+ Lv.40;; Skull Bash; Skull Bash;;
+ Lv.42; Hydro Pump;;;;
+ Lv.47;; Hydro Pump; Hydro Pump;;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Aqua Jet;;; ✓;
+ Aqua Ring;;; ✓;
+ Confusion; ✓;;;
+ Fake Out;;; ✓;
+ Flail; ✓; ✓; ✓;
+ Foresight; ✓; ✓; ✓;
+ Haze; ✓; ✓; ✓;
+ Mirror Coat; ✓; ✓; ✓;
+ Mist; ✓; ✓; ✓;
+ Mud Sport;; ✓; ✓;
+ Muddy Water;;; ✓;
+ Refresh;; ✓; ✓;
+ Yawn;; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ TM01; Mega Punch; DynamicPunch; Focus Punch; Focus Punch;
+ TM02;; Headbutt;;;
+ TM03;; Curse; Water Pulse; Water Pulse;
+ TM04;; Rollout;;;
+ TM05; Mega Kick;;;;
+ TM06; Toxic; Toxic; Toxic; Toxic;
+ TM07;;; Hail; Hail;
+ TM08; Body Slam; Rock Smash;;;
+ TM09; Take Down;;;;
+ TM10; Double-Edge; Hidden Power; Hidden Power; Hidden Power;
+ TM11; BubbleBeam;;;;
+ TM12; Water Gun;;;;
+ TM13; Ice Beam; Snore; Ice Beam; Ice Beam;
+ TM14; Blizzard; Blizzard; Blizzard; Blizzard;
+ TM16;; Icy Wind;;;
+ TM17; Submission; Protect; Protect; Protect;
+ TM18; Counter; Rain Dance; Rain Dance; Rain Dance;
+ TM19; Seismic Toss;;;;
+ TM20; Rage; Endure;;;
+ TM21;; Frustration; Frustration; Frustration;
+ TM23;; Iron Tail; Iron Tail; Iron Tail;
+ TM27;; Return; Return; Return;
+ TM28; Dig; Dig; Dig; Dig;
+ TM31; Mimic; Mud-Slap; Brick Break; Brick Break;
+ TM32; Double Team; Double Team; Double Team; Double Team;
+ TM33; Reflect; Ice Punch;;;
+ TM34; Bide; Swagger;;;
+ TM35;; Sleep Talk;;;
+ TM39;;;; Rock Tomb;
+ TM40; Skull Bash; Defense Curl;;;
+ TM42;;; Facade; Facade;
+ TM43;;; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest; Rest;
+ TM45;; Attract; Attract; Attract;
+ TM50; Substitute;;;;
+ TM55;;;; Brine;
+ TM56;;;; Fling;
+ TM58;;;; Endure;
+ TM74;;;; Gyro Ball;
+ TM78;;;; Captivate;
+ TM82;;;; Sleep Talk;
+ TM83;;;; Natural Gift;
+ TM87;;;; Swagger;
+ TM90;;;; Substitute;
+ HM03; Surf; Surf; Surf; Surf;
+ HM04; Strength; Strength; Strength; Strength;
+ HM06;; Whirlpool; Rock Smash; Rock Smash;
+ HM07;; Waterfall; Waterfall; Waterfall;
+ HM08;;; Dive;;
+
+  Tutores 
+Pokémon Crystal
+Ice Beam
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Counter; Double-Edge; Mega Kick; Mega Punch; Mimic; Seismic Toss; Substitute
+Pokémon Emerald
+Body Slam; Counter; Defense Curl; Double-Edge; DynamicPunch; Endure; Icy Wind; Mega Kick; Mega Punch; Mimic; Mud-Slap; Rollout; Seismic Toss; Sleep Talk; Snore; Substitute; Swagger; ThunderPunch
+Pokémon XD
+Body Slam; Double-Edge; Icy Wind; Mimic; Seismic Toss; Substitute; Swagger*

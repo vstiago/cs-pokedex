@@ -1,0 +1,70 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração ADV; Geração DP;
+ Lv.01; Tackle; Tackle;
+ Lv.05; Howl; Howl;
+ Lv.09; Sand-Attack; Sand-Attack;
+ Lv.13; Bite; Bite;
+ Lv.17; Odor Sleuth; Odor Sleuth;
+ Lv.21; Roar; Roar;
+ Lv.25; Swagger; Swagger;
+ Lv.29; Scary Face; Assurance;
+ Lv.33; Take Down; Scary Face;
+ Lv.37; Taunt; Taunt;
+ Lv.41; Crunch; Embargo;
+ Lv.45; Thief; Take Down;
+ Lv.49;; Sucker Punch;
+ Lv.53;; Crunch;
+
+  Egg Moves 
+ Golpe; Geração ADV; Geração DP;
+ Astonish; ✓; ✓;
+ Covet; ✓; ✓;
+ Fire Fang;; ✓;
+ Ice Fang;; ✓;
+ Leer; ✓; ✓;
+ Me First;; ✓;
+ Poison Fang; ✓; ✓;
+ Sucker Punch;; ✓;
+ Thunder Fang;; ✓;
+ Yawn; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração ADV; Geração DP;
+ TM05; Roar; Roar;
+ TM06; Toxic; Toxic;
+ TM10; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day;
+ TM12; Taunt; Taunt;
+ TM17; Protect; Protect;
+ TM18; Rain Dance; Rain Dance;
+ TM21; Frustration; Frustration;
+ TM23; Iron Tail; Iron Tail;
+ TM27; Return; Return;
+ TM28; Dig; Dig;
+ TM30; Shadow Ball; Shadow Ball;
+ TM32; Double Team; Double Team;
+ TM41; Torment; Torment;
+ TM42; Facade; Facade;
+ TM43; Secret Power; Secret Power;
+ TM44; Rest; Rest;
+ TM45; Attract; Attract;
+ TM46; Thief; Thief;
+ TM49; Snatch; Snatch;
+ TM58;; Endure;
+ TM63;; Embargo;
+ TM66;; Payback;
+ TM78;; Captivate;
+ TM79;; Dark Pulse;
+ TM82;; Sleep Talk;
+ TM83;; Natural Gift;
+ TM87;; Swagger;
+ TM90;; Substitute;
+ HM06; Rock Smash; Rock Smash;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Counter; Double-Edge; Mimic; Substitute
+Pokémon Emerald
+Body Slam; Counter; Double-Edge; Endure; Mimic; Mud-Slap; Psych Up; Sleep Talk; Snore; Substitute; Swagger
+Pokémon XD
+Body Slam; Double-Edge; Mimic; Substitute; Swagger*

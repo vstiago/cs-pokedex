@@ -1,0 +1,85 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração RBY; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ Red/Blue; Yellow;
+ Lv.01; Tackle*Disable; TackleDisable; Tackle*Disable*Foresight; Tackle*Disable*Foresight; Tackle*Disable*Foresight;
+ Lv.05;;;;; Supersonic;
+ Lv.09;;; Supersonic; Supersonic;;
+ Lv.11;; Supersonic;;; Confusion;
+ Lv.13;;;;; PoisonPowder;
+ Lv.17;;; Confusion; Confusion; Leech Life;
+ Lv.19;; Confusion;;;;
+ Lv.20;;; PoisonPowder; PoisonPowder;;
+ Lv.22;; PoisonPowder;;;;
+ Lv.23;;;;; Stun Spore;
+ Lv.24; PoisonPowder;;;;;
+ Lv.25;;; Leech Life; Leech Life; Psybeam;
+ Lv.27; Leech Life; Leech Life;;;;
+ Lv.28;;; Stun Spore; Stun Spore;;
+ Lv.29;;;;; Sleep Powder;
+ Lv.30; Stun Spore; Stun Spore;;;;
+ Lv.33;;; Psybeam; Psybeam;;
+ Lv.35; Psybeam; Psybeam;;; Signal Beam;
+ Lv.36;;; Sleep Powder; Sleep Powder;;
+ Lv.37;;;;; Zen Headbutt;
+ Lv.38; Sleep Powder; Sleep Powder;;;;
+ Lv.41;;; Psychic; Psychic; Poison Fang;
+ Lv.43; Psychic; Psychic;;;;
+ Lv.47;;;;; Psychic;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Agility;;; ✓;
+ Baton Pass; ✓; ✓; ✓;
+ Bug Bite;;; ✓;
+ Giga Drain; ✓; ✓; ✓;
+ Morning Sun;;; ✓;
+ Screech; ✓; ✓; ✓;
+ Signal Beam;; ✓; ✓;
+ Toxic Spikes;;; ✓;
+
+  TMs e HMs 
+ TM; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ TM03;; Curse;;;
+ TM06; Toxic; Toxic; Toxic; Toxic;
+ TM09; Take Down;;;;
+ TM10; Double-Edge; Hidden Power; Hidden Power; Hidden Power;
+ TM11;; Sunny Day; Sunny Day; Sunny Day;
+ TM12;; Sweet Scent;;;
+ TM13;; Snore;;;
+ TM17;; Protect; Protect; Protect;
+ TM19;; Giga Drain; Giga Drain; Giga Drain;
+ TM20; Rage; Endure;;;
+ TM21; Mega Drain; Frustration; Frustration; Frustration;
+ TM22; SolarBeam; SolarBeam; SolarBeam; SolarBeam;
+ TM27;; Return; Return; Return;
+ TM29; Psychic; Psychic; Psychic; Psychic;
+ TM31; Mimic;;;;
+ TM32; Double Team; Double Team; Double Team; Double Team;
+ TM33; Reflect;;;;
+ TM34; Bide; Swagger;;;
+ TM35;; Sleep Talk;;;
+ TM36;; Sludge Bomb; Sludge Bomb; Sludge Bomb;
+ TM39;; Swift;;;
+ TM42;;; Facade; Facade;
+ TM43;;; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest; Rest;
+ TM45;; Attract; Attract; Attract;
+ TM46; Psywave; Thief; Thief; Thief;
+ TM48;;; Skill Swap; Skill Swap;
+ TM50; Substitute;;;;
+ TM58;;;; Endure;
+ TM70;;;; Flash;
+ TM78;;;; Captivate;
+ TM82;;;; Sleep Talk;
+ TM83;;;; Natural Gift;
+ TM87;;;; Swagger;
+ TM90;;;; Substitute;
+ HM05; Flash;; Flash;;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Double-Edge; Mimic; Substitute
+Pokémon Emerald
+Double-Edge; Endure; Mimic; Sleep Talk; Snore; Substitute; Swagger; Swift
+Pokémon XD
+Double-Edge; Mimic; Substitute; Swagger*

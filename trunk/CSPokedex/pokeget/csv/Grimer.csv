@@ -1,0 +1,108 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Pound*Disable; Pound*Poison Gas; Pound*Poison Gas; Pound*Poison Gas;
+ Lv.04;;; Harden; Harden;
+ Lv.05;; Harden;;;
+ Lv.07;;;; Mud-Slap;
+ Lv.08;;; Disable;;
+ Lv.10;; Disable;;;
+ Lv.12;;;; Disable;
+ Lv.13;;; Sludge;;
+ Lv.16;; Sludge;;;
+ Lv.17;;;; Minimize;
+ Lv.19;;; Minimize;;
+ Lv.20;;;; Sludge;
+ Lv.23;; Minimize;; Mud Bomb;
+ Lv.26;;; Screech;;
+ Lv.28;;;; Fling;
+ Lv.30; Poison Gas;;;;
+ Lv.31;; Screech;;;
+ Lv.33; Minimize;;; Screech;
+ Lv.34;;; Acid Armor;;
+ Lv.36;;;; Sludge Bomb;
+ Lv.37; Sludge;;;;
+ Lv.39;;;; Acid Armor;
+ Lv.40;; Acid Armor;;;
+ Lv.42; Harden;;;;
+ Lv.43;;; Sludge Bomb;;
+ Lv.44;;;; Gunk Shot;
+ Lv.48; Screech;;;;
+ Lv.49;;;; Memento;
+ Lv.50;; Sludge Bomb;;;
+ Lv.53;;; Memento;;
+ Lv.55; Acid Armor;;;;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Curse;; ✓; ✓;
+ Explosion;; ✓; ✓;
+ Haze; ✓; ✓; ✓;
+ Imprison;; ✓; ✓;
+ Lick; ✓; ✓; ✓;
+ Mean Look; ✓; ✓; ✓;
+ Shadow Punch;; ✓; ✓;
+ Shadow Sneak;;; ✓;
+ Spit Up;;; ✓;
+ Stockpile;;; ✓;
+ Swallow;;; ✓;
+
+  TMs e HMs 
+ TM; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ TM01;; DynamicPunch;;;
+ TM03;; Curse;;;
+ TM06; Toxic; Toxic; Toxic; Toxic;
+ TM07;; Zap Cannon;;;
+ TM08; Body Slam;;;;
+ TM10;; Hidden Power; Hidden Power; Hidden Power;
+ TM11;; Sunny Day; Sunny Day; Sunny Day;
+ TM12;;; Taunt; Taunt;
+ TM13;; Snore;;;
+ TM17;; Protect; Protect; Protect;
+ TM18;;; Rain Dance; Rain Dance;
+ TM19;; Giga Drain; Giga Drain; Giga Drain;
+ TM20; Rage; Endure;;;
+ TM21; Mega Drain; Frustration; Frustration; Frustration;
+ TM24; Thunderbolt;; Thunderbolt; Thunderbolt;
+ TM25; Thunder; Thunder; Thunder; Thunder;
+ TM27;; Return; Return; Return;
+ TM28;;; Dig; Dig;
+ TM30;;;; Shadow Ball;
+ TM31; Mimic; Mud-Slap;;;
+ TM32; Double Team; Double Team; Double Team; Double Team;
+ TM33;; Ice Punch;;;
+ TM34; Bide; Swagger; Shock Wave; Shock Wave;
+ TM35;; Sleep Talk; Flamethrower; Flamethrower;
+ TM36; Selfdestruct; Sludge Bomb; Sludge Bomb; Sludge Bomb;
+ TM38; Fire Blast; Fire Blast; Fire Blast; Fire Blast;
+ TM39;;; Rock Tomb; Rock Tomb;
+ TM41;; ThunderPunch; Torment; Torment;
+ TM42;;; Facade; Facade;
+ TM43;;; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest; Rest;
+ TM45;; Attract; Attract; Attract;
+ TM46;; Thief; Thief; Thief;
+ TM47; Explosion;;;;
+ TM48;; Fire Punch;;;
+ TM50; Substitute;;;;
+ TM56;;;; Fling;
+ TM58;;;; Endure;
+ TM64;;;; Explosion;
+ TM66;;;; Payback;
+ TM78;;;; Captivate;
+ TM80;;;; Rock Slide;
+ TM82;;;; Sleep Talk;
+ TM83;;;; Natural Gift;
+ TM84;;;; Poison Jab;
+ TM87;;;; Swagger;
+ TM90;;;; Substitute;
+ HM04;;;; Strength;
+
+  Tutores 
+Pokémon Crystal
+Flamethrower; Thunderbolt
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Explosion; Mimic; Substitute
+Pokémon Emerald
+Body Slam; DynamicPunch; Endure; Explosion; Fire Punch; Ice Punch; Mimic; Mud-Slap; Sleep Talk; Snore; Substitute; Swagger; ThunderPunch
+Pokémon XD
+Body Slam; Mimic; Selfdestruct; Substitute; Swagger*

@@ -1,0 +1,75 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Ember; Ember; Leer*Smog;
+ Lv.07; Leer; Leer; Ember;
+ Lv.10;;; SmokeScreen;
+ Lv.13; Smog; Smog;;
+ Lv.16;;; Faint Attack;
+ Lv.19; Fire Punch; Fire Punch; Fire Spin;
+ Lv.25; SmokeScreen; SmokeScreen; Confuse Ray;
+ Lv.28;;; Fire Punch;
+ Lv.31; Sunny Day; Sunny Day;;
+ Lv.34;;; Lava Plume;
+ Lv.37; Flamethrower; Flamethrower; Flamethrower;
+ Lv.43; Confuse Ray; Confuse Ray; Sunny Day;
+ Lv.46;;; Fire Blast;
+ Lv.49; Fire Blast; Fire Blast;;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração GSC; Geração ADV; Geração DP;
+ Gold/Silver; Crystal;
+ Barrier; ✓; ✓; ✓; ✓;
+ Cross Chop;; ✓; ✓; ✓;
+ DynamicPunch;;;; ✓;
+ Flare Blitz;;;; ✓;
+ Karate Chop; ✓; ✓; ✓; ✓;
+ Mach Punch;;;; ✓;
+ Mega Punch; ✓; ✓; ✓; ✓;
+ Screech; ✓; ✓; ✓; ✓;
+ ThunderPunch;;; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração GSC; Geração ADV; Geração DP;
+ TM01; DynamicPunch; Focus Punch; Focus Punch;
+ TM02; Headbutt;;;
+ TM03; Curse;;;
+ TM06; Toxic; Toxic; Toxic;
+ TM10; Hidden Power; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day; Sunny Day;
+ TM13; Snore;;;
+ TM17; Protect; Protect; Protect;
+ TM20; Endure;;;
+ TM21; Frustration; Frustration; Frustration;
+ TM23; Iron Tail; Iron Tail; Iron Tail;
+ TM27; Return; Return; Return;
+ TM29; Psychic; Psychic; Psychic;
+ TM31; Mud-Slap; Brick Break; Brick Break;
+ TM32; Double Team; Double Team; Double Team;
+ TM34; Swagger;;;
+ TM35; Sleep Talk; Flamethrower; Flamethrower;
+ TM38; Fire Blast; Fire Blast; Fire Blast;
+ TM41; ThunderPunch;;;
+ TM42;; Facade; Facade;
+ TM43; Detect; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest;
+ TM45; Attract; Attract; Attract;
+ TM46; Thief; Thief; Thief;
+ TM48; Fire Punch;;;
+ TM50;;; Overheat;
+ TM56;;; Fling;
+ TM58;;; Endure;
+ TM61;;; Will-O-Wisp;
+ TM78;;; Captivate;
+ TM82;;; Sleep Talk;
+ TM83;;; Natural Gift;
+ TM87;;; Swagger;
+ TM90;;; Substitute;
+ HM06;; Rock Smash; Rock Smash;
+
+  Tutores 
+Pokémon Crystal
+Flamethrower
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Counter; Double-Edge; Mega Kick; Mega Punch; Mimic; Seismic Toss; Substitute
+Pokémon Emerald
+Body Slam; Counter; Double-Edge; DynamicPunch; Endure; Fire Punch; Ice Punch; Mega Kick; Mega Punch; Mimic; Mud-Slap; Seismic Toss; Sleep Talk; Snore; Substitute; Swagger*

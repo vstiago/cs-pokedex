@@ -1,0 +1,85 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Vine Whip*Growth; Vine Whip; Vine Whip; Vine Whip;
+ Lv.06;; Growth; Growth;;
+ Lv.07;;;; Growth;
+ Lv.11;; Wrap; Wrap; Wrap;
+ Lv.13; Wrap;;; Sleep Powder;
+ Lv.15; PoisonPowder; Sleep Powder; Sleep Powder; PoisonPowder;
+ Lv.17;; PoisonPowder; PoisonPowder; Stun Spore;
+ Lv.18; Sleep Powder;;;;
+ Lv.19;; Stun Spore; Stun Spore;;
+ Lv.21; Stun Spore;;;;
+ Lv.23;; Acid; Acid; Acid;
+ Lv.26; Acid;;;;
+ Lv.27;;;; Knock Off;
+ Lv.29;;;; Sweet Scent;
+ Lv.30;; Sweet Scent; Sweet Scent;;
+ Lv.33; Razor Leaf;;;;
+ Lv.35;;;; Gastro Acid;
+ Lv.37;; Razor Leaf; Razor Leaf;;
+ Lv.39;;;; Razor Leaf;
+ Lv.41;;;; Slam;
+ Lv.42; Slam;;;;
+ Lv.45;; Slam; Slam;;
+ Lv.47;;;; Wring Out;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Encore; ✓; ✓; ✓;
+ Ingrain;; ✓; ✓;
+ Leech Life; ✓; ✓; ✓;
+ Magical Leaf;; ✓; ✓;
+ Reflect; ✓; ✓; ✓;
+ Swords Dance; ✓; ✓; ✓;
+ Synthesis; ✓; ✓; ✓;
+ Tickle;;; ✓;
+ Worry Seed;;; ✓;
+
+  TMs e HMs 
+ TM; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ TM03; Swords Dance; Curse;;;
+ TM06; Toxic; Toxic; Toxic; Toxic;
+ TM09; Take Down;; Bullet Seed; Bullet Seed;
+ TM10; Double-Edge; Hidden Power; Hidden Power; Hidden Power;
+ TM11;; Sunny Day; Sunny Day; Sunny Day;
+ TM12;; Sweet Scent;;;
+ TM13;; Snore;;;
+ TM17;; Protect; Protect; Protect;
+ TM19;; Giga Drain; Giga Drain; Giga Drain;
+ TM20; Rage; Endure;;;
+ TM21; Mega Drain; Frustration; Frustration; Frustration;
+ TM22; SolarBeam; SolarBeam; SolarBeam; SolarBeam;
+ TM27;; Return; Return; Return;
+ TM31; Mimic;;;;
+ TM32; Double Team; Double Team; Double Team; Double Team;
+ TM33; Reflect;;;;
+ TM34; Bide; Swagger;;;
+ TM35;; Sleep Talk;;;
+ TM36;; Sludge Bomb; Sludge Bomb; Sludge Bomb;
+ TM42;;; Facade; Facade;
+ TM43;;; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest; Rest;
+ TM45;; Attract; Attract; Attract;
+ TM46;;; Thief; Thief;
+ TM50; Substitute;;;;
+ TM53;;;; Energy Ball;
+ TM58;;;; Endure;
+ TM70;;;; Flash;
+ TM75;;;; Swords Dance;
+ TM78;;;; Captivate;
+ TM82;;;; Sleep Talk;
+ TM83;;;; Natural Gift;
+ TM86;;;; Grass Knot;
+ TM87;;;; Swagger;
+ TM90;;;; Substitute;
+ HM01; Cut; Cut; Cut; Cut;
+ HM05;; Flash; Flash;;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Double-Edge; Mimic; Substitute; Swords Dance
+Pokémon Emerald
+Double-Edge; Endure; Mimic; Sleep Talk; Snore; Substitute; Swagger; Swords Dance
+Pokémon XD
+Double-Edge; Mimic; Substitute; Swagger*

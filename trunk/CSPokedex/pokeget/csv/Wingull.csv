@@ -1,0 +1,71 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração ADV; Geração DP;
+ Lv.01; Growl*Water Gun; Growl*Water Gun;
+ Lv.06;; Supersonic;
+ Lv.07; Supersonic;;
+ Lv.11;; Wing Attack;
+ Lv.13; Wing Attack;;
+ Lv.16;; Mist;
+ Lv.19;; Water Pulse;
+ Lv.21; Mist;;
+ Lv.24;; Quick Attack;
+ Lv.29;; Roost;
+ Lv.31; Quick Attack;;
+ Lv.34;; Pursuit;
+ Lv.37;; Agility;
+ Lv.42;; Aerial Ace;
+ Lv.43; Pursuit;;
+ Lv.47;; Air Slash;
+ Lv.55; Agility;;
+
+  Egg Moves 
+ Golpe; Geração ADV; Geração DP;
+ Agility; ✓; ✓;
+ Aqua Ring;; ✓;
+ Gust; ✓; ✓;
+ Knock Off;; ✓;
+ Mist; ✓; ✓;
+ Twister; ✓; ✓;
+ Water Sport; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração ADV; Geração DP;
+ TM03; Water Pulse; Water Pulse;
+ TM06; Toxic; Toxic;
+ TM07; Hail; Hail;
+ TM10; Hidden Power; Hidden Power;
+ TM13; Ice Beam; Ice Beam;
+ TM14; Blizzard; Blizzard;
+ TM17; Protect; Protect;
+ TM18; Rain Dance; Rain Dance;
+ TM21; Frustration; Frustration;
+ TM27; Return; Return;
+ TM32; Double Team; Double Team;
+ TM34; Shock Wave; Shock Wave;
+ TM40; Aerial Ace; Aerial Ace;
+ TM42; Facade; Facade;
+ TM43; Secret Power; Secret Power;
+ TM44; Rest; Rest;
+ TM45; Attract; Attract;
+ TM46; Thief; Thief;
+ TM47; Steel Wing; Steel Wing;
+ TM51;; Roost;
+ TM55;; Brine;
+ TM58;; Endure;
+ TM78;; Captivate;
+ TM82;; Sleep Talk;
+ TM83;; Natural Gift;
+ TM87;; Swagger;
+ TM88;; Pluck;
+ TM89;; U-turn;
+ TM90;; Substitute;
+ HM02; Fly; Fly;
+ HM05;; Defog;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Double-Edge; Mimic; Substitute
+Pokémon Emerald
+Double-Edge; Endure; Icy Wind; Mimic; Mud-Slap; Sleep Talk; Snore; Substitute; Swagger; Swift
+Pokémon XD
+Double-Edge; Icy Wind; Mimic; Sky Attack; Substitute; Swagger*

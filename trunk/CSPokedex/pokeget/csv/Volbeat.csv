@@ -1,0 +1,72 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração ADV; Geração DP;
+ Lv.01; Tackle; Tackle*Flash;
+ Lv.05; Confuse Ray; Double Team;
+ Lv.09; Double Team; Confuse Ray;
+ Lv.13; Moonlight; Moonlight;
+ Lv.17; Quick Attack; Quick Attack;
+ Lv.21; Tail Glow; Tail Glow;
+ Lv.25; Signal Beam; Signal Beam;
+ Lv.29; Protect; Protect;
+ Lv.33; Helping Hand; Helping Hand;
+ Lv.37; Double-Edge; Zen Headbutt;
+ Lv.41;; Bug Buzz;
+ Lv.45;; Double-Edge;
+
+  Egg Moves 
+ Golpe; Geração ADV; Geração DP;
+ Baton Pass; ✓; ✓;
+ Bug Buzz;; ✓;
+ Encore;; ✓;
+ Silver Wind; ✓; ✓;
+ Trick; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração ADV; Geração DP;
+ TM01; Focus Punch; Focus Punch;
+ TM03; Water Pulse; Water Pulse;
+ TM06; Toxic; Toxic;
+ TM10; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day;
+ TM16; Light Screen; Light Screen;
+ TM17; Protect; Protect;
+ TM18; Rain Dance; Rain Dance;
+ TM19; Giga Drain; Giga Drain;
+ TM21; Frustration; Frustration;
+ TM22; SolarBeam; SolarBeam;
+ TM24; Thunderbolt; Thunderbolt;
+ TM25; Thunder; Thunder;
+ TM27; Return; Return;
+ TM30; Shadow Ball; Shadow Ball;
+ TM31; Brick Break; Brick Break;
+ TM32; Double Team; Double Team;
+ TM34; Shock Wave; Shock Wave;
+ TM40; Aerial Ace; Aerial Ace;
+ TM42; Facade; Facade;
+ TM43; Secret Power; Secret Power;
+ TM44; Rest; Rest;
+ TM45; Attract; Attract;
+ TM46; Thief; Thief;
+ TM51;; Roost;
+ TM56;; Fling;
+ TM57;; Charge Beam;
+ TM58;; Endure;
+ TM62;; Silver Wind;
+ TM70;; Flash;
+ TM73;; Thunder Wave;
+ TM77;; Psych Up;
+ TM78;; Captivate;
+ TM82;; Sleep Talk;
+ TM83;; Natural Gift;
+ TM87;; Swagger;
+ TM89;; U-turn;
+ TM90;; Substitute;
+ HM05; Flash;;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Counter; Double-Edge; Mega Kick; Mega Punch; Metronome; Mimic; Seismic Toss; Substitute; Thunder Wave
+Pokémon Emerald
+Body Slam; Counter; Double-Edge; DynamicPunch; Endure; Ice Punch; Mega Kick; Mega Punch; Metronome; Mimic; Mud-Slap; Psych Up; Seismic Toss; Sleep Talk; Snore; Substitute; Swagger; Swift; Thunder Wave; ThunderPunch
+Pokémon XD
+Body Slam; Double-Edge; Mimic; Seismic Toss; Substitute; Swagger; Thunder Wave*

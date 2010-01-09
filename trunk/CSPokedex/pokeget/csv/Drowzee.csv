@@ -1,0 +1,106 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração RBY; Geração GSC; Geração ADV; Geração ADV; Geração DP;
+ Ru/Sa/Em; Fire/Leaf;
+ Lv.01; Pound*Hypnosis; Pound*Hypnosis; Pound*Hypnosis; PoundHypnosis; Pound*Hypnosis;
+ Lv.07;;;; Disable; Disable;
+ Lv.09;;;;; Confusion;
+ Lv.10;; Disable; Disable;;;
+ Lv.11;;;; Confusion;;
+ Lv.12; Disable;;;;;
+ Lv.15;;;;; Headbutt;
+ Lv.17; Confusion;;; Headbutt;;
+ Lv.18;; Confusion; Confusion;; Poison Gas;
+ Lv.21;;;; Poison Gas; Meditate;
+ Lv.24; Headbutt;;;;;
+ Lv.25;; Headbutt; Headbutt;;;
+ Lv.26;;;;; Psybeam;
+ Lv.27;;;; Meditate;;
+ Lv.29; Poison Gas;;;; Psych Up;
+ Lv.31;; Poison Gas; Poison Gas; Psychic;;
+ Lv.32; Psychic;;;; Headbutt;
+ Lv.36;; Meditate; Meditate;;;
+ Lv.37; Meditate;;; Psych Up; Swagger;
+ Lv.40;; Psychic; Psychic;; Psychic;
+ Lv.41;;;; Swagger;;
+ Lv.43;; Psych Up; Psych Up;; Nasty Plot;
+ Lv.45;; Future Sight; Future Sight;;;
+ Lv.47;;;; Future Sight;;
+ Lv.50;;;;; Zen Headbutt;
+ Lv.53;;;;; Future Sight;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Assist;; ✓; ✓;
+ Barrier; ✓; ✓; ✓;
+ Fire Punch;; ✓; ✓;
+ Flatter;;; ✓;
+ Ice Punch;; ✓; ✓;
+ Light Screen; ✓;;;
+ Nasty Plot;;; ✓;
+ Psycho Cut;;; ✓;
+ Role Play;; ✓; ✓;
+ ThunderPunch;; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ TM01; Mega Punch; DynamicPunch; Focus Punch; Focus Punch;
+ TM02;; Headbutt;;;
+ TM03;; Curse;;;
+ TM04;;; Calm Mind; Calm Mind;
+ TM05; Mega Kick;;;;
+ TM06; Toxic; Toxic; Toxic; Toxic;
+ TM07;; Zap Cannon;;;
+ TM08; Body Slam;;;;
+ TM09; Take Down; Psych Up;;;
+ TM10; Double-Edge; Hidden Power; Hidden Power; Hidden Power;
+ TM11;; Sunny Day; Sunny Day; Sunny Day;
+ TM12;;; Taunt; Taunt;
+ TM13;; Snore;;;
+ TM16;;; Light Screen; Light Screen;
+ TM17; Submission; Protect; Protect; Protect;
+ TM18; Counter; Rain Dance; Rain Dance; Rain Dance;
+ TM19; Seismic Toss;;;;
+ TM20; Rage; Endure; Safeguard; Safeguard;
+ TM21;; Frustration; Frustration; Frustration;
+ TM27;; Return; Return; Return;
+ TM29; Psychic; Psychic; Psychic; Psychic;
+ TM30; Teleport; Shadow Ball; Shadow Ball; Shadow Ball;
+ TM31; Mimic;; Brick Break; Brick Break;
+ TM32; Double Team; Double Team; Double Team; Double Team;
+ TM33; Reflect; Ice Punch; Reflect; Reflect;
+ TM34; Bide; Swagger;;;
+ TM35; Metronome; Sleep Talk;;;
+ TM40; Skull Bash;;;;
+ TM41;; ThunderPunch; Torment; Torment;
+ TM42; Dream Eater; Dream Eater; Facade; Facade;
+ TM43;;; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest; Rest;
+ TM45; Thunder Wave; Attract; Attract; Attract;
+ TM46; Psywave;; Thief; Thief;
+ TM48;; Fire Punch; Skill Swap; Skill Swap;
+ TM49; Tri Attack;; Snatch; Snatch;
+ TM50; Substitute; Nightmare;;;
+ TM56;;;; Fling;
+ TM58;;;; Endure;
+ TM60;;;; Drain Punch;
+ TM67;;;; Recycle;
+ TM70;;;; Flash;
+ TM73;;;; Thunder Wave;
+ TM77;;;; Psych Up;
+ TM78;;;; Captivate;
+ TM82;;;; Sleep Talk;
+ TM83;;;; Natural Gift;
+ TM85;;;; Dream Eater;
+ TM86;;;; Grass Knot;
+ TM87;;;; Swagger;
+ TM90;;;; Substitute;
+ TM92;;;; Trick Room;
+ HM05; Flash; Flash; Flash;;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Counter; Double-Edge; Dream Eater; Mega Kick; Mega Punch; Metronome; Mimic; Seismic Toss; Substitute; Thunder Wave
+Pokémon Emerald
+Body Slam; Counter; Double-Edge; Dream Eater; DynamicPunch; Endure; Fire Punch; Ice Punch; Mega Kick; Mega Punch; Metronome; Mimic; Psych Up; Seismic Toss; Sleep Talk; Snore; Substitute; Swagger; Thunder Wave; ThunderPunch
+Pokémon XD
+Body Slam; Double-Edge; Dream Eater; Mimic; Nightmare; Seismic Toss; Substitute; Swagger; Thunder Wave*

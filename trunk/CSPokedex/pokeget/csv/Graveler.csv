@@ -1,0 +1,90 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Tackle*Defense Curl; Tackle*Rock Throw*Defense Curl; Tackle*Rock Throw*Defense Curl*Mud Sport; Tackle*Defense Curl*Mud Sport*Rock Polish;
+ Lv.04;;;; Mud Sport;
+ Lv.06;; Defense Curl; Mud Sport;;
+ Lv.08;;;; Rock Polish;
+ Lv.11; Defense Curl; Rock Throw; Rock Throw; Rock Throw;
+ Lv.15;;;; Magnitude;
+ Lv.16; Rock Throw; Magnitude; Magnitude;;
+ Lv.18;;;; Selfdestruct;
+ Lv.21; Selfdestruct; Selfdestruct; Selfdestruct;;
+ Lv.22;;;; Rollout;
+ Lv.27;; Harden;; Rock Blast;
+ Lv.29; Harden;; Rollout;;
+ Lv.33;;;; Earthquake;
+ Lv.34;; Rollout;;;
+ Lv.36; Earthquake;;;;
+ Lv.37;;; Rock Blast;;
+ Lv.38;;;; Explosion;
+ Lv.41;; Earthquake;;;
+ Lv.43; Explosion;;;;
+ Lv.44;;;; Double-Edge;
+ Lv.45;;; Earthquake;;
+ Lv.48;; Explosion;;;
+ Lv.49;;;; Stone Edge;
+ Lv.53;;; Explosion;;
+ Lv.62;;; Double-Edge;;
+
+  TMs e HMs 
+ TM; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ TM01; Mega Punch; DynamicPunch; Focus Punch; Focus Punch;
+ TM02;; Headbutt;;;
+ TM03;; Curse;;;
+ TM04;; Rollout;;;
+ TM06; Toxic; Toxic; Toxic; Toxic;
+ TM08; Body Slam; Rock Smash;;;
+ TM09; Take Down;;;;
+ TM10; Double-Edge; Hidden Power; Hidden Power; Hidden Power;
+ TM11;; Sunny Day; Sunny Day; Sunny Day;
+ TM13;; Snore;;;
+ TM17; Submission; Protect; Protect; Protect;
+ TM18; Counter;;;;
+ TM19; Seismic Toss;;;;
+ TM20; Rage; Endure;;;
+ TM21;; Frustration; Frustration; Frustration;
+ TM26; Earthquake; Earthquake; Earthquake; Earthquake;
+ TM27; Fissure; Return; Return; Return;
+ TM28; Dig; Dig; Dig; Dig;
+ TM31; Mimic; Mud-Slap; Brick Break; Brick Break;
+ TM32; Double Team; Double Team; Double Team; Double Team;
+ TM34; Bide; Swagger;;;
+ TM35; Metronome; Sleep Talk; Flamethrower; Flamethrower;
+ TM36; Selfdestruct;;;;
+ TM37;; Sandstorm; Sandstorm; Sandstorm;
+ TM38; Fire Blast; Fire Blast; Fire Blast; Fire Blast;
+ TM39;;; Rock Tomb; Rock Tomb;
+ TM40;; Defense Curl;;;
+ TM42;;; Facade; Facade;
+ TM43;;; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest; Rest;
+ TM45;; Attract; Attract; Attract;
+ TM47; Explosion;;;;
+ TM48; Rock Slide; Fire Punch;;;
+ TM50; Substitute;;;;
+ TM56;;;; Fling;
+ TM58;;;; Endure;
+ TM64;;;; Explosion;
+ TM69;;;; Rock Polish;
+ TM71;;;; Stone Edge;
+ TM74;;;; Gyro Ball;
+ TM76;;;; Stealth Rock;
+ TM78;;;; Captivate;
+ TM80;;;; Rock Slide;
+ TM82;;;; Sleep Talk;
+ TM83;;;; Natural Gift;
+ TM87;;;; Swagger;
+ TM90;;;; Substitute;
+ HM04; Strength; Strength; Strength; Strength;
+ HM06;;; Rock Smash; Rock Smash;
+ HM08;;;; Rock Climb;
+
+  Tutores 
+Pokémon Crystal
+Flamethrower
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Counter; Double-Edge; Explosion; Mega Punch; Metronome; Mimic; Rock Slide; Seismic Toss; Substitute
+Pokémon Emerald
+Body Slam; Counter; Defense Curl; Double-Edge; DynamicPunch; Endure; Explosion; Fire Punch; Mega Punch; Metronome; Mimic; Mud-Slap; Rock Slide; Rollout; Seismic Toss; Sleep Talk; Snore; Substitute; Swagger
+Pokémon XD
+Body Slam; Double-Edge; Mimic; Seismic Toss; Selfdestruct; Substitute; Swagger*

@@ -1,0 +1,109 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Growl*Water Gun; Growl*Sing*Water Gun; Growl*Sing*Water Gun; Growl*Sing*Water Gun;
+ Lv.04;;;; Mist;
+ Lv.07;;; Mist; Confuse Ray;
+ Lv.08;; Mist;;;
+ Lv.10;;;; Ice Shard;
+ Lv.13;;; Body Slam;;
+ Lv.14;;;; Water Pulse;
+ Lv.15;; Body Slam;;;
+ Lv.16; Sing;;;;
+ Lv.18;;;; Body Slam;
+ Lv.19;;; Confuse Ray;;
+ Lv.20; Mist;;;;
+ Lv.22;; Confuse Ray;; Rain Dance;
+ Lv.25; Body Slam;; Perish Song;;
+ Lv.27;;;; Perish Song;
+ Lv.29;; Perish Song;;;
+ Lv.31; Confuse Ray;; Ice Beam;;
+ Lv.32;;;; Ice Beam;
+ Lv.36;; Ice Beam;;;
+ Lv.37;;; Rain Dance; Brine;
+ Lv.38; Ice Beam;;;;
+ Lv.43;; Rain Dance; Safeguard; Safeguard;
+ Lv.46; Hydro Pump;;;;
+ Lv.49;;; Hydro Pump; Hydro Pump;
+ Lv.50;; Safeguard;;;
+ Lv.55;;; Sheer Cold; Sheer Cold;
+ Lv.57;; Hydro Pump;;;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ AncientPower;;; ✓;
+ Aurora Beam; ✓;;;
+ Curse;; ✓; ✓;
+ Dragon Dance;; ✓; ✓;
+ Fissure;;; ✓;
+ Foresight; ✓; ✓; ✓;
+ Horn Drill;; ✓; ✓;
+ Refresh;; ✓; ✓;
+ Sleep Talk;; ✓; ✓;
+ Substitute;; ✓; ✓;
+ Tickle;; ✓; ✓;
+ Whirlpool;;; ✓;
+
+  TMs e HMs 
+ TM; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ TM02;; Headbutt;;;
+ TM03;; Curse; Water Pulse; Water Pulse;
+ TM05;;; Roar; Roar;
+ TM06; Toxic; Toxic; Toxic; Toxic;
+ TM07; Horn Drill; Zap Cannon; Hail; Hail;
+ TM08; Body Slam; Rock Smash;;;
+ TM09; Take Down;;;;
+ TM10; Double-Edge; Hidden Power; Hidden Power; Hidden Power;
+ TM11; BubbleBeam;;;;
+ TM12; Water Gun;;;;
+ TM13; Ice Beam; Snore; Ice Beam; Ice Beam;
+ TM14; Blizzard; Blizzard; Blizzard; Blizzard;
+ TM15; Hyper Beam; Hyper Beam; Hyper Beam; Hyper Beam;
+ TM16;; Icy Wind;;;
+ TM17;; Protect; Protect; Protect;
+ TM18;; Rain Dance; Rain Dance; Rain Dance;
+ TM20; Rage; Endure; Safeguard; Safeguard;
+ TM21;; Frustration; Frustration; Frustration;
+ TM22; SolarBeam;;;;
+ TM23; Dragon Rage; Iron Tail; Iron Tail; Iron Tail;
+ TM24; Thunderbolt; DragonBreath; Thunderbolt; Thunderbolt;
+ TM25; Thunder; Thunder; Thunder; Thunder;
+ TM27;; Return; Return; Return;
+ TM29; Psychic; Psychic; Psychic; Psychic;
+ TM31; Mimic;;;;
+ TM32; Double Team; Double Team; Double Team; Double Team;
+ TM33; Reflect;;;;
+ TM34; Bide; Swagger; Shock Wave; Shock Wave;
+ TM35;; Sleep Talk;;;
+ TM40; Skull Bash;;;;
+ TM42;; Dream Eater; Facade; Facade;
+ TM43;;; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest; Rest;
+ TM45;; Attract; Attract; Attract;
+ TM46; Psywave;;;;
+ TM50; Substitute; Nightmare;;;
+ TM55;;;; Brine;
+ TM58;;;; Endure;
+ TM59;;;; Dragon Pulse;
+ TM68;;;; Giga Impact;
+ TM72;;;; Avalanche;
+ TM78;;;; Captivate;
+ TM82;;;; Sleep Talk;
+ TM83;;;; Natural Gift;
+ TM85;;;; Dream Eater;
+ TM87;;;; Swagger;
+ TM90;;;; Substitute;
+ HM03; Surf; Surf; Surf; Surf;
+ HM04; Strength; Strength; Strength; Strength;
+ HM06;; Whirlpool; Rock Smash; Rock Smash;
+ HM07;;; Waterfall; Waterfall;
+ HM08;;; Dive;;
+
+  Tutores 
+Pokémon Crystal
+Ice Beam; Thunderbolt
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Double-Edge; Dream Eater; Mimic; Substitute
+Pokémon Emerald
+Body Slam; Double-Edge; Dream Eater; Endure; Icy Wind; Mimic; Sleep Talk; Snore; Substitute; Swagger
+Pokémon XD
+Body Slam; Double-Edge; Dream Eater; Icy Wind; Mimic; Nightmare; Substitute; Swagger*

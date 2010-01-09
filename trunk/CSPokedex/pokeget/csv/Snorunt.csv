@@ -1,0 +1,64 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração ADV; Geração DP;
+ Lv.01; Leer*Powder Snow; Leer*Powder Snow;
+ Lv.04;; Double Team;
+ Lv.07; Double Team;;
+ Lv.10; Bite; Bite;
+ Lv.13;; Icy Wind;
+ Lv.16; Icy Wind;;
+ Lv.19; Headbutt; Headbutt;
+ Lv.22;; Protect;
+ Lv.25; Protect;;
+ Lv.28; Crunch; Ice Fang;
+ Lv.31;; Crunch;
+ Lv.34; Ice Beam;;
+ Lv.37; Hail; Ice Shard;
+ Lv.40;; Hail;
+ Lv.43; Blizzard;;
+ Lv.46;; Blizzard;
+
+  Egg Moves 
+ Golpe; Geração ADV; Geração DP;
+ Bide;; ✓;
+ Block; ✓; ✓;
+ Disable;; ✓;
+ Rollout;; ✓;
+ Spikes; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração ADV; Geração DP;
+ TM03; Water Pulse; Water Pulse;
+ TM06; Toxic; Toxic;
+ TM07; Hail; Hail;
+ TM10; Hidden Power; Hidden Power;
+ TM13; Ice Beam; Ice Beam;
+ TM14; Blizzard; Blizzard;
+ TM16; Light Screen; Light Screen;
+ TM17; Protect; Protect;
+ TM18; Rain Dance; Rain Dance;
+ TM20; Safeguard; Safeguard;
+ TM21; Frustration; Frustration;
+ TM27; Return; Return;
+ TM30; Shadow Ball; Shadow Ball;
+ TM32; Double Team; Double Team;
+ TM42; Facade; Facade;
+ TM43; Secret Power; Secret Power;
+ TM44; Rest; Rest;
+ TM45; Attract; Attract;
+ TM58;; Endure;
+ TM70;; Flash;
+ TM72;; Avalanche;
+ TM78;; Captivate;
+ TM82;; Sleep Talk;
+ TM83;; Natural Gift;
+ TM87;; Swagger;
+ TM90;; Substitute;
+ HM05; Flash;;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Double-Edge; Mimic; Substitute
+Pokémon Emerald
+Body Slam; Double-Edge; Endure; Icy Wind; Mimic; Sleep Talk; Snore; Substitute; Swagger
+Pokémon XD
+Body Slam; Double-Edge; Icy Wind; Mimic; Substitute; Swagger*

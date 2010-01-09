@@ -1,0 +1,91 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Bite*Roar; Bite*Roar; Bite*Roar; Bite*Roar;
+ Lv.06;;;; Ember;
+ Lv.07;;; Ember;;
+ Lv.09;; Ember;; Leer;
+ Lv.13;;; Leer;;
+ Lv.14;;;; Odor Sleuth;
+ Lv.17;;;; Helping Hand;
+ Lv.18; Ember; Leer;;;
+ Lv.19;;; Odor Sleuth;;
+ Lv.20;;;; Flame Wheel;
+ Lv.23; Leer;;;;
+ Lv.25;;; Take Down; Reversal;
+ Lv.26;; Take Down;;;
+ Lv.28;;;; Fire Fang;
+ Lv.30; Take Down;;;;
+ Lv.31;;; Flame Wheel; Take Down;
+ Lv.34;; Flame Wheel;; Flamethrower;
+ Lv.37;;; Helping Hand;;
+ Lv.39; Agility;;; Agility;
+ Lv.42;; Agility;; Crunch;
+ Lv.43;;; Agility;;
+ Lv.45;;;; Heat Wave;
+ Lv.48;;;; Flare Blitz;
+ Lv.49;;; Flamethrower;;
+ Lv.50; Flamethrower; Flamethrower;;;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Body Slam; ✓; ✓; ✓;
+ Crunch; ✓; ✓; ✓;
+ Double-Edge;;; ✓;
+ Fire Spin; ✓; ✓; ✓;
+ Flare Blitz;;; ✓;
+ Heat Wave;; ✓; ✓;
+ Howl;; ✓; ✓;
+ Safeguard; ✓; ✓; ✓;
+ Thrash; ✓; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ TM02;; Headbutt;;;
+ TM03;; Curse;;;
+ TM05;; Roar; Roar; Roar;
+ TM06; Toxic; Toxic; Toxic; Toxic;
+ TM08; Body Slam; Rock Smash;;;
+ TM09; Take Down;;;;
+ TM10; Double-Edge; Hidden Power; Hidden Power; Hidden Power;
+ TM11;; Sunny Day; Sunny Day; Sunny Day;
+ TM13;; Snore;;;
+ TM17;; Protect; Protect; Protect;
+ TM20; Rage; Endure;;;
+ TM21;; Frustration; Frustration; Frustration;
+ TM23; Dragon Rage; Iron Tail; Iron Tail; Iron Tail;
+ TM24;; DragonBreath;;;
+ TM27;; Return; Return; Return;
+ TM28; Dig; Dig; Dig; Dig;
+ TM31; Mimic;;;;
+ TM32; Double Team; Double Team; Double Team; Double Team;
+ TM33; Reflect;;;;
+ TM34; Bide; Swagger;;;
+ TM35;; Sleep Talk; Flamethrower; Flamethrower;
+ TM38; Fire Blast; Fire Blast; Fire Blast; Fire Blast;
+ TM39; Swift; Swift;;;
+ TM40; Skull Bash;; Aerial Ace; Aerial Ace;
+ TM42;;; Facade; Facade;
+ TM43;;; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest; Rest;
+ TM45;; Attract; Attract; Attract;
+ TM46;;; Thief; Thief;
+ TM50; Substitute;; Overheat; Overheat;
+ TM58;;;; Endure;
+ TM61;;;; Will-O-Wisp;
+ TM78;;;; Captivate;
+ TM82;;;; Sleep Talk;
+ TM83;;;; Natural Gift;
+ TM87;;;; Swagger;
+ TM90;;;; Substitute;
+ HM04;;; Strength; Strength;
+ HM06;;; Rock Smash; Rock Smash;
+
+  Tutores 
+Pokémon Crystal
+Flamethrower
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Double-Edge; Mimic; Substitute
+Pokémon Emerald
+Body Slam; Double-Edge; Endure; Mimic; Sleep Talk; Snore; Substitute; Swagger; Swift
+Pokémon XD
+Body Slam; Double-Edge; Mimic; Substitute; Swagger*

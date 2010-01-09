@@ -1,0 +1,90 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Pound*Lick; Pound*Lick; Pound;
+ Lv.05;;; Lick;
+ Lv.08;;; Sweet Kiss;
+ Lv.09; Sweet Kiss; Sweet Kiss;;
+ Lv.11;;; Powder Snow;
+ Lv.13; Powder Snow; Powder Snow;;
+ Lv.15;;; Confusion;
+ Lv.18;;; Sing;
+ Lv.21; Confusion; Confusion; Mean Look;
+ Lv.25; Sing; Sing; Fake Tears;
+ Lv.28;;; Lucky Chant;
+ Lv.31;;; Avalanche;
+ Lv.33; Mean Look; Mean Look;;
+ Lv.35;;; Psychic;
+ Lv.37; Psychic; Fake Tears;;
+ Lv.38;;; Copycat;
+ Lv.41;;; Perish Song;
+ Lv.45; Perish Song; Psychic; Blizzard;
+ Lv.49; Blizzard; Perish Song;;
+ Lv.57;; Blizzard;;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Fake Out;; ✓; ✓;
+ Ice Punch;; ✓; ✓;
+ Meditate; ✓; ✓; ✓;
+ Miracle Eye;;; ✓;
+ Psych Up;; ✓; ✓;
+ Wish;; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração GSC; Geração ADV; Geração DP;
+ TM01; DynamicPunch;;;
+ TM03; Curse; Water Pulse; Water Pulse;
+ TM04;; Calm Mind; Calm Mind;
+ TM06; Toxic; Toxic; Toxic;
+ TM07;; Hail; Hail;
+ TM09; Psych Up;;;
+ TM10; Hidden Power; Hidden Power; Hidden Power;
+ TM12; Sweet Scent;;;
+ TM13; Snore; Ice Beam; Ice Beam;
+ TM14; Blizzard; Blizzard; Blizzard;
+ TM16; Icy Wind; Light Screen; Light Screen;
+ TM17; Protect; Protect; Protect;
+ TM18; Rain Dance; Rain Dance; Rain Dance;
+ TM20; Endure;;;
+ TM21; Frustration; Frustration; Frustration;
+ TM27; Return; Return; Return;
+ TM29; Psychic; Psychic; Psychic;
+ TM30; Shadow Ball; Shadow Ball; Shadow Ball;
+ TM31; Mud-Slap;;;
+ TM32; Double Team; Double Team; Double Team;
+ TM33; Ice Punch; Reflect; Reflect;
+ TM34; Swagger;;;
+ TM35; Sleep Talk;;;
+ TM42; Dream Eater; Facade; Facade;
+ TM43;; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest;
+ TM45; Attract; Attract; Attract;
+ TM46; Thief; Thief; Thief;
+ TM48;; Skill Swap; Skill Swap;
+ TM50; Nightmare;;;
+ TM56;;; Fling;
+ TM58;;; Endure;
+ TM66;;; Payback;
+ TM67;;; Recycle;
+ TM70;;; Flash;
+ TM72;;; Avalanche;
+ TM77;;; Psych Up;
+ TM78;;; Captivate;
+ TM82;;; Sleep Talk;
+ TM83;;; Natural Gift;
+ TM85;;; Dream Eater;
+ TM86;;; Grass Knot;
+ TM87;;; Swagger;
+ TM90;;; Substitute;
+ TM92;;; Trick Room;
+ HM05;; Flash;;
+
+  Tutores 
+Pokémon Crystal
+Ice Beam
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Counter; Double-Edge; Dream Eater; Mega Kick; Mega Punch; Metronome; Mimic; Seismic Toss; Substitute
+Pokémon Emerald
+Body Slam; Counter; Double-Edge; Dream Eater; DynamicPunch; Endure; Icy Wind; Mega Kick; Mega Punch; Metronome; Mimic; Mud-Slap; Psych Up; Seismic Toss; Sleep Talk; Snore; Substitute; Swagger; ThunderPunch
+Pokémon XD
+Body Slam; Double-Edge; Dream Eater; Icy Wind; Mimic; Nightmare; Seismic Toss; Substitute; Swagger*

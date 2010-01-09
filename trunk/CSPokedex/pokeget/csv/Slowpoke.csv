@@ -1,0 +1,109 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração RBY; Geração GSC; Geração ADV; Geração ADV; Geração DP;
+ Ru/Sa/Em; Fire/Leaf;
+ Lv.01; Confusion; Tackle*Curse; Tackle*Curse*Yawn; TackleCurseYawn; Tackle*Curse*Yawn;
+ Lv.06;; Growl; Growl; Growl; Growl;
+ Lv.11;;;;; Water Gun;
+ Lv.13;;;; Water Gun;;
+ Lv.15;; Water Gun; Water Gun;; Confusion;
+ Lv.17;;;; Confusion;;
+ Lv.18; Disable;;;;;
+ Lv.20;; Confusion; Confusion;; Disable;
+ Lv.22; Headbutt;;;;;
+ Lv.24;;;; Disable;;
+ Lv.25;;;;; Headbutt;
+ Lv.27; Growl;;;;;
+ Lv.29;; Disable; Disable; Headbutt; Water Pulse;
+ Lv.33; Water Gun;;;;;
+ Lv.34;; Headbutt; Headbutt;; Zen Headbutt;
+ Lv.36;;;; Amnesia;;
+ Lv.39;;;;; Slack Off;
+ Lv.40; Amnesia;;; Psychic;;
+ Lv.43;; Amnesia; Amnesia;; Amnesia;
+ Lv.47;;;; Psych Up;;
+ Lv.48; Psychic; Psychic; Psychic;; Psychic;
+ Lv.53;;;;; Rain Dance;
+ Lv.57;;;;; Psych Up;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Belly Drum; ✓; ✓; ✓;
+ Block;;; ✓;
+ Future Sight; ✓; ✓; ✓;
+ Me First;;; ✓;
+ Mud Sport;; ✓; ✓;
+ Safeguard; ✓; ✓; ✓;
+ Sleep Talk;; ✓; ✓;
+ Snore;; ✓; ✓;
+ Stomp; ✓; ✓; ✓;
+ Zen Headbutt;;; ✓;
+
+  TMs e HMs 
+ TM; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ TM02;; Headbutt;;;
+ TM03;; Curse; Water Pulse; Water Pulse;
+ TM04;;; Calm Mind; Calm Mind;
+ TM06; Toxic; Toxic; Toxic; Toxic;
+ TM07;; Zap Cannon; Hail; Hail;
+ TM08; Body Slam;;;;
+ TM09; Take Down; Psych Up;;;
+ TM10; Double-Edge; Hidden Power; Hidden Power; Hidden Power;
+ TM11; BubbleBeam; Sunny Day; Sunny Day; Sunny Day;
+ TM12; Water Gun;;;;
+ TM13; Ice Beam; Snore; Ice Beam; Ice Beam;
+ TM14; Blizzard; Blizzard; Blizzard; Blizzard;
+ TM16; Pay Day; Icy Wind;; Light Screen;
+ TM17;; Protect; Protect; Protect;
+ TM18;; Rain Dance; Rain Dance; Rain Dance;
+ TM20; Rage; Endure; Safeguard; Safeguard;
+ TM21;; Frustration; Frustration; Frustration;
+ TM23;; Iron Tail; Iron Tail; Iron Tail;
+ TM26; Earthquake; Earthquake; Earthquake; Earthquake;
+ TM27; Fissure; Return; Return; Return;
+ TM28; Dig; Dig; Dig; Dig;
+ TM29; Psychic; Psychic; Psychic; Psychic;
+ TM30; Teleport; Shadow Ball; Shadow Ball; Shadow Ball;
+ TM31; Mimic; Mud-Slap;;;
+ TM32; Double Team; Double Team; Double Team; Double Team;
+ TM33; Reflect;;;;
+ TM34; Bide; Swagger;;;
+ TM35;; Sleep Talk; Flamethrower; Flamethrower;
+ TM38; Fire Blast; Fire Blast; Fire Blast; Fire Blast;
+ TM39; Swift; Swift;;;
+ TM40; Skull Bash;;;;
+ TM42;; Dream Eater; Facade; Facade;
+ TM43;;; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest; Rest;
+ TM45; Thunder Wave; Attract; Attract; Attract;
+ TM46; Psywave;;;;
+ TM48;;; Skill Swap; Skill Swap;
+ TM49; Tri Attack;;;;
+ TM50; Substitute; Nightmare;;;
+ TM55;;;; Brine;
+ TM58;;;; Endure;
+ TM67;;;; Recycle;
+ TM70;;;; Flash;
+ TM73;;;; Thunder Wave;
+ TM77;;;; Psych Up;
+ TM78;;;; Captivate;
+ TM82;;;; Sleep Talk;
+ TM83;;;; Natural Gift;
+ TM85;;;; Dream Eater;
+ TM86;;;; Grass Knot;
+ TM87;;;; Swagger;
+ TM90;;;; Substitute;
+ TM92;;;; Trick Room;
+ HM03; Surf; Surf; Surf; Surf;
+ HM04; Strength; Strength; Strength; Strength;
+ HM05; Flash; Flash; Flash;;
+ HM08;;; Dive;;
+
+  Tutores 
+Pokémon Crystal
+Flamethrower; Ice Beam
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Double-Edge; Dream Eater; Mimic; Substitute; Thunder Wave
+Pokémon Emerald
+Body Slam; Double-Edge; Dream Eater; Endure; Icy Wind; Mimic; Mud-Slap; Psych Up; Sleep Talk; Snore; Substitute; Swagger; Swift; Thunder Wave
+Pokémon XD
+Body Slam; Double-Edge; Dream Eater; Icy Wind; Mimic; Nightmare; Substitute; Swagger; Thunder Wave*

@@ -1,0 +1,467 @@
+lidos:1:Pound :Normal:Físico:Tough:35:40:100%:
+lidos:2:Karate Chop :Fighting:Físico:Tough:25:50:100%:
+lidos:3:DoubleSlap :Normal:Físico:Tough:10:15:85%:
+lidos:4:Comet Punch :Normal:Físico:Tough:15:18:85%:
+lidos:5:Mega Punch :Normal:Físico:Tough:20:80:85%:
+lidos:6:Pay Day :Normal:Físico:Smart:20:40:100%:
+lidos:7:Fire Punch :Fire:Físico:Beauty:15:75:100%:
+lidos:8:Ice Punch :Ice:Físico:Beauty:15:75:100%:
+lidos:9:ThunderPunch :Electric:Físico:Cool:15:75:100%:
+lidos:10:Scratch :Normal:Físico:Tough:35:40:100%:
+lidos:11:ViceGrip :Normal:Físico:Tough:30:55:100%:
+lidos:12:Guillotine :Normal:Físico:Cool:5:Var.:30%:
+lidos:13:Razor Wind :Normal:Especial:Cool:10:80:100%:
+lidos:14:Swords Dance :Normal:Suporte:Beauty:30:---:---:
+lidos:15:Cut :Normal:Físico:Cool:30:50:95%:
+lidos:16:Gust :Flying:Especial:Smart:35:40:100%:
+lidos:17:Wing Attack :Flying:Físico:Cool:35:60:100%:
+lidos:18:Whirlwind :Normal:Suporte:Smart:20:---:100%:
+lidos:19:Fly :Flying:Físico:Smart:15:90:95%:
+lidos:20:Bind :Normal:Físico:Tough:20:15:75%:
+lidos:21:Slam :Normal:Físico:Tough:20:80:75%:
+lidos:22:Vine Whip :Grass:Físico:Cool:15:35:100%:
+lidos:23:Stomp :Normal:Físico:Tough:20:65:100%:
+lidos:24:Double Kick :Fighting:Físico:Cool:30:30:100%:
+lidos:25:Mega Kick :Normal:Físico:Cool:5:120:75%:
+lidos:26:Jump Kick :Fighting:Físico:Cool:25:85:95%:
+lidos:27:Rolling Kick :Fighting:Físico:Cool:15:60:85%:
+lidos:28:Sand-Attack :Ground:Suporte:Cute:15:---:100%:
+lidos:29:Headbutt :Normal:Físico:Tough:15:70:100%:
+lidos:30:Horn Attack :Normal:Físico:Cool:25:65:100%:
+lidos:31:Fury Attack :Normal:Físico:Cool:20:15:85%:
+lidos:32:Horn Drill :Normal:Físico:Cool:5:Var.:30%:
+lidos:33:Tackle :Normal:Físico:Tough:35:35:95%:
+lidos:34:Body Slam :Normal:Físico:Tough:15:85:100%:
+lidos:35:Wrap :Normal:Físico:Tough:20:15:85%:
+lidos:36:Take Down :Normal:Físico:Tough:20:90:85%:
+lidos:37:Thrash :Normal:Físico:Tough:20:90:100%:
+lidos:38:Double-Edge :Normal:Físico:Tough:15:120:100%:
+lidos:39:Tail Whip :Normal:Suporte:Cute:30:---:100%:
+lidos:40:Poison Sting :Poison:Físico:Smart:35:15:100%:
+lidos:41:Twineedle :Bug:Físico:Cool:20:25:100%:
+lidos:42:Pin Missile :Bug:Físico:Cool:20:14:85%:
+lidos:43:Leer :Normal:Suporte:Cool:30:---:100%:
+lidos:44:Bite :Dark:Físico:Tough:25:60:100%:
+lidos:45:Growl :Normal:Suporte:Cute:40:---:100%:
+lidos:46:Roar :Normal:Suporte:Cool:20:---:100%:
+lidos:47:Sing :Normal:Suporte:Cute:15:---:55%:
+lidos:48:Supersonic :Normal:Suporte:Smart:20:---:55%:
+lidos:49:SonicBoom :Normal:Especial:Cool:20:---:90%:
+lidos:50:Disable :Normal:Suporte:Smart:20:---:80%:
+lidos:51:Acid :Poison:Especial:Smart:30:40:100%:
+lidos:52:Ember :Fire:Especial:Beauty:25:40:100%:
+lidos:53:Flamethrower :Fire:Especial:Beauty:15:95:100%:
+lidos:54:Mist :Ice:Suporte:Beauty:30:---:---:
+lidos:55:Water Gun :Water:Especial:Cute:25:40:100%:
+lidos:56:Hydro Pump :Water:Especial:Beauty:5:120:80%:
+lidos:57:Surf :Water:Especial:Beauty:15:95:100%:
+lidos:58:Ice Beam :Ice:Especial:Beauty:10:95:100%:
+lidos:59:Blizzard :Ice:Especial:Beauty:5:120:70%:
+lidos:60:Psybeam :Psychic:Especial:Beauty:20:65:100%:
+lidos:61:BubbleBeam :Water:Especial:Beauty:20:65:100%:
+lidos:62:Aurora Beam :Ice:Especial:Beauty:20:65:100%:
+lidos:63:Hyper Beam :Normal:Especial:Cool:5:150:90%:
+lidos:64:Peck :Flying:Físico:Cool:35:35:100%:
+lidos:65:Drill Peck :Flying:Físico:Cool:20:80:100%:
+lidos:66:Submission :Fighting:Físico:Cool:25:80:80%:
+lidos:67:Low Kick :Fighting:Físico:Tough:20:Var.:100%:
+lidos:68:Counter :Fighting:Físico:Tough:20:Var.:100%:
+lidos:69:Seismic Toss :Fighting:Físico:Tough:20:---:100%:
+lidos:70:Strength :Normal:Físico:Tough:15:80:100%:
+lidos:71:Absorb :Grass:Especial:Smart:25:20:100%:
+lidos:72:Mega Drain :Grass:Especial:Smart:15:40:100%:
+lidos:73:Leech Seed :Grass:Suporte:Smart:10:---:90%:
+lidos:74:Growth :Normal:Suporte:Beauty:40:---:---:
+lidos:75:Razor Leaf :Grass:Físico:Cool:25:55:95%:
+lidos:76:SolarBeam :Grass:Especial:Cool:10:120:100%:
+lidos:77:PoisonPowder :Poison:Suporte:Smart:35:---:75%:
+lidos:78:Stun Spore :Grass:Suporte:Smart:30:---:75%:
+lidos:79:Sleep Powder :Grass:Suporte:Smart:15:---:75%:
+lidos:80:Petal Dance :Grass:Especial:Beauty:20:90:100%:
+lidos:81:String Shot :Bug:Suporte:Smart:40:---:95%:
+lidos:82:Dragon Rage :Dragon:Especial:Cool:10:---:100%:
+lidos:83:Fire Spin :Fire:Especial:Beauty:15:15:70%:
+lidos:84:ThunderShock :Electric:Especial:Cool:30:40:100%:
+lidos:85:Thunderbolt :Electric:Especial:Cool:15:95:100%:
+lidos:86:Thunder Wave :Electric:Suporte:Cool:20:---:100%:
+lidos:87:Thunder :Electric:Especial:Cool:10:120:70%:
+lidos:88:Rock Throw :Rock:Físico:Tough:15:50:90%:
+lidos:89:Earthquake :Ground:Físico:Tough:10:100:100%:
+lidos:90:Fissure :Ground:Físico:Tough:5:Var.:30%:
+lidos:91:Dig :Ground:Físico:Smart:10:80:100%:
+lidos:92:Toxic :Poison:Suporte:Smart:10:---:85%:
+lidos:93:Confusion :Psychic:Especial:Smart:25:50:100%:
+lidos:94:Psychic :Psychic:Especial:Smart:10:90:100%:
+lidos:95:Hypnosis :Psychic:Suporte:Smart:20:---:70%:
+lidos:96:Meditate :Psychic:Suporte:Beauty:40:---:---:
+lidos:97:Agility :Psychic:Suporte:Cool:30:---:---:
+lidos:98:Quick Attack :Normal:Físico:Cool:30:40:100%:
+lidos:99:Rage :Normal:Físico:Cool:20:20:100%:
+lidos:100:Teleport :Psychic:Suporte:Cool:20:---:---:
+lidos:101:Night Shade :Ghost:Especial:Smart:15:---:100%:
+lidos:102:Mimic :Normal:Suporte:Cute:10:---:---:
+lidos:103:Screech :Normal:Suporte:Smart:40:---:85%:
+lidos:104:Double Team :Normal:Suporte:Cool:15:---:---:
+lidos:105:Recover :Normal:Suporte:Smart:10:---:---:
+lidos:106:Harden :Normal:Suporte:Tough:30:---:---:
+lidos:107:Minimize :Normal:Suporte:Cute:20:---:---:
+lidos:108:SmokeScreen :Normal:Suporte:Smart:20:---:100%:
+lidos:109:Confuse Ray :Ghost:Suporte:Smart:10:---:100%:
+lidos:110:Withdraw :Water:Suporte:Cute:40:---:---:
+lidos:111:Defense Curl :Normal:Suporte:Cute:40:---:---:
+lidos:112:Barrier :Psychic:Suporte:Cool:30:---:---:
+lidos:113:Light Screen :Psychic:Suporte:Beauty:30:---:---:
+lidos:114:Haze :Ice:Suporte:Beauty:30:---:---:
+lidos:115:Reflect :Psychic:Suporte:Smart:20:---:---:
+lidos:116:Focus Energy :Normal:Suporte:Cool:30:---:---:
+lidos:117:Bide :Normal:Físico:Tough:10:Var.:---:
+lidos:118:Metronome :Normal:Suporte:Cute:10:---:---:
+lidos:119:Mirror Move :Flying:Suporte:Smart:20:---:---:
+lidos:120:Selfdestruct :Normal:Físico:Beauty:5:200:100%:
+lidos:121:Egg Bomb :Normal:Físico:Tough:10:100:75%:
+lidos:122:Lick :Ghost:Físico:Tough:30:20:100%:
+lidos:123:Smog :Poison:Especial:Tough:20:20:70%:
+lidos:124:Sludge :Poison:Especial:Tough:20:65:100%:
+lidos:125:Bone Club :Ground:Físico:Tough:20:65:85%:
+lidos:126:Fire Blast :Fire:Especial:Beauty:5:120:85%:
+lidos:127:Waterfall :Water:Físico:Tough:15:80:100%:
+lidos:128:Clamp :Water:Físico:Tough:10:35:75%:
+lidos:129:Swift :Normal:Especial:Cool:20:60:---:
+lidos:130:Skull Bash :Normal:Físico:Tough:15:100:100%:
+lidos:131:Spike Cannon :Normal:Físico:Cool:15:20:100%:
+lidos:132:Constrict :Normal:Físico:Tough:35:10:100%:
+lidos:133:Amnesia :Psychic:Suporte:Cute:20:---:---:
+lidos:134:Kinesis :Psychic:Suporte:Smart:15:---:80%:
+lidos:135:Softboiled :Normal:Suporte:Beauty:10:---:---:
+lidos:136:Hi Jump Kick :Fighting:Físico:Cool:20:100:90%:
+lidos:137:Glare :Normal:Suporte:Tough:30:---:75%:
+lidos:138:Dream Eater :Psychic:Especial:Smart:15:100:100%:
+lidos:139:Poison Gas :Poison:Suporte:Smart:40:---:55%:
+lidos:140:Barrage :Normal:Físico:Tough:20:15:85%:
+lidos:141:Leech Life :Bug:Físico:Smart:15:20:100%:
+lidos:142:Lovely Kiss :Normal:Suporte:Beauty:10:---:75%:
+lidos:143:Sky Attack :Flying:Físico:Cool:5:140:90%:
+lidos:144:Transform :Normal:Suporte:Smart:10:---:---:
+lidos:145:Bubble :Water:Especial:Cute:30:20:100%:
+lidos:146:Dizzy Punch :Normal:Físico:Cool:10:70:100%:
+lidos:147:Spore :Grass:Suporte:Beauty:15:---:100%:
+lidos:148:Flash :Normal:Suporte:Beauty:20:---:100%:
+lidos:149:Psywave :Psychic:Especial:Smart:15:Var.:80%:
+lidos:150:Splash :Normal:Suporte:Cute:40:---:---:
+lidos:151:Acid Armor :Poison:Suporte:Tough:40:---:---:
+lidos:152:Crabhammer :Water:Físico:Tough:10:90:85%:
+lidos:153:Explosion :Normal:Físico:Beauty:5:250:100%:
+lidos:154:Fury Swipes :Normal:Físico:Tough:15:18:80%:
+lidos:155:Bonemerang :Ground:Físico:Tough:10:50:90%:
+lidos:156:Rest :Psychic:Suporte:Cute:10:---:---:
+lidos:157:Rock Slide :Rock:Físico:Tough:10:75:90%:
+lidos:158:Hyper Fang :Normal:Físico:Cool:15:80:90%:
+lidos:159:Sharpen :Normal:Suporte:Cute:30:---:---:
+lidos:160:Conversion :Normal:Suporte:Beauty:30:---:---:
+lidos:161:Tri Attack :Normal:Especial:Beauty:10:80:100%:
+lidos:162:Super Fang :Normal:Físico:Tough:10:Var.:90%:
+lidos:163:Slash :Normal:Físico:Cool:20:70:100%:
+lidos:164:Substitute :Normal:Suporte:Smart:10:---:---:
+lidos:165:Struggle :Normal:Físico:Cool:---:50:---:
+lidos:166:Sketch :Normal:Suporte:Smart:1:---:---:
+lidos:167:Triple Kick :Fighting:Físico:Cool:10:10:90%:
+lidos:168:Thief :Dark:Físico:Tough:10:40:100%:
+lidos:169:Spider Web :Bug:Suporte:Smart:10:---:---:
+lidos:170:Mind Reader :Normal:Suporte:Smart:5:---:---:
+lidos:171:Nightmare :Ghost:Suporte:Smart:15:---:100%:
+lidos:172:Flame Wheel :Fire:Físico:Beauty:25:60:100%:
+lidos:173:Snore :Normal:Especial:Cute:15:40:100%:
+lidos:174:Curse :???:Suporte:Tough:10:---:---:
+lidos:175:Flail :Normal:Físico:Cute:15:Var.:100%:
+lidos:176:Conversion 2 :Normal:Suporte:Beauty:30:---:---:
+lidos:177:Aeroblast :Flying:Especial:Cool:5:100:95%:
+lidos:178:Cotton Spore :Grass:Suporte:Beauty:40:---:85%:
+lidos:179:Reversal :Fighting:Físico:Cool:15:Var.:100%:
+lidos:180:Spite :Ghost:Suporte:Tough:10:---:100%:
+lidos:181:Powder Snow :Ice:Especial:Beauty:25:40:100%:
+lidos:182:Protect :Normal:Suporte:Cute:10:---:---:
+lidos:183:Mach Punch :Fighting:Físico:Cool:30:40:100%:
+lidos:184:Scary Face :Normal:Suporte:Tough:10:---:90%:
+lidos:185:Faint Attack :Dark:Físico:Smart:20:60:---:
+lidos:186:Sweet Kiss :Normal:Suporte:Cute:10:---:75%:
+lidos:187:Belly Drum :Normal:Suporte:Cute:10:---:---:
+lidos:188:Sludge Bomb :Poison:Especial:Tough:10:90:100%:
+lidos:189:Mud-Slap :Ground:Especial:Cute:10:20:100%:
+lidos:190:Octazooka :Water:Especial:Tough:10:65:85%:
+lidos:191:Spikes :Ground:Suporte:Smart:20:---:---:
+lidos:192:Zap Cannon :Electric:Especial:Cool:5:120:50%:
+lidos:193:Foresight :Normal:Suporte:Smart:40:---:---:
+lidos:194:Destiny Bond :Ghost:Suporte:Smart:5:---:---:
+lidos:195:Perish Song :Normal:Suporte:Beauty:5:---:---:
+lidos:196:Icy Wind :Ice:Especial:Beauty:15:55:95%:
+lidos:197:Detect :Fighting:Suporte:Cool:5:---:---:
+lidos:198:Bone Rush :Ground:Físico:Tough:10:25:80%:
+lidos:199:Lock-On :Normal:Suporte:Smart:5:---:---:
+lidos:200:Outrage :Dragon:Físico:Cool:15:120:100%:
+lidos:201:Sandstorm :Rock:Suporte:Tough:10:---:---:
+lidos:202:Giga Drain :Grass:Especial:Smart:10:60:100%:
+lidos:203:Endure :Normal:Suporte:Tough:10:---:---:
+lidos:204:Charm :Normal:Suporte:Cute:20:---:100%:
+lidos:205:Rollout :Rock:Físico:Tough:20:30:90%:
+lidos:206:False Swipe :Normal:Físico:Cool:40:40:100%:
+lidos:207:Swagger :Normal:Suporte:Cute:15:---:90%:
+lidos:208:Milk Drink :Normal:Suporte:Cute:10:---:---:
+lidos:209:Spark :Electric:Físico:Cool:20:65:100%:
+lidos:210:Fury Cutter :Bug:Físico:Cool:20:10:95%:
+lidos:211:Steel Wing :Steel:Físico:Cool:25:70:90%:
+lidos:212:Mean Look :Normal:Suporte:Beauty:5:---:---:
+lidos:213:Attract :Normal:Suporte:Cute:15:---:100%:
+lidos:214:Sleep Talk :Normal:Suporte:Cute:10:---:---:
+lidos:215:Heal Bell :Normal:Suporte:Beauty:5:---:---:
+lidos:216:Return :Normal:Físico:Cute:20:Var.:100%:
+lidos:217:Present :Normal:Físico:Cute:15:Var.:90%:
+lidos:218:Frustration :Normal:Físico:Cute:20:Var.:100%:
+lidos:219:Safeguard :Normal:Suporte:Beauty:25:---:---:
+lidos:220:Pain Split :Normal:Suporte:Smart:20:---:---:
+lidos:221:Sacred Fire :Fire:Físico:Beauty:5:100:95%:
+lidos:222:Magnitude :Ground:Físico:Tough:30:Var.:100%:
+lidos:223:DynamicPunch :Fighting:Físico:Cool:5:100:50%:
+lidos:224:Megahorn :Bug:Físico:Cool:10:120:85%:
+lidos:225:DragonBreath :Dragon:Especial:Cool:20:60:100%:
+lidos:226:Baton Pass :Normal:Suporte:Cute:40:---:---:
+lidos:227:Encore :Normal:Suporte:Cute:5:---:100%:
+lidos:228:Pursuit :Dark:Físico:Smart:20:40:100%:
+lidos:229:Rapid Spin :Normal:Físico:Cool:40:20:100%:
+lidos:230:Sweet Scent :Normal:Suporte:Cute:20:---:100%:
+lidos:231:Iron Tail :Steel:Físico:Cool:15:100:75%:
+lidos:232:Metal Claw :Steel:Físico:Cool:35:50:95%:
+lidos:233:Vital Throw :Fighting:Físico:Cool:10:70:---:
+lidos:234:Morning Sun :Normal:Suporte:Beauty:5:---:---:
+lidos:235:Synthesis :Grass:Suporte:Smart:5:---:---:
+lidos:236:Moonlight :Normal:Suporte:Beauty:5:---:---:
+lidos:237:Hidden Power :Normal:Especial:Smart:15:Var.:100%:
+lidos:238:Cross Chop :Fighting:Físico:Cool:5:100:80%:
+lidos:239:Twister :Dragon:Especial:Cool:20:40:100%:
+lidos:240:Rain Dance :Water:Suporte:Tough:5:---:---:
+lidos:241:Sunny Day :Fire:Suporte:Beauty:5:---:---:
+lidos:242:Crunch :Dark:Físico:Tough:15:80:100%:
+lidos:243:Mirror Coat :Psychic:Especial:Beauty:20:Var.:100%:
+lidos:244:Psych Up :Normal:Suporte:Smart:10:---:---:
+lidos:245:ExtremeSpeed :Normal:Físico:Cool:5:80:100%:
+lidos:246:AncientPower :Rock:Especial:Tough:5:60:100%:
+lidos:247:Shadow Ball :Ghost:Especial:Smart:15:80:100%:
+lidos:248:Future Sight :Psychic:Especial:Smart:15:80:90%:
+lidos:249:Rock Smash :Fighting:Físico:Tough:15:40:100%:
+lidos:250:Whirlpool :Water:Especial:Beauty:15:15:70%:
+lidos:251:Beat Up :Dark:Físico:Smart:10:10:100%:
+lidos:252:Fake Out :Normal:Físico:Cute:10:40:100%:
+lidos:253:Uproar :Normal:Especial:Cute:10:50:100%:
+lidos:254:Stockpile :Normal:Suporte:Tough:20:---:---:
+lidos:255:Spit Up :Normal:Especial:Tough:10:Var.:100%:
+lidos:256:Swallow :Normal:Suporte:Tough:10:---:---:
+lidos:257:Heat Wave :Fire:Especial:Beauty:10:100:90%:
+lidos:258:Hail :Ice:Suporte:Beauty:10:---:---:
+lidos:259:Torment :Dark:Suporte:Tough:15:---:100%:
+lidos:260:Flatter :Dark:Suporte:Smart:15:---:100%:
+lidos:261:Will-O-Wisp :Fire:Suporte:Beauty:15:---:75%:
+lidos:262:Memento :Dark:Suporte:Tough:10:---:100%:
+lidos:263:Facade :Normal:Físico:Cute:20:70:100%:
+lidos:264:Focus Punch :Fighting:Físico:Tough:20:150:100%:
+lidos:265:SmellingSalt :Normal:Físico:Smart:10:60:100%:
+lidos:266:Follow Me :Normal:Suporte:Cute:20:---:---:
+lidos:267:Nature Power :Normal:Suporte:Beauty:20:---:---:
+lidos:268:Charge :Electric:Suporte:Smart:20:---:---:
+lidos:269:Taunt :Dark:Suporte:Smart:20:---:100%:
+lidos:270:Helping Hand :Normal:Suporte:Smart:20:---:---:
+lidos:271:Trick :Psychic:Suporte:Smart:10:---:100%:
+lidos:272:Role Play :Psychic:Suporte:Cute:10:---:---:
+lidos:273:Wish :Normal:Suporte:Cute:10:---:---:
+lidos:274:Assist :Normal:Suporte:Cute:20:---:---:
+lidos:275:Ingrain :Grass:Suporte:Smart:20:---:---:
+lidos:276:Superpower :Fighting:Físico:Tough:5:120:100%:
+lidos:277:Magic Coat :Psychic:Suporte:Beauty:15:---:---:
+lidos:278:Recycle :Normal:Suporte:Smart:10:---:---:
+lidos:279:Revenge :Fighting:Físico:Tough:10:60:100%:
+lidos:280:Brick Break :Fighting:Físico:Cool:15:75:100%:
+lidos:281:Yawn :Normal:Suporte:Cute:10:---:---:
+lidos:282:Knock Off :Dark:Físico:Smart:20:20:100%:
+lidos:283:Endeavor :Normal:Físico:Tough:5:Var.:100%:
+lidos:284:Eruption :Fire:Especial:Beauty:5:150:100%:
+lidos:285:Skill Swap :Psychic:Suporte:Smart:10:---:---:
+lidos:286:Imprison :Psychic:Suporte:Smart:10:---:---:
+lidos:287:Refresh :Normal:Suporte:Cute:20:---:---:
+lidos:288:Grudge :Ghost:Suporte:Tough:5:---:---:
+lidos:289:Snatch :Dark:Suporte:Smart:10:---:---:
+lidos:290:Secret Power :Normal:Físico:Smart:20:70:100%:
+lidos:291:Dive :Water:Físico:Beauty:10:80:100%:
+lidos:292:Arm Thrust :Fighting:Físico:Tough:20:15:100%:
+lidos:293:Camouflage :Normal:Suporte:Smart:20:---:---:
+lidos:294:Tail Glow :Bug:Suporte:Beauty:20:---:---:
+lidos:295:Luster Purge :Psychic:Especial:Smart:5:70:100%:
+lidos:296:Mist Ball :Psychic:Especial:Smart:5:70:100%:
+lidos:297:FeatherDance :Flying:Suporte:Beauty:15:---:100%:
+lidos:298:Teeter Dance :Normal:Suporte:Cute:20:---:100%:
+lidos:299:Blaze Kick :Fire:Físico:Beauty:10:85:90%:
+lidos:300:Mud Sport :Ground:Suporte:Cute:15:---:---:
+lidos:301:Ice Ball :Ice:Físico:Beauty:20:30:90%:
+lidos:302:Needle Arm :Grass:Físico:Smart:15:60:100%:
+lidos:303:Slack Off :Normal:Suporte:Cute:10:---:---:
+lidos:304:Hyper Voice :Normal:Especial:Cool:10:90:100%:
+lidos:305:Poison Fang :Poison:Físico:Smart:15:50:100%:
+lidos:306:Crush Claw :Normal:Físico:Cool:10:75:95%:
+lidos:307:Blast Burn :Fire:Especial:Beauty:5:150:90%:
+lidos:308:Hydro Cannon :Water:Especial:Beauty:5:150:90%:
+lidos:309:Meteor Mash :Steel:Físico:Cool:10:100:85%:
+lidos:310:Astonish :Ghost:Físico:Smart:15:30:100%:
+lidos:311:Weather Ball :Normal:Especial:Smart:10:50:100%:
+lidos:312:Aromatherapy :Grass:Suporte:Smart:5:---:---:
+lidos:313:Fake Tears :Dark:Suporte:Smart:20:---:100%:
+lidos:314:Air Cutter :Flying:Especial:Cool:25:55:95%:
+lidos:315:Overheat :Fire:Especial:Beauty:5:140:90%:
+lidos:316:Odor Sleuth :Normal:Suporte:Smart:40:---:---:
+lidos:317:Rock Tomb :Rock:Físico:Smart:10:50:80%:
+lidos:318:Silver Wind :Bug:Especial:Beauty:5:60:100%:
+lidos:319:Metal Sound :Steel:Suporte:Smart:40:---:85%:
+lidos:320:GrassWhistle :Grass:Suporte:Smart:15:---:55%:
+lidos:321:Tickle :Normal:Suporte:Cute:20:---:100%:
+lidos:322:Cosmic Power :Psychic:Suporte:Cool:20:---:---:
+lidos:323:Water Spout :Water:Especial:Beauty:5:150:100%:
+lidos:324:Signal Beam :Bug:Especial:Beauty:15:75:100%:
+lidos:325:Shadow Punch :Ghost:Físico:Smart:20:60:---:
+lidos:326:Extrasensory :Psychic:Especial:Cool:30:80:100%:
+lidos:327:Sky Uppercut :Fighting:Físico:Cool:15:85:90%:
+lidos:328:Sand Tomb :Ground:Físico:Smart:15:15:70%:
+lidos:329:Sheer Cold :Ice:Especial:Beauty:5:Var.:30%:
+lidos:330:Muddy Water :Water:Especial:Tough:10:95:85%:
+lidos:331:Bullet Seed :Grass:Físico:Cool:30:10:100%:
+lidos:332:Aerial Ace :Flying:Físico:Cool:20:60:---:
+lidos:333:Icicle Spear :Ice:Físico:Beauty:30:10:100%:
+lidos:334:Iron Defense :Steel:Suporte:Tough:15:---:---:
+lidos:335:Block :Normal:Suporte:Cute:5:---:---:
+lidos:336:Howl :Normal:Suporte:Cool:40:---:---:
+lidos:337:Dragon Claw :Dragon:Físico:Cool:15:80:100%:
+lidos:338:Frenzy Plant :Grass:Especial:Cool:5:150:90%:
+lidos:339:Bulk Up :Fighting:Suporte:Beauty:20:---:---:
+lidos:340:Bounce :Flying:Físico:Cute:5:85:85%:
+lidos:341:Mud Shot :Ground:Especial:Tough:15:55:95%:
+lidos:342:Poison Tail :Poison:Físico:Smart:25:50:100%:
+lidos:343:Covet :Normal:Físico:Cute:40:40:100%:
+lidos:344:Volt Tackle :Electric:Físico:Cool:15:120:100%:
+lidos:345:Magical Leaf :Grass:Especial:Beauty:20:60:---:
+lidos:346:Water Sport :Water:Suporte:Cute:15:---:---:
+lidos:347:Calm Mind :Psychic:Suporte:Smart:20:---:---:
+lidos:348:Leaf Blade :Grass:Físico:Cool:15:90:100%:
+lidos:349:Dragon Dance :Dragon:Suporte:Cool:20:---:---:
+lidos:350:Rock Blast :Rock:Físico:Tough:10:25:80%:
+lidos:351:Shock Wave :Electric:Especial:Cool:20:60:---:
+lidos:352:Water Pulse :Water:Especial:Beauty:20:60:100%:
+lidos:353:Doom Desire :Steel:Especial:Cool:5:120:85%:
+lidos:354:Psycho Boost :Psychic:Especial:Smart:5:140:90%:
+lidos:355:Roost :Flying:Suporte:Cool:10:---:---:
+lidos:356:Gravity :Psychic:Suporte:Beauty:5:---:---:
+lidos:357:Miracle Eye :Psychic:Suporte:Cute:40:---:---:
+lidos:358:Wake-Up Slap :Fighting:Físico:Smart:10:60:100%:
+lidos:359:Hammer Arm :Fighting:Físico:Cool:10:100:90%:
+lidos:360:Gyro Ball :Steel:Físico:Beauty:5:Var.:100%:
+lidos:361:Healing Wish :Psychic:Suporte:Cute:10:---:---:
+lidos:362:Brine :Water:Especial:Smart:10:65:100%:
+lidos:363:Natural Gift :Normal:Físico:Cool:15:Var.:100%:
+lidos:364:Feint :Normal:Físico:Beauty:10:50:100%:
+lidos:365:Pluck :Flying:Físico:Cute:20:60:100%:
+lidos:366:Tailwind :Flying:Suporte:Smart:30:---:---:
+lidos:367:Acupressure :Normal:Suporte:Cool:30:---:---:
+lidos:368:Metal Burst :Steel:Físico:Beauty:10:Var.:100%:
+lidos:369:U-turn :Bug:Físico:Cute:20:70:100%:
+lidos:370:Close Combat :Fighting:Físico:Smart:5:120:100%:
+lidos:371:Payback :Dark:Físico:Cool:10:50:100%:
+lidos:372:Assurance :Dark:Físico:Beauty:10:50:100%:
+lidos:373:Embargo :Dark:Suporte:Cute:15:---:100%:
+lidos:374:Fling :Dark:Físico:Tough:10:Var.:100%:
+lidos:375:Psycho Shift :Psychic:Suporte:Cool:10:---:90%:
+lidos:376:Trump Card :Normal:Especial:Cool:5:Var.:---:
+lidos:377:Heal Block :Psychic:Suporte:Cute:15:---:100%:
+lidos:378:Wring Out :Normal:Especial:Smart:5:Var.:100%:
+lidos:379:Power Trick :Psychic:Suporte:Cool:10:---:---:
+lidos:380:Gastro Acid :Poison:Suporte:Beauty:10:---:100%:
+lidos:381:Lucky Chant :Normal:Suporte:Cute:30:---:---:
+lidos:382:Me First :Normal:Suporte:Cute:20:---:---:
+lidos:383:Copycat :Normal:Suporte:Cool:20:---:---:
+lidos:384:Power Swap :Psychic:Suporte:Beauty:10:---:---:
+lidos:385:Guard Swap :Psychic:Suporte:Cute:10:---:---:
+lidos:386:Punishment :Dark:Físico:Smart:5:Var.:100%:
+lidos:387:Last Resort :Normal:Físico:Cute:5:130:100%:
+lidos:388:Worry Seed :Grass:Suporte:Beauty:10:---:100%:
+lidos:389:Sucker Punch :Dark:Físico:Smart:5:80:100%:
+lidos:390:Toxic Spikes :Poison:Suporte:Smart:20:---:---:
+lidos:391:Heart Swap :Psychic:Suporte:Cool:10:---:---:
+lidos:392:Aqua Ring :Water:Suporte:Beauty:20:---:---:
+lidos:393:Magnet Rise :Electric:Suporte:Cute:10:---:---:
+lidos:394:Flare Blitz :Fire:Físico:Smart:15:120:100%:
+lidos:395:Force Palm :Fighting:Físico:Cool:10:60:100%:
+lidos:396:Aura Sphere :Fighting:Especial:Beauty:20:90:---:
+lidos:397:Rock Polish :Rock:Suporte:Tough:20:---:---:
+lidos:398:Poison Jab :Poison:Físico:Smart:20:80:100%:
+lidos:399:Dark Pulse :Dark:Especial:Cool:15:80:100%:
+lidos:400:Night Slash :Dark:Físico:Beauty:15:70:100%:
+lidos:401:Aqua Tail :Water:Físico:Cute:10:90:90%:
+lidos:402:Seed Bomb :Grass:Físico:Smart:15:80:100%:
+lidos:403:Air Slash :Flying:Especial:Cool:20:75:95%:
+lidos:404:X-Scissor :Bug:Físico:Beauty:15:80:100%:
+lidos:405:Bug Buzz :Bug:Especial:Cute:10:90:100%:
+lidos:406:Dragon Pulse :Dragon:Especial:Smart:10:90:100%:
+lidos:407:Dragon Rush :Dragon:Físico:Cool:10:100:75%:
+lidos:408:Power Gem :Rock:Especial:Beauty:20:70:100%:
+lidos:409:Drain Punch :Fighting:Físico:Beauty:5:60:100%:
+lidos:410:Vacuum Wave :Fighting:Especial:Smart:30:40:100%:
+lidos:411:Focus Blast :Fighting:Especial:Cool:5:120:70%:
+lidos:412:Energy Ball :Grass:Especial:Beauty:10:80:100%:
+lidos:413:Brave Bird :Flying:Físico:Cute:15:120:100%:
+lidos:414:Earth Power :Ground:Especial:Smart:10:90:100%:
+lidos:415:Switcheroo :Dark:Suporte:Cool:10:---:100%:
+lidos:416:Giga Impact :Normal:Físico:Beauty:5:150:90%:
+lidos:417:Nasty Plot :Dark:Suporte:Cute:20:---:---:
+lidos:418:Bullet Punch :Steel:Físico:Smart:30:40:100%:
+lidos:419:Avalanche :Ice:Físico:Cool:10:60:100%:
+lidos:420:Ice Shard :Ice:Físico:Beauty:30:40:100%:
+lidos:421:Shadow Claw :Ghost:Físico:Cute:15:70:100%:
+lidos:422:Thunder Fang :Electric:Físico:Smart:15:65:95%:
+lidos:423:Ice Fang :Ice:Físico:Cool:15:65:95%:
+lidos:424:Fire Fang :Fire:Físico:Beauty:15:65:95%:
+lidos:425:Shadow Sneak :Ghost:Físico:Smart:30:40:100%:
+lidos:426:Mud Bomb :Ground:Especial:Smart:10:65:85%:
+lidos:427:Psycho Cut :Psychic:Físico:Cool:20:70:100%:
+lidos:428:Zen Headbutt :Psychic:Físico:Beauty:15:80:90%:
+lidos:429:Mirror Shot :Steel:Especial:Cute:10:65:85%:
+lidos:430:Flash Cannon :Steel:Especial:Smart:10:80:100%:
+lidos:431:Rock Climb :Normal:Físico:Cool:20:90:85%:
+lidos:432:Defog :Flying:Suporte:Beauty:15:---:---:
+lidos:433:Trick Room :Psychic:Suporte:Cute:5:---:---:
+lidos:434:Draco Meteor :Dragon:Especial:Smart:5:140:90%:
+lidos:435:Discharge :Electric:Especial:Cool:15:80:100%:
+lidos:436:Lava Plume :Fire:Especial:Tough:15:80:100%:
+lidos:437:Leaf Storm :Grass:Especial:Cute:5:140:90%:
+lidos:438:Power Whip :Grass:Físico:Beauty:10:120:85%:
+lidos:439:Rock Wrecker :Rock:Físico:Tough:5:150:90%:
+lidos:440:Cross Poison :Poison:Físico:Cool:20:70:100%:
+lidos:441:Gunk Shot :Poison:Físico:Cool:5:120:70%:
+lidos:442:Iron Head :Steel:Físico:Tough:15:80:100%:
+lidos:443:Magnet Bomb :Steel:Físico:Cool:20:60:---:
+lidos:444:Stone Edge :Rock:Físico:Tough:5:100:80%:
+lidos:445:Captivate :Normal:Suporte:Beauty:20:---:100%:
+lidos:446:Stealth Rock :Rock:Suporte:Cool:20:---:---:
+lidos:447:Grass Knot :Grass:Especial:Smart:20:Var.:100%:
+lidos:448:Chatter :Flying:Especial:Smart:20:60:100%:
+lidos:449:Judgment :Normal:Especial:Smart:10:100:100%:
+lidos:450:Bug Bite :Bug:Físico:Tough:20:60:100%:
+lidos:451:Charge Beam :Electric:Especial:Beauty:10:50:90%:
+lidos:452:Wood Hammer :Grass:Físico:Tough:15:120:100%:
+lidos:453:Aqua Jet :Water:Físico:Beauty:20:40:100%:
+lidos:454:Attack Order :Bug:Físico:Smart:15:90:100%:
+lidos:455:Defend Order :Bug:Suporte:Smart:10:---:---:
+lidos:456:Heal Order :Bug:Suporte:Smart:10:---:---:
+lidos:457:Head Smash :Rock:Físico:Tough:5:150:80%:
+lidos:458:Double Hit :Normal:Físico:Smart:10:35:90%:
+lidos:459:Roar of Time :Dragon:Especial:Cool:5:150:90%:
+lidos:460:Spacial Rend :Dragon:Especial:Tough:5:100:95%:
+lidos:461:Lunar Dance :Psychic:Suporte:Beauty:10:---:---:
+lidos:462:Crush Grip :Normal:Físico:Tough:5:Var.:100%:
+lidos:463:Magma Storm :Fire:Especial:Tough:5:120:70%:
+lidos:464:Dark Void :Dark:Suporte:Smart:10:---:80%:
+lidos:465:Seed Flare :Grass:Especial:Cool:5:120:85%:
+lidos:466:Ominous Wind :Ghost:Especial:Smart:5:60:100%:
+lidos:467:Shadow Force :Ghost:Físico:Smart:5:120:100%:

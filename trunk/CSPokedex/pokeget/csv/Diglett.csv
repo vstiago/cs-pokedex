@@ -1,0 +1,88 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração RBY; Geração GSC; Geração ADV; Geração ADV; Geração DP;
+ Ru/Sa/Em; Fire/Leaf;
+ Lv.01; Scratch; Scratch; Scratch*Sand-Attack; ScratchSand-Attack; Scratch*Sand-Attack;
+ Lv.04;;;;; Growl;
+ Lv.05;; Growl; Growl; Growl;;
+ Lv.07;;;;; Astonish;
+ Lv.09;; Magnitude; Magnitude; Magnitude;;
+ Lv.12;;;;; Magnitude;
+ Lv.15; Growl;;;; Mud-Slap;
+ Lv.17;; Dig; Dig; Dig;;
+ Lv.18;;;;; Dig;
+ Lv.19; Dig;;;;;
+ Lv.21;;;; Fury Swipes;;
+ Lv.23;;;;; Sucker Punch;
+ Lv.24; Sand-Attack;;;;;
+ Lv.25;; Sand-Attack; Mud-Slap; Mud-Slap;;
+ Lv.26;;;;; Earth Power;
+ Lv.29;;;;; Mud Bomb;
+ Lv.31; Slash;;;;;
+ Lv.33;; Slash; Slash; Slash;;
+ Lv.34;;;;; Slash;
+ Lv.37;;;;; Earthquake;
+ Lv.40; Earthquake;;;; Fissure;
+ Lv.41;; Earthquake; Earthquake; Earthquake;;
+ Lv.49;; Fissure; Fissure; Fissure;;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ AncientPower; ✓; ✓; ✓;
+ Astonish;;; ✓;
+ Beat Up; ✓; ✓; ✓;
+ Faint Attack; ✓; ✓; ✓;
+ Mud Bomb;;; ✓;
+ Pursuit; ✓; ✓; ✓;
+ Rock Slide;; ✓; ✓;
+ Screech; ✓; ✓; ✓;
+ Uproar;; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ TM03;; Curse;;;
+ TM06; Toxic; Toxic; Toxic; Toxic;
+ TM08; Body Slam; Rock Smash;;;
+ TM09; Take Down;;;;
+ TM10; Double-Edge; Hidden Power; Hidden Power; Hidden Power;
+ TM11;; Sunny Day; Sunny Day; Sunny Day;
+ TM13;; Snore;;;
+ TM17;; Protect; Protect; Protect;
+ TM20; Rage; Endure;;;
+ TM21;; Frustration; Frustration; Frustration;
+ TM26; Earthquake; Earthquake; Earthquake; Earthquake;
+ TM27; Fissure; Return; Return; Return;
+ TM28; Dig; Dig; Dig; Dig;
+ TM31; Mimic; Mud-Slap;;;
+ TM32; Double Team; Double Team; Double Team; Double Team;
+ TM34; Bide; Swagger;;;
+ TM35;; Sleep Talk;;;
+ TM36;; Sludge Bomb; Sludge Bomb; Sludge Bomb;
+ TM37;;;; Sandstorm;
+ TM39;;; Rock Tomb; Rock Tomb;
+ TM40;;; Aerial Ace; Aerial Ace;
+ TM42;;; Facade; Facade;
+ TM43;;; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest; Rest;
+ TM45;; Attract; Attract; Attract;
+ TM46;; Thief; Thief; Thief;
+ TM48; Rock Slide;;;;
+ TM50; Substitute;;;;
+ TM58;;;; Endure;
+ TM65;;;; Shadow Claw;
+ TM76;;;; Stealth Rock;
+ TM78;;;; Captivate;
+ TM80;;;; Rock Slide;
+ TM82;;;; Sleep Talk;
+ TM83;;;; Natural Gift;
+ TM87;;;; Swagger;
+ TM90;;;; Substitute;
+ HM01; Cut; Cut; Cut; Cut;
+ HM06;;; Rock Smash; Rock Smash;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Double-Edge; Mimic; Rock Slide; Substitute
+Pokémon Emerald
+Body Slam; Double-Edge; Endure; Mimic; Mud-Slap; Rock Slide; Sleep Talk; Snore; Substitute; Swagger
+Pokémon XD
+Body Slam; Double-Edge; Mimic; Substitute; Swagger*

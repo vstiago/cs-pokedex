@@ -1,0 +1,85 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração ADV; Geração DP;
+ Lv.01; Knock Off; Knock Off;
+ Lv.05;; Screech;
+ Lv.08; Screech; Night Shade;
+ Lv.13; Night Shade; Curse;
+ Lv.16;; Spite;
+ Lv.20; Curse; Shadow Sneak;
+ Lv.23;; Will-O-Wisp;
+ Lv.25; Spite;;
+ Lv.28;; Faint Attack;
+ Lv.31;; Shadow Ball;
+ Lv.32; Will-O-Wisp;;
+ Lv.35;; Sucker Punch;
+ Lv.37; Faint Attack;;
+ Lv.38;; Embargo;
+ Lv.43;; Snatch;
+ Lv.44; Shadow Ball;;
+ Lv.46;; Grudge;
+ Lv.49; Snatch;;
+ Lv.50;; Trick;
+ Lv.56; Grudge;;
+
+  Egg Moves 
+ Golpe; Geração ADV; Geração DP;
+ Astonish; ✓; ✓;
+ Confuse Ray;; ✓;
+ Destiny Bond; ✓; ✓;
+ Disable; ✓; ✓;
+ Foresight; ✓; ✓;
+ Imprison; ✓; ✓;
+ Payback;; ✓;
+ Pursuit;; ✓;
+ Shadow Sneak;; ✓;
+
+  TMs e HMs 
+ TM; Geração ADV; Geração DP;
+ TM04; Calm Mind; Calm Mind;
+ TM06; Toxic; Toxic;
+ TM10; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day;
+ TM12; Taunt; Taunt;
+ TM17; Protect; Protect;
+ TM18; Rain Dance; Rain Dance;
+ TM21; Frustration; Frustration;
+ TM24; Thunderbolt; Thunderbolt;
+ TM25; Thunder; Thunder;
+ TM27; Return; Return;
+ TM29; Psychic; Psychic;
+ TM30; Shadow Ball; Shadow Ball;
+ TM32; Double Team; Double Team;
+ TM34; Shock Wave; Shock Wave;
+ TM41; Torment; Torment;
+ TM42; Facade; Facade;
+ TM43; Secret Power; Secret Power;
+ TM44; Rest; Rest;
+ TM45; Attract; Attract;
+ TM46; Thief; Thief;
+ TM48; Skill Swap; Skill Swap;
+ TM49; Snatch; Snatch;
+ TM57;; Charge Beam;
+ TM58;; Endure;
+ TM61;; Will-O-Wisp;
+ TM63;; Embargo;
+ TM66;; Payback;
+ TM70;; Flash;
+ TM73;; Thunder Wave;
+ TM77;; Psych Up;
+ TM78;; Captivate;
+ TM79;; Dark Pulse;
+ TM82;; Sleep Talk;
+ TM83;; Natural Gift;
+ TM85;; Dream Eater;
+ TM87;; Swagger;
+ TM90;; Substitute;
+ TM92;; Trick Room;
+ HM05; Flash;;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Double-Edge; Dream Eater; Mimic; Substitute; Thunder Wave
+Pokémon Emerald
+Body Slam; Double-Edge; Dream Eater; Endure; Icy Wind; Mimic; Psych Up; Sleep Talk; Snore; Substitute; Swagger; Thunder Wave
+Pokémon XD
+Body Slam; Double-Edge; Dream Eater; Icy Wind; Mimic; Nightmare; Substitute; Swagger; Thunder Wave*

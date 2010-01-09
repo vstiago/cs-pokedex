@@ -1,0 +1,80 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Tackle*Conversion*Conversion 2; Tackle*Conversion*Conversion 2; Tackle*Defense Curl*Conversion*Conversion 2;
+ Lv.07;;; Psybeam;
+ Lv.09; Agility; Agility;;
+ Lv.12; Psybeam; Psybeam; Agility;
+ Lv.18;;; Recover;
+ Lv.20; Recover; Recover;;
+ Lv.23;;; Magnet Rise;
+ Lv.24; Defense Curl; Defense Curl;;
+ Lv.29;;; Signal Beam;
+ Lv.32; Lock-On; Lock-On;;
+ Lv.34;;; Recycle;
+ Lv.36; Tri Attack; Tri Attack;;
+ Lv.40;;; Discharge;
+ Lv.44; Zap Cannon; Recycle;;
+ Lv.45;;; Lock-On;
+ Lv.48;; Zap Cannon;;
+ Lv.51;;; Tri Attack;
+ Lv.56;;; Magic Coat;
+ Lv.62;;; Zap Cannon;
+ Lv.67;;; Hyper Beam;
+
+  TMs e HMs 
+ TM; Geração GSC; Geração ADV; Geração DP;
+ TM03; Curse;;;
+ TM06; Toxic; Toxic; Toxic;
+ TM07; Zap Cannon;;;
+ TM09; Psych Up;;;
+ TM10; Hidden Power; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day; Sunny Day;
+ TM13; Snore; Ice Beam; Ice Beam;
+ TM14; Blizzard; Blizzard; Blizzard;
+ TM15; Hyper Beam; Hyper Beam; Hyper Beam;
+ TM16; Icy Wind;;;
+ TM17; Protect; Protect; Protect;
+ TM18; Rain Dance; Rain Dance; Rain Dance;
+ TM20; Endure;;;
+ TM21; Frustration; Frustration; Frustration;
+ TM22;; SolarBeam; SolarBeam;
+ TM23; Iron Tail; Iron Tail; Iron Tail;
+ TM24;; Thunderbolt; Thunderbolt;
+ TM25; Thunder; Thunder; Thunder;
+ TM27; Return; Return; Return;
+ TM29; Psychic; Psychic; Psychic;
+ TM30;; Shadow Ball; Shadow Ball;
+ TM32; Double Team; Double Team; Double Team;
+ TM34; Swagger; Shock Wave; Shock Wave;
+ TM35; Sleep Talk;;;
+ TM39; Swift;;;
+ TM40; Defense Curl; Aerial Ace; Aerial Ace;
+ TM42; Dream Eater; Facade; Facade;
+ TM43;; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest;
+ TM46; Thief; Thief; Thief;
+ TM50; Nightmare;;;
+ TM57;;; Charge Beam;
+ TM58;;; Endure;
+ TM67;;; Recycle;
+ TM68;;; Giga Impact;
+ TM70;;; Flash;
+ TM73;;; Thunder Wave;
+ TM77;;; Psych Up;
+ TM82;;; Sleep Talk;
+ TM83;;; Natural Gift;
+ TM85;;; Dream Eater;
+ TM87;;; Swagger;
+ TM90;;; Substitute;
+ TM92;;; Trick Room;
+ HM05; Flash; Flash;;
+
+  Tutores 
+Pokémon Crystal
+Ice Beam; Thunderbolt
+Pokémon FireRed / Pokémon LeafGreen
+Double-Edge; Dream Eater; Mimic; Substitute; Thunder Wave
+Pokémon Emerald
+Defense Curl; Double-Edge; Dream Eater; Endure; Icy Wind; Mimic; Psych Up; Sleep Talk; Snore; Substitute; Swagger; Swift; Thunder Wave
+Pokémon XD
+Double-Edge; Dream Eater; Icy Wind; Mimic; Nightmare; Substitute; Swagger; Thunder Wave*

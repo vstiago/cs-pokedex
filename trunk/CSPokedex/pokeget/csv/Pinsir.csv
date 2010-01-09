@@ -1,0 +1,94 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração RBY; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ Red/Blue; Yellow;
+ Lv.01; ViceGrip; ViceGrip; ViceGrip; ViceGrip*Focus Energy; ViceGrip*Focus Energy;
+ Lv.04;;;;; Bind;
+ Lv.07;;; Focus Energy; Bind;;
+ Lv.08;;;;; Seismic Toss;
+ Lv.13;;; Bind; Seismic Toss; Harden;
+ Lv.18;;;;; Revenge;
+ Lv.19;;; Seismic Toss; Harden;;
+ Lv.21;; Bind;;; Brick Break;
+ Lv.25; Seismic Toss; Seismic Toss; Harden; Revenge; Vital Throw;
+ Lv.30; Guillotine; Guillotine;;; X-Scissor;
+ Lv.31;;; Guillotine; Brick Break;;
+ Lv.35;;;;; Thrash;
+ Lv.36; Focus Energy; Focus Energy;;;;
+ Lv.37;;; Submission; Guillotine;;
+ Lv.38;;;;; Swords Dance;
+ Lv.42;;;;; Submission;
+ Lv.43; Harden; Harden; Swords Dance; Submission;;
+ Lv.47;;;;; Guillotine;
+ Lv.49; Slash; Slash;; Swords Dance;;
+ Lv.52;;;;; Superpower;
+ Lv.54; Swords Dance; Swords Dance;;;;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Close Combat;;; ✓;
+ Faint Attack;; ✓; ✓;
+ False Swipe;; ✓; ✓;
+ Feint;;; ✓;
+ Flail; ✓; ✓; ✓;
+ Fury Attack; ✓; ✓; ✓;
+ Quick Attack;;; ✓;
+
+  TMs e HMs 
+ TM; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ TM01;;; Focus Punch; Focus Punch;
+ TM02;; Headbutt;;;
+ TM03; Swords Dance; Curse;;;
+ TM06; Toxic; Toxic; Toxic; Toxic;
+ TM08; Body Slam; Rock Smash; Bulk Up; Bulk Up;
+ TM09; Take Down;;;;
+ TM10; Double-Edge; Hidden Power; Hidden Power; Hidden Power;
+ TM11;; Sunny Day; Sunny Day; Sunny Day;
+ TM13;; Snore;;;
+ TM15; Hyper Beam; Hyper Beam; Hyper Beam; Hyper Beam;
+ TM17; Submission; Protect; Protect; Protect;
+ TM18;;; Rain Dance; Rain Dance;
+ TM19; Seismic Toss;;;;
+ TM20; Rage; Endure;;;
+ TM21;; Frustration; Frustration; Frustration;
+ TM26;;; Earthquake; Earthquake;
+ TM27;; Return; Return; Return;
+ TM28;;; Dig; Dig;
+ TM31; Mimic;; Brick Break; Brick Break;
+ TM32; Double Team; Double Team; Double Team; Double Team;
+ TM34; Bide; Swagger;;;
+ TM35;; Sleep Talk;;;
+ TM39;;; Rock Tomb; Rock Tomb;
+ TM42;;; Facade; Facade;
+ TM43;;; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest; Rest;
+ TM45;; Attract; Attract; Attract;
+ TM46;; Thief; Thief; Thief;
+ TM49;; Fury Cutter;;;
+ TM50; Substitute;;;;
+ TM52;;;; Focus Blast;
+ TM54;;;; False Swipe;
+ TM56;;;; Fling;
+ TM58;;;; Endure;
+ TM68;;;; Giga Impact;
+ TM71;;;; Stone Edge;
+ TM75;;;; Swords Dance;
+ TM76;;;; Stealth Rock;
+ TM78;;;; Captivate;
+ TM80;;;; Rock Slide;
+ TM81;;;; X-Scissor;
+ TM82;;;; Sleep Talk;
+ TM83;;;; Natural Gift;
+ TM87;;;; Swagger;
+ TM90;;;; Substitute;
+ HM01; Cut; Cut; Cut; Cut;
+ HM04; Strength; Strength; Strength; Strength;
+ HM06;;; Rock Smash; Rock Smash;
+ HM08;;;; Rock Climb;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Double-Edge; Mimic; Rock Slide; Seismic Toss; Substitute; Swords Dance
+Pokémon Emerald
+Body Slam; Double-Edge; Endure; Fury Cutter; Mimic; Rock Slide; Seismic Toss; Sleep Talk; Snore; Substitute; Swagger; Swords Dance
+Pokémon XD
+Body Slam; Double-Edge; Mimic; Seismic Toss; Substitute; Swagger*

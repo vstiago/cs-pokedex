@@ -1,0 +1,87 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Rock Throw*Mimic; Rock Throw*Mimic; Low Kick*Rock Throw*Flail*Copycat*Wood Hammer;
+ Lv.06;;; Flail;
+ Lv.09;; Flail; Low Kick;
+ Lv.10; Flail;;;
+ Lv.14;;; Rock Throw;
+ Lv.17;; Low Kick; Mimic;
+ Lv.19; Low Kick;;;
+ Lv.22;;; Block;
+ Lv.25;; Rock Slide; Faint Attack;
+ Lv.28; Rock Slide;;;
+ Lv.30;;; Rock Tomb;
+ Lv.33;; Block; Rock Slide;
+ Lv.37; Faint Attack;;;
+ Lv.38;;; Slam;
+ Lv.41;; Faint Attack; Sucker Punch;
+ Lv.46; Slam;; Double-Edge;
+ Lv.49;; Slam; Hammer Arm;
+ Lv.57;; Double-Edge;;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Defense Curl;;; ✓;
+ Harden;;; ✓;
+ Headbutt;;; ✓;
+ Rollout;;; ✓;
+ Sand Tomb;;; ✓;
+ Selfdestruct; ✓; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração GSC; Geração ADV; Geração DP;
+ TM01; DynamicPunch; Focus Punch; Focus Punch;
+ TM02; Headbutt;;;
+ TM03; Curse;;;
+ TM04; Rollout; Calm Mind; Calm Mind;
+ TM06; Toxic; Toxic; Toxic;
+ TM08; Rock Smash;;;
+ TM09; Psych Up;;;
+ TM10; Hidden Power; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day; Sunny Day;
+ TM12;; Taunt; Taunt;
+ TM13; Snore;;;
+ TM17; Protect; Protect; Protect;
+ TM20; Endure;;;
+ TM21; Frustration; Frustration; Frustration;
+ TM26; Earthquake; Earthquake; Earthquake;
+ TM27; Return; Return; Return;
+ TM28; Dig; Dig; Dig;
+ TM31; Mud-Slap; Brick Break; Brick Break;
+ TM32; Double Team; Double Team; Double Team;
+ TM33; Ice Punch;;;
+ TM34; Swagger;;;
+ TM35; Sleep Talk;;;
+ TM37; Sandstorm; Sandstorm; Sandstorm;
+ TM39;; Rock Tomb; Rock Tomb;
+ TM40; Defense Curl;;;
+ TM41; ThunderPunch;; Torment;
+ TM42;; Facade; Facade;
+ TM43;; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest;
+ TM45; Attract; Attract; Attract;
+ TM46; Thief; Thief; Thief;
+ TM48; Fire Punch;;;
+ TM56;;; Fling;
+ TM58;;; Endure;
+ TM64;;; Explosion;
+ TM69;;; Rock Polish;
+ TM71;;; Stone Edge;
+ TM76;;; Stealth Rock;
+ TM77;;; Psych Up;
+ TM78;;; Captivate;
+ TM80;;; Rock Slide;
+ TM82;;; Sleep Talk;
+ TM83;;; Natural Gift;
+ TM87;;; Swagger;
+ TM90;;; Substitute;
+ HM04; Strength; Strength; Strength;
+ HM06;; Rock Smash; Rock Smash;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Counter; Double-Edge; Explosion; Mega Kick; Mega Punch; Mimic; Rock Slide; Seismic Toss; Substitute
+Pokémon Emerald
+Body Slam; Counter; Defense Curl; Double-Edge; DynamicPunch; Endure; Explosion; Fire Punch; Ice Punch; Mega Kick; Mega Punch; Mimic; Mud-Slap; Psych Up; Rock Slide; Rollout; Seismic Toss; Sleep Talk; Snore; Substitute; Swagger; ThunderPunch
+Pokémon XD
+Body Slam; Double-Edge; Mimic; Seismic Toss; Selfdestruct; Substitute; Swagger*

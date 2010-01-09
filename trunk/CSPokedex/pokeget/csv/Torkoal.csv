@@ -1,0 +1,78 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração ADV; Geração DP;
+ Lv.01; Ember; Ember;
+ Lv.04; Smog; Smog;
+ Lv.07; Curse; Withdraw;
+ Lv.12;; Curse;
+ Lv.14; SmokeScreen;;
+ Lv.17; Fire Spin; Fire Spin;
+ Lv.20; Body Slam; SmokeScreen;
+ Lv.23;; Rapid Spin;
+ Lv.27; Protect;;
+ Lv.28;; Flamethrower;
+ Lv.30; Flamethrower;;
+ Lv.33; Iron Defense; Body Slam;
+ Lv.36;; Protect;
+ Lv.39;; Lava Plume;
+ Lv.40; Amnesia;;
+ Lv.43; Flail;;
+ Lv.44;; Iron Defense;
+ Lv.46; Heat Wave;;
+ Lv.49;; Amnesia;
+ Lv.52;; Flail;
+ Lv.55;; Heat Wave;
+
+  Egg Moves 
+ Golpe; Geração ADV; Geração DP;
+ Earthquake;; ✓;
+ Endure; ✓; ✓;
+ Eruption; ✓; ✓;
+ Fissure;; ✓;
+ Sleep Talk; ✓; ✓;
+ Yawn; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração ADV; Geração DP;
+ TM06; Toxic; Toxic;
+ TM10; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day;
+ TM15;; Hyper Beam;
+ TM17; Protect; Protect;
+ TM21; Frustration; Frustration;
+ TM22;; SolarBeam;
+ TM23; Iron Tail; Iron Tail;
+ TM26;; Earthquake;
+ TM27; Return; Return;
+ TM32; Double Team; Double Team;
+ TM35; Flamethrower; Flamethrower;
+ TM36; Sludge Bomb; Sludge Bomb;
+ TM38; Fire Blast; Fire Blast;
+ TM39;; Rock Tomb;
+ TM42; Facade; Facade;
+ TM43; Secret Power; Secret Power;
+ TM44; Rest; Rest;
+ TM45; Attract; Attract;
+ TM50; Overheat; Overheat;
+ TM58;; Endure;
+ TM61;; Will-O-Wisp;
+ TM64;; Explosion;
+ TM68;; Giga Impact;
+ TM71;; Stone Edge;
+ TM74;; Gyro Ball;
+ TM76;; Stealth Rock;
+ TM78;; Captivate;
+ TM80;; Rock Slide;
+ TM82;; Sleep Talk;
+ TM83;; Natural Gift;
+ TM87;; Swagger;
+ TM90;; Substitute;
+ HM04; Strength; Strength;
+ HM06; Rock Smash; Rock Smash;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Double-Edge; Explosion; Mimic; Rock Slide; Substitute
+Pokémon Emerald
+Body Slam; Double-Edge; Endure; Explosion; Mimic; Mud-Slap; Rock Slide; Sleep Talk; Snore; Substitute; Swagger
+Pokémon XD
+Body Slam; Double-Edge; Mimic; Selfdestruct; Substitute; Swagger*

@@ -1,0 +1,79 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Fury Attack; Fury Attack; Fury Attack; Fury Attack;
+ Lv.10;; Fury Attack; Fury Attack; Fury Attack;
+ Lv.12; Fury Attack;;;;
+ Lv.13;;;; Focus Energy;
+ Lv.15;; Focus Energy; Focus Energy;;
+ Lv.16; Focus Energy;;; Twineedle;
+ Lv.19;;;; Rage;
+ Lv.20; Twineedle; Twineedle; Twineedle;;
+ Lv.22;;;; Pursuit;
+ Lv.25; Rage; Rage; Rage; Toxic Spikes;
+ Lv.28;;;; Pin Missile;
+ Lv.30; Pin Missile; Pursuit; Pursuit;;
+ Lv.31;;;; Agility;
+ Lv.34;;;; Assurance;
+ Lv.35; Agility; Pin Missile; Pin Missile;;
+ Lv.37;;;; Poison Jab;
+ Lv.40;; Agility; Agility; Endeavor;
+ Lv.45;;; Endeavor;;
+
+  TMs e HMs 
+ TM; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ TM03; Swords Dance; Curse;;;
+ TM06; Toxic; Toxic; Toxic; Toxic;
+ TM09; Take Down;;;;
+ TM10; Double-Edge; Hidden Power; Hidden Power; Hidden Power;
+ TM11;; Sunny Day; Sunny Day; Sunny Day;
+ TM12;; Sweet Scent;;;
+ TM13;; Snore;;;
+ TM15; Hyper Beam; Hyper Beam; Hyper Beam; Hyper Beam;
+ TM17;; Protect; Protect; Protect;
+ TM19;; Giga Drain; Giga Drain; Giga Drain;
+ TM20; Rage; Endure;;;
+ TM21; Mega Drain; Frustration; Frustration; Frustration;
+ TM22;;; SolarBeam; SolarBeam;
+ TM27;; Return; Return; Return;
+ TM31; Mimic;; Brick Break; Brick Break;
+ TM32; Double Team; Double Team; Double Team; Double Team;
+ TM33; Reflect;;;;
+ TM34; Bide; Swagger;;;
+ TM35;; Sleep Talk;;;
+ TM36;; Sludge Bomb; Sludge Bomb; Sludge Bomb;
+ TM39; Swift; Swift;;;
+ TM40; Skull Bash;; Aerial Ace; Aerial Ace;
+ TM42;;; Facade; Facade;
+ TM43;;; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest; Rest;
+ TM45;; Attract; Attract; Attract;
+ TM46;;; Thief; Thief;
+ TM49;; Fury Cutter;;;
+ TM50; Substitute;;;;
+ TM51;;;; Roost;
+ TM54;;;; False Swipe;
+ TM58;;;; Endure;
+ TM62;;;; Silver Wind;
+ TM66;;;; Payback;
+ TM68;;;; Giga Impact;
+ TM70;;;; Flash;
+ TM75;;;; Swords Dance;
+ TM78;;;; Captivate;
+ TM81;;;; X-Scissor;
+ TM82;;;; Sleep Talk;
+ TM83;;;; Natural Gift;
+ TM84;;;; Poison Jab;
+ TM87;;;; Swagger;
+ TM89;;;; U-turn;
+ TM90;;;; Substitute;
+ HM01; Cut; Cut; Cut; Cut;
+ HM05;;;; Defog;
+ HM06;;; Rock Smash; Rock Smash;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Double-Edge; Mimic; Substitute; Swords Dance
+Pokémon Emerald
+Double-Edge; Endure; Fury Cutter; Mimic; Sleep Talk; Snore; Substitute; Swagger; Swift; Swords Dance
+Pokémon XD
+Double-Edge; Mimic; Substitute; Swagger*

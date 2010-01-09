@@ -1,0 +1,103 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração GSC; Geração ADV; Geração ADV; Geração DP;
+ Ru/Sa/Em; Fire/Leaf;
+ Lv.01; Tackle; Tackle; Tackle; Tackle;
+ Lv.03;;;; Leer;
+ Lv.07;; Leer; Leer; Astonish;
+ Lv.08; Leer;;;;
+ Lv.10;;;; Hypnosis;
+ Lv.11;;; Astonish;;
+ Lv.13;; Astonish;; Stomp;
+ Lv.15; Hypnosis;;;;
+ Lv.16;;;; Sand-Attack;
+ Lv.17;;; Hypnosis;;
+ Lv.19;; Hypnosis;;;
+ Lv.21;;; Stomp; Take Down;
+ Lv.23; Stomp;;; Confuse Ray;
+ Lv.25;; Stomp;;;
+ Lv.27;;; Sand-Attack; Calm Mind;
+ Lv.31; Sand-Attack; Sand-Attack; Role Play;;
+ Lv.33;;;; Role Play;
+ Lv.37;; Take Down; Take Down;;
+ Lv.38;;;; Zen Headbutt;
+ Lv.40; Take Down;;;;
+ Lv.41;;; Confuse Ray;;
+ Lv.43;; Confuse Ray;; Imprison;
+ Lv.47;;; Calm Mind;;
+ Lv.49; Confuse Ray; Calm Mind;; Captivate;
+ Lv.53;;;; Me First;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Bite; ✓; ✓; ✓;
+ Disable; ✓; ✓; ✓;
+ Double Kick;;; ✓;
+ Extrasensory;; ✓; ✓;
+ Light Screen; ✓;;;
+ Psych Up;; ✓; ✓;
+ Reflect; ✓;;;
+ Spite; ✓; ✓; ✓;
+ Swagger;; ✓; ✓;
+ Thrash;;; ✓;
+ Zen Headbutt;;; ✓;
+
+  TMs e HMs 
+ TM; Geração GSC; Geração ADV; Geração DP;
+ TM02; Headbutt;;;
+ TM03; Curse;;;
+ TM04;; Calm Mind; Calm Mind;
+ TM05; Roar; Roar; Roar;
+ TM06; Toxic; Toxic; Toxic;
+ TM09; Psych Up;;;
+ TM10; Hidden Power; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day; Sunny Day;
+ TM13; Snore;;;
+ TM16;; Light Screen; Light Screen;
+ TM17; Protect; Protect; Protect;
+ TM18; Rain Dance; Rain Dance; Rain Dance;
+ TM20; Endure;;;
+ TM21; Frustration; Frustration; Frustration;
+ TM22;; SolarBeam; SolarBeam;
+ TM23;; Iron Tail; Iron Tail;
+ TM24;; Thunderbolt; Thunderbolt;
+ TM25;; Thunder; Thunder;
+ TM26; Earthquake; Earthquake; Earthquake;
+ TM27; Return; Return; Return;
+ TM29; Psychic; Psychic; Psychic;
+ TM30;; Shadow Ball; Shadow Ball;
+ TM31; Mud-Slap;;;
+ TM32; Double Team; Double Team; Double Team;
+ TM33;; Reflect; Reflect;
+ TM34; Swagger; Shock Wave; Shock Wave;
+ TM35; Sleep Talk;;;
+ TM39; Swift;;;
+ TM42; Dream Eater; Facade; Facade;
+ TM43; Detect; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest;
+ TM45; Attract; Attract; Attract;
+ TM46; Thief; Thief; Thief;
+ TM48;; Skill Swap; Skill Swap;
+ TM50; Nightmare;;;
+ TM53;;; Energy Ball;
+ TM57;;; Charge Beam;
+ TM58;;; Endure;
+ TM68;;; Giga Impact;
+ TM70;;; Flash;
+ TM73;;; Thunder Wave;
+ TM77;;; Psych Up;
+ TM78;;; Captivate;
+ TM82;;; Sleep Talk;
+ TM83;;; Natural Gift;
+ TM85;;; Dream Eater;
+ TM87;;; Swagger;
+ TM90;;; Substitute;
+ TM92;;; Trick Room;
+ HM05; Flash; Flash;;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Double-Edge; Dream Eater; Mimic; Substitute; Thunder Wave
+Pokémon Emerald
+Body Slam; Double-Edge; Dream Eater; Endure; Mimic; Mud-Slap; Psych Up; Sleep Talk; Snore; Substitute; Swagger; Swift; Thunder Wave
+Pokémon XD
+Body Slam; Double-Edge; Dream Eater; Mimic; Nightmare; Substitute; Swagger; Thunder Wave*

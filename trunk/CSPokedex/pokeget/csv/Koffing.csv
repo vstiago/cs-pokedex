@@ -1,0 +1,92 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Tackle*Smog; Tackle*Poison Gas; Tackle*Poison Gas; Tackle*Poison Gas;
+ Lv.06;;;; Smog;
+ Lv.09;; Smog; Smog;;
+ Lv.10;;;; SmokeScreen;
+ Lv.15;;;; Assurance;
+ Lv.17;; Selfdestruct; Selfdestruct;;
+ Lv.19;;;; Selfdestruct;
+ Lv.21;; Sludge; Sludge;;
+ Lv.24;;;; Sludge;
+ Lv.25;; SmokeScreen; SmokeScreen;;
+ Lv.28;;;; Haze;
+ Lv.32; Sludge;;;;
+ Lv.33;; Haze; Haze; Gyro Ball;
+ Lv.37; SmokeScreen;;; Explosion;
+ Lv.40; Selfdestruct;;;;
+ Lv.41;; Explosion; Explosion;;
+ Lv.42;;;; Sludge Bomb;
+ Lv.45; Haze; Destiny Bond; Destiny Bond;;
+ Lv.46;;;; Destiny Bond;
+ Lv.48; Explosion;;;;
+ Lv.49;;; Memento;;
+ Lv.51;;;; Memento;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Curse;;; ✓;
+ Destiny Bond; ✓; ✓; ✓;
+ Grudge;;; ✓;
+ Pain Split; ✓; ✓; ✓;
+ Psybeam; ✓; ✓; ✓;
+ Psywave; ✓; ✓; ✓;
+ Screech; ✓; ✓; ✓;
+ Spite;;; ✓;
+ Will-O-Wisp;; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ TM03;; Curse;;;
+ TM04;; Rollout;;;
+ TM06; Toxic; Toxic; Toxic; Toxic;
+ TM07;; Zap Cannon;;;
+ TM10;; Hidden Power; Hidden Power; Hidden Power;
+ TM11;; Sunny Day; Sunny Day; Sunny Day;
+ TM12;;; Taunt; Taunt;
+ TM13;; Snore;;;
+ TM17;; Protect; Protect; Protect;
+ TM18;;; Rain Dance; Rain Dance;
+ TM20; Rage; Endure;;;
+ TM21;; Frustration; Frustration; Frustration;
+ TM24; Thunderbolt;; Thunderbolt; Thunderbolt;
+ TM25; Thunder; Thunder; Thunder; Thunder;
+ TM27;; Return; Return; Return;
+ TM30;;; Shadow Ball; Shadow Ball;
+ TM31; Mimic;;;;
+ TM32; Double Team; Double Team; Double Team; Double Team;
+ TM34; Bide; Swagger; Shock Wave; Shock Wave;
+ TM35;; Sleep Talk; Flamethrower; Flamethrower;
+ TM36; Selfdestruct; Sludge Bomb; Sludge Bomb; Sludge Bomb;
+ TM38; Fire Blast; Fire Blast; Fire Blast; Fire Blast;
+ TM41;;; Torment; Torment;
+ TM42;;; Facade; Facade;
+ TM43;;; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest; Rest;
+ TM45;; Attract; Attract; Attract;
+ TM46;; Thief; Thief; Thief;
+ TM47; Explosion;;;;
+ TM50; Substitute;;;;
+ TM58;;;; Endure;
+ TM61;;;; Will-O-Wisp;
+ TM64;;;; Explosion;
+ TM66;;;; Payback;
+ TM70;;;; Flash;
+ TM74;;;; Gyro Ball;
+ TM78;;;; Captivate;
+ TM79;;;; Dark Pulse;
+ TM82;;;; Sleep Talk;
+ TM83;;;; Natural Gift;
+ TM87;;;; Swagger;
+ TM90;;;; Substitute;
+ HM05;;; Flash;;
+
+  Tutores 
+Pokémon Crystal
+Flamethrower; Thunderbolt
+Pokémon FireRed / Pokémon LeafGreen
+Explosion; Mimic; Substitute
+Pokémon Emerald
+Endure; Explosion; Mimic; Rollout; Sleep Talk; Snore; Substitute; Swagger
+Pokémon XD
+Mimic; Selfdestruct; Substitute; Swagger*

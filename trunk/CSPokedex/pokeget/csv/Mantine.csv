@@ -1,0 +1,88 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Tackle*Bubble; Tackle*Bubble; Tackle*Supersonic*Psybeam*BubbleBeam*Bubble*Signal Beam*Bullet Seed;
+ Lv.04;;; Supersonic;
+ Lv.08;; Supersonic;;
+ Lv.10; Supersonic;; BubbleBeam;
+ Lv.13;;; Headbutt;
+ Lv.15;; BubbleBeam;;
+ Lv.18; BubbleBeam;;;
+ Lv.19;;; Agility;
+ Lv.22;; Take Down; Wing Attack;
+ Lv.25; Take Down;;;
+ Lv.28;;; Water Pulse;
+ Lv.29;; Agility;;
+ Lv.31;;; Take Down;
+ Lv.32; Agility;;;
+ Lv.36;; Wing Attack;;
+ Lv.37;;; Confuse Ray;
+ Lv.40; Wing Attack;; Bounce;
+ Lv.43;; Water Pulse;;
+ Lv.46;;; Aqua Ring;
+ Lv.49; Confuse Ray;; Hydro Pump;
+ Lv.50;; Confuse Ray;;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Haze; ✓; ✓; ✓;
+ Hydro Pump; ✓; ✓; ✓;
+ Mirror Coat;;; ✓;
+ Mud Sport;; ✓; ✓;
+ Rock Slide;; ✓; ✓;
+ Slam; ✓; ✓; ✓;
+ Splash;;; ✓;
+ Twister; ✓; ✓; ✓;
+ Water Sport;;; ✓;
+
+  TMs e HMs 
+ TM; Geração GSC; Geração ADV; Geração DP;
+ TM02; Headbutt;;;
+ TM03; Curse; Water Pulse; Water Pulse;
+ TM06; Toxic; Toxic; Toxic;
+ TM07;; Hail; Hail;
+ TM09;;; Bullet Seed;
+ TM10; Hidden Power; Hidden Power; Hidden Power;
+ TM13; Snore; Ice Beam; Ice Beam;
+ TM14; Blizzard; Blizzard; Blizzard;
+ TM15;;; Hyper Beam;
+ TM16; Icy Wind;;;
+ TM17; Protect; Protect; Protect;
+ TM18; Rain Dance; Rain Dance; Rain Dance;
+ TM20; Endure;;;
+ TM21; Frustration; Frustration; Frustration;
+ TM26;; Earthquake; Earthquake;
+ TM27; Return; Return; Return;
+ TM31; Mud-Slap;;;
+ TM32; Double Team; Double Team; Double Team;
+ TM34; Swagger;;;
+ TM35; Sleep Talk;;;
+ TM39; Swift;; Rock Tomb;
+ TM40;; Aerial Ace; Aerial Ace;
+ TM42;; Facade; Facade;
+ TM43;; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest;
+ TM45; Attract; Attract; Attract;
+ TM55;;; Brine;
+ TM58;;; Endure;
+ TM68;;; Giga Impact;
+ TM78;;; Captivate;
+ TM80;;; Rock Slide;
+ TM82;;; Sleep Talk;
+ TM83;;; Natural Gift;
+ TM87;;; Swagger;
+ TM90;;; Substitute;
+ HM03; Surf; Surf; Surf;
+ HM05;;; Defog;
+ HM06; Whirlpool;;;
+ HM07; Waterfall; Waterfall; Waterfall;
+ HM08;; Dive;;
+
+  Tutores 
+Pokémon Crystal
+Ice Beam
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Double-Edge; Mimic; Substitute
+Pokémon Emerald
+Body Slam; Double-Edge; Endure; Icy Wind; Mimic; Mud-Slap; Sleep Talk; Snore; Substitute; Swagger; Swift
+Pokémon XD
+Body Slam; Double-Edge; Icy Wind; Mimic; Substitute; Swagger*

@@ -1,0 +1,104 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Scratch*Tail Whip; Scratch*Tail Whip; Scratch*Tail Whip;
+ Lv.04;;; Sand-Attack;
+ Lv.06; Sand-Attack; Sand-Attack;;
+ Lv.08;;; Astonish;
+ Lv.11;;; Baton Pass;
+ Lv.12; Baton Pass;;;
+ Lv.13;; Astonish;;
+ Lv.15;;; Tickle;
+ Lv.18;; Baton Pass; Fury Swipes;
+ Lv.19; Fury Swipes;;;
+ Lv.22;;; Swift;
+ Lv.25;; Tickle; Screech;
+ Lv.27; Swift;;;
+ Lv.29;;; Agility;
+ Lv.31;; Fury Swipes;;
+ Lv.32;;; Double Hit;
+ Lv.36; Screech;; Fling;
+ Lv.38;; Swift;;
+ Lv.39;;; Nasty Plot;
+ Lv.43;; Screech; Last Resort;
+ Lv.46; Agility;;;
+ Lv.50;; Agility;;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Agility; ✓; ✓; ✓;
+ Beat Up; ✓; ✓; ✓;
+ Bounce;;; ✓;
+ Counter; ✓; ✓; ✓;
+ Covet;;; ✓;
+ DoubleSlap; ✓; ✓; ✓;
+ Fake Out;;; ✓;
+ Pursuit; ✓; ✓; ✓;
+ Screech; ✓; ✓; ✓;
+ Slam; ✓; ✓; ✓;
+ Spite; ✓; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração GSC; Geração ADV; Geração DP;
+ TM01; DynamicPunch; Focus Punch; Focus Punch;
+ TM02; Headbutt;;;
+ TM03; Curse; Water Pulse; Water Pulse;
+ TM06; Toxic; Toxic; Toxic;
+ TM07; Zap Cannon;;;
+ TM08; Rock Smash;;;
+ TM10; Hidden Power; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day; Sunny Day;
+ TM12;; Taunt; Taunt;
+ TM13; Snore;;;
+ TM17; Protect; Protect; Protect;
+ TM18;; Rain Dance; Rain Dance;
+ TM20; Endure;;;
+ TM21; Frustration; Frustration; Frustration;
+ TM22;; SolarBeam; SolarBeam;
+ TM23; Iron Tail; Iron Tail; Iron Tail;
+ TM24;; Thunderbolt; Thunderbolt;
+ TM25; Thunder; Thunder; Thunder;
+ TM27; Return; Return; Return;
+ TM28;; Dig; Dig;
+ TM30; Shadow Ball; Shadow Ball; Shadow Ball;
+ TM31; Mud-Slap; Brick Break; Brick Break;
+ TM32; Double Team; Double Team; Double Team;
+ TM33; Ice Punch;;;
+ TM34; Swagger; Shock Wave; Shock Wave;
+ TM35; Sleep Talk;;;
+ TM39; Swift;;;
+ TM40; Defense Curl; Aerial Ace; Aerial Ace;
+ TM41; ThunderPunch;;;
+ TM42; Dream Eater; Facade; Facade;
+ TM43; Detect; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest;
+ TM45; Attract; Attract; Attract;
+ TM46; Thief; Thief; Thief;
+ TM48; Fire Punch;;;
+ TM49; Fury Cutter; Snatch; Snatch;
+ TM50; Nightmare;;;
+ TM56;;; Fling;
+ TM58;;; Endure;
+ TM65;;; Shadow Claw;
+ TM66;;; Payback;
+ TM73;;; Thunder Wave;
+ TM78;;; Captivate;
+ TM82;;; Sleep Talk;
+ TM83;;; Natural Gift;
+ TM85;;; Dream Eater;
+ TM86;;; Grass Knot;
+ TM87;;; Swagger;
+ TM89;;; U-turn;
+ TM90;;; Substitute;
+ HM01; Cut; Cut; Cut;
+ HM04; Strength; Strength; Strength;
+ HM06;; Rock Smash; Rock Smash;
+
+  Tutores 
+Pokémon Crystal
+Thunderbolt
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Counter; Double-Edge; Dream Eater; Mega Kick; Mega Punch; Metronome; Mimic; Seismic Toss; Substitute; Thunder Wave
+Pokémon Emerald
+Body Slam; Counter; Defense Curl; Double-Edge; Dream Eater; DynamicPunch; Endure; Fire Punch; Fury Cutter; Ice Punch; Mega Kick; Mega Punch; Metronome; Mimic; Mud-Slap; Seismic Toss; Sleep Talk; Snore; Substitute; Swagger; Swift; Thunder Wave; ThunderPunch
+Pokémon XD
+Body Slam; Double-Edge; Dream Eater; Mimic; Nightmare; Seismic Toss; Substitute; Swagger; Thunder Wave*

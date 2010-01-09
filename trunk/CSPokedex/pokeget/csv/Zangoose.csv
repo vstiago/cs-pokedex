@@ -1,0 +1,99 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração ADV; Geração DP;
+ Lv.01; Scratch; Scratch*Leer;
+ Lv.04; Leer;;
+ Lv.05;; Quick Attack;
+ Lv.07; Quick Attack;;
+ Lv.09;; Swords Dance;
+ Lv.10; Swords Dance;;
+ Lv.13; Fury Cutter;;
+ Lv.14;; Fury Cutter;
+ Lv.18;; Slash;
+ Lv.19; Slash;;
+ Lv.22;; Pursuit;
+ Lv.25; Pursuit;;
+ Lv.27;; Embargo;
+ Lv.31; Crush Claw; Crush Claw;
+ Lv.35;; Taunt;
+ Lv.37; Taunt;;
+ Lv.40;; Detect;
+ Lv.44;; False Swipe;
+ Lv.46; Detect;;
+ Lv.48;; X-Scissor;
+ Lv.53;; Close Combat;
+ Lv.55; False Swipe;;
+
+  Egg Moves 
+ Golpe; Geração ADV; Geração DP;
+ Counter; ✓; ✓;
+ Curse; ✓; ✓;
+ Double Hit;; ✓;
+ Double Kick; ✓; ✓;
+ Flail; ✓; ✓;
+ Fury Swipes;; ✓;
+ Metal Claw;; ✓;
+ Night Slash;; ✓;
+ Razor Wind; ✓; ✓;
+ Roar; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração ADV; Geração DP;
+ TM01; Focus Punch; Focus Punch;
+ TM03; Water Pulse; Water Pulse;
+ TM05; Roar; Roar;
+ TM06; Toxic; Toxic;
+ TM10; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day;
+ TM12; Taunt; Taunt;
+ TM13; Ice Beam; Ice Beam;
+ TM14; Blizzard; Blizzard;
+ TM17; Protect; Protect;
+ TM18; Rain Dance; Rain Dance;
+ TM19; Giga Drain; Giga Drain;
+ TM21; Frustration; Frustration;
+ TM22; SolarBeam; SolarBeam;
+ TM23; Iron Tail; Iron Tail;
+ TM24; Thunderbolt; Thunderbolt;
+ TM25; Thunder; Thunder;
+ TM27; Return; Return;
+ TM28; Dig; Dig;
+ TM30; Shadow Ball; Shadow Ball;
+ TM31; Brick Break; Brick Break;
+ TM32; Double Team; Double Team;
+ TM34; Shock Wave; Shock Wave;
+ TM35; Flamethrower; Flamethrower;
+ TM38; Fire Blast; Fire Blast;
+ TM39;; Rock Tomb;
+ TM40; Aerial Ace; Aerial Ace;
+ TM42; Facade; Facade;
+ TM43; Secret Power; Secret Power;
+ TM44; Rest; Rest;
+ TM45; Attract; Attract;
+ TM46; Thief; Thief;
+ TM52;; Focus Blast;
+ TM54;; False Swipe;
+ TM56;; Fling;
+ TM58;; Endure;
+ TM63;; Embargo;
+ TM65;; Shadow Claw;
+ TM66;; Payback;
+ TM75;; Swords Dance;
+ TM78;; Captivate;
+ TM80;; Rock Slide;
+ TM81;; X-Scissor;
+ TM82;; Sleep Talk;
+ TM83;; Natural Gift;
+ TM84;; Poison Jab;
+ TM87;; Swagger;
+ TM90;; Substitute;
+ HM04; Strength; Strength;
+ HM06; Rock Smash; Rock Smash;
+ HM08;; Rock Climb;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Counter; Double-Edge; Mega Kick; Mega Punch; Mimic; Rock Slide; Seismic Toss; Substitute; Swords Dance; Thunder Wave
+Pokémon Emerald
+Body Slam; Counter; Defense Curl; Double-Edge; DynamicPunch; Endure; Fire Punch; Fury Cutter; Ice Punch; Icy Wind; Mega Kick; Mega Punch; Mimic; Mud-Slap; Rock Slide; Rollout; Seismic Toss; Sleep Talk; Snore; Substitute; Swagger; Swift; Swords Dance; Thunder Wave; ThunderPunch
+Pokémon XD
+Body Slam; Double-Edge; Icy Wind; Mimic; Seismic Toss; Substitute; Swagger; Thunder Wave*

@@ -1,0 +1,66 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração ADV; Geração DP;
+ Lv.01; Mud-Slap; Mud-Slap;
+ Lv.06; Mud Sport*Water Sport; Mud Sport*Water Sport;
+ Lv.10;; Water Gun;
+ Lv.11; Water Gun;;
+ Lv.14;; Mud Bomb;
+ Lv.16; Magnitude;;
+ Lv.18;; Amnesia;
+ Lv.21; Amnesia;;
+ Lv.22;; Water Pulse;
+ Lv.26; Rest*Snore; Magnitude;
+ Lv.31; Earthquake; Rest*Snore;
+ Lv.35;; Aqua Tail;
+ Lv.36; Future Sight;;
+ Lv.39;; Earthquake;
+ Lv.41; Fissure;;
+ Lv.43;; Future Sight;
+ Lv.47;; Fissure;
+
+  Egg Moves 
+ Golpe; Geração ADV; Geração DP;
+ Flail;; ✓;
+ Hydro Pump;; ✓;
+ Spark; ✓; ✓;
+ Take Down;; ✓;
+ Thrash; ✓; ✓;
+ Whirlpool; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração ADV; Geração DP;
+ TM03; Water Pulse; Water Pulse;
+ TM06; Toxic; Toxic;
+ TM07; Hail; Hail;
+ TM10; Hidden Power; Hidden Power;
+ TM13; Ice Beam; Ice Beam;
+ TM14; Blizzard; Blizzard;
+ TM17; Protect; Protect;
+ TM18; Rain Dance; Rain Dance;
+ TM21; Frustration; Frustration;
+ TM26; Earthquake; Earthquake;
+ TM27; Return; Return;
+ TM32; Double Team; Double Team;
+ TM37; Sandstorm; Sandstorm;
+ TM39; Rock Tomb; Rock Tomb;
+ TM42; Facade; Facade;
+ TM43; Secret Power; Secret Power;
+ TM44; Rest; Rest;
+ TM45; Attract; Attract;
+ TM58;; Endure;
+ TM78;; Captivate;
+ TM82;; Sleep Talk;
+ TM83;; Natural Gift;
+ TM87;; Swagger;
+ TM90;; Substitute;
+ HM03; Surf; Surf;
+ HM07; Waterfall; Waterfall;
+ HM08; Dive;;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Double-Edge; Mimic; Substitute
+Pokémon Emerald
+Double-Edge; Endure; Icy Wind; Mimic; Mud-Slap; Sleep Talk; Snore; Substitute; Swagger
+Pokémon XD
+Double-Edge; Icy Wind; Mimic; Substitute; Swagger*

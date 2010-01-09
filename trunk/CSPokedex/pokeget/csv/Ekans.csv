@@ -1,0 +1,94 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Wrap*Leer; Wrap*Leer; Wrap*Leer; Wrap*Leer;
+ Lv.04;;;; Poison Sting;
+ Lv.08;;; Poison Sting;;
+ Lv.09;; Poison Sting;; Bite;
+ Lv.10; Poison Sting;;;;
+ Lv.12;;;; Glare;
+ Lv.13;;; Bite;;
+ Lv.15;; Bite;;;
+ Lv.17; Bite;;; Screech;
+ Lv.20;;; Glare; Acid;
+ Lv.23;; Glare;;;
+ Lv.24; Glare;;;;
+ Lv.25;;; Screech; Stockpile*Spit Up*Swallow;
+ Lv.28;;;; Mud Bomb;
+ Lv.29;; Screech;;;
+ Lv.31; Screech;;;;
+ Lv.32;;; Acid;;
+ Lv.33;;;; Gastro Acid;
+ Lv.36;;;; Haze;
+ Lv.37;; Acid; Stockpile*Spit Up*Swallow;;
+ Lv.38; Acid;;;;
+ Lv.41;;;; Gunk Shot;
+ Lv.43;; Haze;;;
+ Lv.44;;; Haze;;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração GSC; Geração ADV; Geração DP;
+ Gold/Silver; Crystal;
+ Beat Up; ✓; ✓; ✓; ✓;
+ Crunch;; ✓;;;
+ Disable;;;; ✓;
+ Poison Fang;;; ✓; ✓;
+ Poison Tail;;;; ✓;
+ Pursuit; ✓; ✓; ✓; ✓;
+ Scary Face;;;; ✓;
+ Slam; ✓; ✓; ✓; ✓;
+ Spite; ✓; ✓; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ TM02;; Headbutt;;;
+ TM03;; Curse;;;
+ TM06; Toxic; Toxic; Toxic; Toxic;
+ TM08; Body Slam;;;;
+ TM09; Take Down;;;;
+ TM10; Double-Edge; Hidden Power; Hidden Power; Hidden Power;
+ TM11;; Sunny Day; Sunny Day; Sunny Day;
+ TM13;; Snore;;;
+ TM17;; Protect; Protect; Protect;
+ TM18;;; Rain Dance; Rain Dance;
+ TM19;; Giga Drain; Giga Drain; Giga Drain;
+ TM20; Rage; Endure;;;
+ TM21; Mega Drain; Frustration; Frustration; Frustration;
+ TM23;;; Iron Tail; Iron Tail;
+ TM26; Earthquake; Earthquake; Earthquake; Earthquake;
+ TM27; Fissure; Return; Return; Return;
+ TM28; Dig; Dig; Dig; Dig;
+ TM31; Mimic;;;;
+ TM32; Double Team; Double Team; Double Team; Double Team;
+ TM34; Bide; Swagger;;;
+ TM35;; Sleep Talk;;;
+ TM36;; Sludge Bomb; Sludge Bomb; Sludge Bomb;
+ TM39;;;; Rock Tomb;
+ TM40; Skull Bash;;;;
+ TM41;;; Torment; Torment;
+ TM42;;; Facade; Facade;
+ TM43;;; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest; Rest;
+ TM45;; Attract; Attract; Attract;
+ TM46;; Thief; Thief; Thief;
+ TM48; Rock Slide;;;;
+ TM49;;; Snatch; Snatch;
+ TM50; Substitute;;;;
+ TM58;;;; Endure;
+ TM66;;;; Payback;
+ TM78;;;; Captivate;
+ TM79;;;; Dark Pulse;
+ TM80;;;; Rock Slide;
+ TM82;;;; Sleep Talk;
+ TM83;;;; Natural Gift;
+ TM84;;;; Poison Jab;
+ TM87;;;; Swagger;
+ TM90;;;; Substitute;
+ HM04; Strength; Strength; Strength; Strength;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Double-Edge; Mimic; Rock Slide; Substitute
+Pokémon Emerald
+Body Slam; Double-Edge; Endure; Mimic; Rock Slide; Sleep Talk; Snore; Substitute; Swagger
+Pokémon XD
+Body Slam; Double-Edge; Mimic; Substitute; Swagger*

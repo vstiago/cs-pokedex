@@ -1,0 +1,76 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Tackle*Tail Whip; Tackle*Tail Whip*Helping Hand; Tackle*Tail Whip*Helping Hand;
+ Lv.08; Sand-Attack; Sand-Attack; Sand-Attack;
+ Lv.15;;; Confusion;
+ Lv.16; Confusion; Confusion;;
+ Lv.22;;; Quick Attack;
+ Lv.23; Quick Attack; Quick Attack;;
+ Lv.29;;; Swift;
+ Lv.30; Swift; Swift;;
+ Lv.36; Psybeam; Psybeam; Psybeam;
+ Lv.42; Psych Up; Psych Up;;
+ Lv.43;;; Future Sight;
+ Lv.47; Psychic; Psychic;;
+ Lv.50;;; Last Resort;
+ Lv.52; Morning Sun; Morning Sun;;
+ Lv.57;;; Psych Up;
+ Lv.64;;; Psychic;
+ Lv.71;;; Morning Sun;
+
+  TMs e HMs 
+ TM; Geração GSC; Geração ADV; Geração DP;
+ TM02; Headbutt;;;
+ TM03; Curse;;;
+ TM04;; Calm Mind; Calm Mind;
+ TM06; Toxic; Toxic; Toxic;
+ TM07; Zap Cannon;;;
+ TM09; Psych Up;;;
+ TM10; Hidden Power; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day; Sunny Day;
+ TM13; Snore;;;
+ TM15; Hyper Beam; Hyper Beam; Hyper Beam;
+ TM16;; Light Screen; Light Screen;
+ TM17; Protect; Protect; Protect;
+ TM18; Rain Dance; Rain Dance; Rain Dance;
+ TM20; Endure;;;
+ TM21; Frustration; Frustration; Frustration;
+ TM23; Iron Tail; Iron Tail; Iron Tail;
+ TM27; Return; Return; Return;
+ TM28;; Dig; Dig;
+ TM29; Psychic; Psychic; Psychic;
+ TM30; Shadow Ball; Shadow Ball; Shadow Ball;
+ TM31; Mud-Slap;;;
+ TM32; Double Team; Double Team; Double Team;
+ TM33;; Reflect; Reflect;
+ TM34; Swagger;;;
+ TM35; Sleep Talk;;;
+ TM39; Swift;;;
+ TM42; Dream Eater; Facade; Facade;
+ TM43; Detect; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest;
+ TM45; Attract; Attract; Attract;
+ TM48;; Skill Swap; Skill Swap;
+ TM50; Nightmare;;;
+ TM58;;; Endure;
+ TM68;;; Giga Impact;
+ TM70;;; Flash;
+ TM77;;; Psych Up;
+ TM78;;; Captivate;
+ TM82;;; Sleep Talk;
+ TM83;;; Natural Gift;
+ TM85;;; Dream Eater;
+ TM86;;; Grass Knot;
+ TM87;;; Swagger;
+ TM90;;; Substitute;
+ TM92;;; Trick Room;
+ HM01; Cut; Cut; Cut;
+ HM05; Flash; Flash;;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Double-Edge; Dream Eater; Mimic; Substitute
+Pokémon Emerald
+Body Slam; Double-Edge; Dream Eater; Endure; Mimic; Mud-Slap; Psych Up; Sleep Talk; Snore; Substitute; Swagger; Swift
+Pokémon XD
+Body Slam; Double-Edge; Dream Eater; Mimic; Nightmare; Substitute; Swagger*

@@ -1,0 +1,58 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração ADV; Geração DP;
+ Lv.01; Scratch*Harden; Scratch*Harden;
+ Lv.05; Leech Life; Leech Life;
+ Lv.09; Sand-Attack; Sand-Attack;
+ Lv.14; Fury Swipes; Fury Swipes;
+ Lv.19; Mind Reader; Mind Reader;
+ Lv.25; False Swipe; False Swipe;
+ Lv.31; Mud-Slap; Mud-Slap;
+ Lv.38; Metal Claw; Metal Claw;
+ Lv.45; Dig; Dig;
+
+  Egg Moves 
+ Golpe; Geração ADV; Geração DP;
+ Bug Bite;; ✓;
+ Bug Buzz;; ✓;
+ Endure; ✓; ✓;
+ Faint Attack; ✓; ✓;
+ Gust; ✓; ✓;
+ Night Slash;; ✓;
+ Silver Wind; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração ADV; Geração DP;
+ TM06; Toxic; Toxic;
+ TM10; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day;
+ TM17; Protect; Protect;
+ TM19; Giga Drain; Giga Drain;
+ TM21; Frustration; Frustration;
+ TM22; SolarBeam; SolarBeam;
+ TM27; Return; Return;
+ TM28; Dig; Dig;
+ TM30; Shadow Ball; Shadow Ball;
+ TM32; Double Team; Double Team;
+ TM37; Sandstorm; Sandstorm;
+ TM40; Aerial Ace; Aerial Ace;
+ TM42; Facade; Facade;
+ TM43; Secret Power; Secret Power;
+ TM44; Rest; Rest;
+ TM54;; False Swipe;
+ TM58;; Endure;
+ TM70;; Flash;
+ TM81;; X-Scissor;
+ TM82;; Sleep Talk;
+ TM83;; Natural Gift;
+ TM87;; Swagger;
+ TM90;; Substitute;
+ HM01; Cut; Cut;
+ HM05; Flash;;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Double-Edge; Mimic; Substitute
+Pokémon Emerald
+Double-Edge; Endure; Fury Cutter; Mimic; Mud-Slap; Sleep Talk; Snore; Substitute; Swagger
+Pokémon XD
+Double-Edge; Mimic; Substitute; Swagger*

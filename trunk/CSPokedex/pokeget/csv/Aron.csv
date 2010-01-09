@@ -1,0 +1,79 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração ADV; Geração DP;
+ Lv.01; Tackle; Tackle;
+ Lv.04; Harden; Harden;
+ Lv.07; Mud-Slap;;
+ Lv.08;; Mud-Slap;
+ Lv.10; Headbutt;;
+ Lv.11;; Headbutt;
+ Lv.13; Metal Claw;;
+ Lv.15;; Metal Claw;
+ Lv.17; Iron Defense;;
+ Lv.18;; Iron Defense;
+ Lv.21; Roar;;
+ Lv.22;; Roar;
+ Lv.25; Take Down; Take Down;
+ Lv.29; Iron Tail; Iron Head;
+ Lv.32;; Protect;
+ Lv.34; Protect;;
+ Lv.36;; Metal Sound;
+ Lv.39; Metal Sound; Iron Tail;
+ Lv.43;; Double-Edge;
+ Lv.44; Double-Edge;;
+ Lv.46;; Metal Burst;
+
+  Egg Moves 
+ Golpe; Geração ADV; Geração DP;
+ Body Slam; ✓; ✓;
+ Curse;; ✓;
+ Dragon Rush;; ✓;
+ Endeavor; ✓; ✓;
+ Iron Head;; ✓;
+ Screech;; ✓;
+ SmellingSalt; ✓; ✓;
+ Stomp; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração ADV; Geração DP;
+ TM03; Water Pulse; Water Pulse;
+ TM05; Roar; Roar;
+ TM06; Toxic; Toxic;
+ TM10; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day;
+ TM17; Protect; Protect;
+ TM18; Rain Dance; Rain Dance;
+ TM21; Frustration; Frustration;
+ TM23; Iron Tail; Iron Tail;
+ TM26; Earthquake; Earthquake;
+ TM27; Return; Return;
+ TM28; Dig; Dig;
+ TM32; Double Team; Double Team;
+ TM34; Shock Wave; Shock Wave;
+ TM37; Sandstorm; Sandstorm;
+ TM39; Rock Tomb; Rock Tomb;
+ TM40; Aerial Ace; Aerial Ace;
+ TM42; Facade; Facade;
+ TM43; Secret Power; Secret Power;
+ TM44; Rest; Rest;
+ TM45; Attract; Attract;
+ TM58;; Endure;
+ TM65;; Shadow Claw;
+ TM69;; Rock Polish;
+ TM76;; Stealth Rock;
+ TM78;; Captivate;
+ TM80;; Rock Slide;
+ TM82;; Sleep Talk;
+ TM83;; Natural Gift;
+ TM87;; Swagger;
+ TM90;; Substitute;
+ HM01; Cut; Cut;
+ HM04; Strength; Strength;
+ HM06; Rock Smash; Rock Smash;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Double-Edge; Mimic; Rock Slide; Substitute
+Pokémon Emerald
+Body Slam; Defense Curl; Double-Edge; Endure; Fury Cutter; Mimic; Mud-Slap; Rock Slide; Rollout; Sleep Talk; Snore; Substitute; Swagger
+Pokémon XD
+Body Slam; Double-Edge; Mimic; Substitute; Swagger*

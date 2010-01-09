@@ -1,0 +1,91 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Leer*Peck; Leer*Peck; Leer*Peck;
+ Lv.06;;; Night Shade;
+ Lv.09;;; Teleport;
+ Lv.10; Night Shade; Night Shade;;
+ Lv.12;;; Lucky Chant;
+ Lv.17;;; Miracle Eye;
+ Lv.20; Teleport; Teleport; Me First;
+ Lv.23;;; Confuse Ray;
+ Lv.28;;; Wish;
+ Lv.30; Future Sight; Future Sight*Wish;;
+ Lv.33;;; Psycho Shift;
+ Lv.36;;; Future Sight;
+ Lv.39;;; Ominous Wind;
+ Lv.40; Confuse Ray; Confuse Ray;;
+ Lv.44;;; Power Swap*Guard Swap;
+ Lv.47;;; Psychic;
+ Lv.50; Psychic; Psychic;;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Drill Peck; ✓; ✓; ✓;
+ Faint Attack; ✓; ✓; ✓;
+ FeatherDance;; ✓; ✓;
+ Haze; ✓; ✓; ✓;
+ Psych Up;; ✓; ✓;
+ Quick Attack; ✓; ✓; ✓;
+ Refresh;; ✓; ✓;
+ Steel Wing; ✓; ✓; ✓;
+ Sucker Punch;;; ✓;
+ Zen Headbutt;;; ✓;
+
+  TMs e HMs 
+ TM; Geração GSC; Geração ADV; Geração DP;
+ TM03; Curse;;;
+ TM04;; Calm Mind; Calm Mind;
+ TM06; Toxic; Toxic; Toxic;
+ TM09; Psych Up;;;
+ TM10; Hidden Power; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day; Sunny Day;
+ TM13; Snore;;;
+ TM16;; Light Screen; Light Screen;
+ TM17; Protect; Protect; Protect;
+ TM18;; Rain Dance; Rain Dance;
+ TM19; Giga Drain; Giga Drain; Giga Drain;
+ TM20; Endure;;;
+ TM21; Frustration; Frustration; Frustration;
+ TM22; SolarBeam; SolarBeam; SolarBeam;
+ TM27; Return; Return; Return;
+ TM29; Psychic; Psychic; Psychic;
+ TM30;; Shadow Ball; Shadow Ball;
+ TM32; Double Team; Double Team; Double Team;
+ TM33;; Reflect; Reflect;
+ TM34; Swagger;;;
+ TM35; Sleep Talk;;;
+ TM39; Swift;;;
+ TM40;; Aerial Ace; Aerial Ace;
+ TM42; Dream Eater; Facade; Facade;
+ TM43; Detect; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest;
+ TM45; Attract; Attract; Attract;
+ TM46; Thief; Thief; Thief;
+ TM47;; Steel Wing; Steel Wing;
+ TM48;; Skill Swap; Skill Swap;
+ TM50; Nightmare;;;
+ TM51;;; Roost;
+ TM58;;; Endure;
+ TM62;;; Silver Wind;
+ TM70;;; Flash;
+ TM73;;; Thunder Wave;
+ TM77;;; Psych Up;
+ TM78;;; Captivate;
+ TM82;;; Sleep Talk;
+ TM83;;; Natural Gift;
+ TM85;;; Dream Eater;
+ TM86;;; Grass Knot;
+ TM87;;; Swagger;
+ TM88;;; Pluck;
+ TM89;;; U-turn;
+ TM90;;; Substitute;
+ TM92;;; Trick Room;
+ HM05; Flash; Flash;;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Double-Edge; Dream Eater; Mimic; Substitute; Thunder Wave
+Pokémon Emerald
+Double-Edge; Dream Eater; Endure; Mimic; Psych Up; Sleep Talk; Snore; Substitute; Swagger; Swift; Thunder Wave
+Pokémon XD
+Double-Edge; Dream Eater; Mimic; Nightmare; Sky Attack; Substitute; Swagger; Thunder Wave*

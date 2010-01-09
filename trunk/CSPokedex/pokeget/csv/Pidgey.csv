@@ -1,0 +1,84 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Gust; Tackle; Tackle; Tackle;
+ Lv.05; Sand-Attack; Sand-Attack; Sand-Attack; Sand-Attack;
+ Lv.09;; Gust; Gust; Gust;
+ Lv.12; Quick Attack;;;;
+ Lv.13;;; Quick Attack; Quick Attack;
+ Lv.15;; Quick Attack;;;
+ Lv.17;;;; Whirlwind;
+ Lv.19; Whirlwind;; Whirlwind;;
+ Lv.21;; Whirlwind;; Twister;
+ Lv.25;;; Wing Attack; FeatherDance;
+ Lv.28; Wing Attack;;;;
+ Lv.29;; Wing Attack;; Agility;
+ Lv.31;;; FeatherDance;;
+ Lv.33;;;; Wing Attack;
+ Lv.36; Agility;;;;
+ Lv.37;; Agility;; Roost;
+ Lv.39;;; Agility;;
+ Lv.41;;;; Tailwind;
+ Lv.44; Mirror Move;;;;
+ Lv.45;;;; Mirror Move;
+ Lv.47;; Mirror Move; Mirror Move;;
+ Lv.49;;;; Air Slash;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Air Cutter;; ✓; ✓;
+ Air Slash;;; ✓;
+ Brave Bird;;; ✓;
+ Faint Attack; ✓; ✓; ✓;
+ Foresight; ✓; ✓; ✓;
+ Pursuit; ✓; ✓; ✓;
+ Steel Wing;; ✓; ✓;
+ Uproar;;; ✓;
+
+  TMs e HMs 
+ TM; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ TM02; Razor Wind;;;;
+ TM03;; Curse;;;
+ TM04; Whirlwind;;;;
+ TM06; Toxic; Toxic; Toxic; Toxic;
+ TM09; Take Down;;;;
+ TM10; Double-Edge; Hidden Power; Hidden Power; Hidden Power;
+ TM11;; Sunny Day; Sunny Day; Sunny Day;
+ TM13;; Snore;;;
+ TM17;; Protect; Protect; Protect;
+ TM18;;; Rain Dance; Rain Dance;
+ TM20; Rage; Endure;;;
+ TM21;; Frustration; Frustration; Frustration;
+ TM27;; Return; Return; Return;
+ TM31; Mimic; Mud-Slap;;;
+ TM32; Double Team; Double Team; Double Team; Double Team;
+ TM33; Reflect;;;;
+ TM34; Bide; Swagger;;;
+ TM35;; Sleep Talk;;;
+ TM39; Swift; Swift;;;
+ TM40;;; Aerial Ace; Aerial Ace;
+ TM42;;; Facade; Facade;
+ TM43; Sky Attack; Detect; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest; Rest;
+ TM45;; Attract; Attract; Attract;
+ TM46;; Thief; Thief; Thief;
+ TM47;; Steel Wing; Steel Wing; Steel Wing;
+ TM50; Substitute;;;;
+ TM51;;;; Roost;
+ TM58;;;; Endure;
+ TM78;;;; Captivate;
+ TM82;;;; Sleep Talk;
+ TM83;;;; Natural Gift;
+ TM87;;;; Swagger;
+ TM88;;;; Pluck;
+ TM89;;;; U-turn;
+ TM90;;;; Substitute;
+ HM02; Fly; Fly; Fly; Fly;
+ HM05;;;; Defog;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Double-Edge; Mimic; Substitute
+Pokémon Emerald
+Double-Edge; Endure; Mimic; Mud-Slap; Sleep Talk; Snore; Substitute; Swagger; Swift
+Pokémon XD
+Double-Edge; Mimic; Sky Attack; Substitute; Swagger*

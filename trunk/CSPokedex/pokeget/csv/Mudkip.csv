@@ -1,0 +1,69 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração ADV; Geração DP;
+ Lv.01; Tackle*Growl; Tackle*Growl;
+ Lv.06; Mud-Slap; Mud-Slap;
+ Lv.10; Water Gun; Water Gun;
+ Lv.15; Bide; Bide;
+ Lv.19; Foresight; Foresight;
+ Lv.24; Mud Sport; Mud Sport;
+ Lv.28; Take Down; Take Down;
+ Lv.33; Whirlpool; Whirlpool;
+ Lv.37; Protect; Protect;
+ Lv.42; Hydro Pump; Hydro Pump;
+ Lv.46; Endeavor; Endeavor;
+
+  Egg Moves 
+ Golpe; Geração ADV; Geração DP;
+ AncientPower;; ✓;
+ Bite;; ✓;
+ Counter;; ✓;
+ Curse; ✓; ✓;
+ Double-Edge;; ✓;
+ Ice Ball; ✓; ✓;
+ Mirror Coat; ✓; ✓;
+ Mud Bomb;; ✓;
+ Refresh; ✓; ✓;
+ Stomp; ✓; ✓;
+ Uproar; ✓; ✓;
+ Whirlpool;; ✓;
+
+  TMs e HMs 
+ TM; Geração ADV; Geração DP;
+ TM03; Water Pulse; Water Pulse;
+ TM06; Toxic; Toxic;
+ TM07; Hail; Hail;
+ TM10; Hidden Power; Hidden Power;
+ TM13; Ice Beam; Ice Beam;
+ TM14; Blizzard; Blizzard;
+ TM17; Protect; Protect;
+ TM18; Rain Dance; Rain Dance;
+ TM21; Frustration; Frustration;
+ TM23; Iron Tail; Iron Tail;
+ TM27; Return; Return;
+ TM28; Dig; Dig;
+ TM32; Double Team; Double Team;
+ TM39; Rock Tomb; Rock Tomb;
+ TM42; Facade; Facade;
+ TM43; Secret Power; Secret Power;
+ TM44; Rest; Rest;
+ TM45; Attract; Attract;
+ TM58;; Endure;
+ TM78;; Captivate;
+ TM80;; Rock Slide;
+ TM82;; Sleep Talk;
+ TM83;; Natural Gift;
+ TM87;; Swagger;
+ TM90;; Substitute;
+ HM03; Surf; Surf;
+ HM04; Strength; Strength;
+ HM06; Rock Smash; Rock Smash;
+ HM07; Waterfall; Waterfall;
+ HM08; Dive;;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Double-Edge; Mimic; Substitute
+Pokémon Emerald
+Body Slam; Defense Curl; Double-Edge; Endure; Icy Wind; Mimic; Mud-Slap; Rollout; Sleep Talk; Snore; Substitute; Swagger
+Pokémon XD
+Body Slam; Double-Edge; Icy Wind; Mimic; Substitute; Swagger*

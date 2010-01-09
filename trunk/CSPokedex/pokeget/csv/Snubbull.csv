@@ -1,0 +1,95 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Tackle*Scary Face; Tackle*Scary Face; Tackle*Tail Whip*Scary Face*Charm*Thunder Fang*Ice Fang*Fire Fang;
+ Lv.04; Tail Whip; Tail Whip;;
+ Lv.07;;; Bite;
+ Lv.08; Charm; Charm;;
+ Lv.13; Bite; Bite; Lick;
+ Lv.19; Lick; Lick; Headbutt;
+ Lv.25;;; Roar;
+ Lv.26; Roar; Roar;;
+ Lv.31;;; Rage;
+ Lv.34; Rage; Rage;;
+ Lv.37;;; Take Down;
+ Lv.43; Take Down; Take Down; Payback;
+ Lv.49;;; Crunch;
+ Lv.53;; Crunch;;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Close Combat;;; ✓;
+ Crunch; ✓; ✓; ✓;
+ Faint Attack; ✓; ✓; ✓;
+ Fire Fang;;; ✓;
+ Heal Bell; ✓; ✓; ✓;
+ Ice Fang;;; ✓;
+ Leer; ✓;;;
+ Lick; ✓;;;
+ Metronome; ✓; ✓; ✓;
+ Present; ✓; ✓; ✓;
+ Reflect; ✓; ✓; ✓;
+ SmellingSalt;; ✓; ✓;
+ Snore;; ✓; ✓;
+ Thunder Fang;;; ✓;
+
+  TMs e HMs 
+ TM; Geração GSC; Geração ADV; Geração DP;
+ TM01; DynamicPunch; Focus Punch; Focus Punch;
+ TM02; Headbutt;;;
+ TM03; Curse; Water Pulse; Water Pulse;
+ TM05; Roar; Roar; Roar;
+ TM06; Toxic; Toxic; Toxic;
+ TM07; Zap Cannon;;;
+ TM08; Rock Smash; Bulk Up; Bulk Up;
+ TM10; Hidden Power; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day; Sunny Day;
+ TM12;; Taunt; Taunt;
+ TM13; Snore;;;
+ TM17; Protect; Protect; Protect;
+ TM18; Rain Dance; Rain Dance; Rain Dance;
+ TM20; Endure;;;
+ TM21; Frustration; Frustration; Frustration;
+ TM22;; SolarBeam; SolarBeam;
+ TM24;; Thunderbolt; Thunderbolt;
+ TM25; Thunder; Thunder; Thunder;
+ TM26;; Earthquake; Earthquake;
+ TM27; Return; Return; Return;
+ TM28;; Dig; Dig;
+ TM30; Shadow Ball; Shadow Ball; Shadow Ball;
+ TM31; Mud-Slap; Brick Break; Brick Break;
+ TM32; Double Team; Double Team; Double Team;
+ TM33; Ice Punch;;;
+ TM34; Swagger; Shock Wave; Shock Wave;
+ TM35; Sleep Talk; Flamethrower; Flamethrower;
+ TM36; Sludge Bomb; Sludge Bomb; Sludge Bomb;
+ TM38;; Fire Blast; Fire Blast;
+ TM40; Defense Curl;;;
+ TM41; ThunderPunch; Torment; Torment;
+ TM42;; Facade; Facade;
+ TM43; Detect; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest;
+ TM45; Attract; Attract; Attract;
+ TM46; Thief; Thief; Thief;
+ TM48; Fire Punch;;;
+ TM50;; Overheat; Overheat;
+ TM56;;; Fling;
+ TM58;;; Endure;
+ TM66;;; Payback;
+ TM73;;; Thunder Wave;
+ TM78;;; Captivate;
+ TM82;;; Sleep Talk;
+ TM83;;; Natural Gift;
+ TM87;;; Swagger;
+ TM90;;; Substitute;
+ HM04; Strength; Strength; Strength;
+ HM06;; Rock Smash; Rock Smash;
+
+  Tutores 
+Pokémon Crystal
+Thunderbolt
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Counter; Double-Edge; Mega Kick; Mega Punch; Metronome; Mimic; Seismic Toss; Substitute; Thunder Wave
+Pokémon Emerald
+Body Slam; Counter; Defense Curl; Double-Edge; DynamicPunch; Endure; Fire Punch; Ice Punch; Mega Kick; Mega Punch; Metronome; Mimic; Mud-Slap; Seismic Toss; Sleep Talk; Snore; Substitute; Swagger; Thunder Wave; ThunderPunch
+Pokémon XD
+Body Slam; Double-Edge; Mimic; Seismic Toss; Substitute; Swagger; Thunder Wave*

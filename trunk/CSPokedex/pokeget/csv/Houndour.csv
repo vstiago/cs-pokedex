@@ -1,0 +1,94 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Leer*Ember; Leer*Ember; Leer*Ember;
+ Lv.04;;; Howl;
+ Lv.07; Roar; Howl;;
+ Lv.09;;; Smog;
+ Lv.13; Smog; Smog;;
+ Lv.14;;; Roar;
+ Lv.17;;; Bite;
+ Lv.19;; Roar;;
+ Lv.20; Bite;;;
+ Lv.22;;; Odor Sleuth;
+ Lv.25;; Bite;;
+ Lv.27; Faint Attack;; Beat Up;
+ Lv.30;;; Fire Fang;
+ Lv.31;; Odor Sleuth;;
+ Lv.35; Flamethrower;; Faint Attack;
+ Lv.37;; Faint Attack;;
+ Lv.40;;; Embargo;
+ Lv.43; Crunch; Flamethrower; Flamethrower;
+ Lv.48;;; Crunch;
+ Lv.49;; Crunch;;
+ Lv.53;;; Nasty Plot;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Beat Up; ✓; ✓; ✓;
+ Counter; ✓; ✓; ✓;
+ Fire Fang;;; ✓;
+ Fire Spin; ✓; ✓; ✓;
+ Nasty Plot;;; ✓;
+ Punishment;;; ✓;
+ Pursuit; ✓; ✓; ✓;
+ Rage; ✓; ✓; ✓;
+ Reversal; ✓; ✓; ✓;
+ Spite; ✓; ✓; ✓;
+ Thunder Fang;;; ✓;
+ Will-O-Wisp;; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração GSC; Geração ADV; Geração DP;
+ TM02; Headbutt;;;
+ TM03; Curse;;;
+ TM05; Roar; Roar; Roar;
+ TM06; Toxic; Toxic; Toxic;
+ TM08; Rock Smash;;;
+ TM10; Hidden Power; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day; Sunny Day;
+ TM12;; Taunt; Taunt;
+ TM13; Snore;;;
+ TM17; Protect; Protect; Protect;
+ TM20; Endure;;;
+ TM21; Frustration; Frustration; Frustration;
+ TM22; SolarBeam; SolarBeam; SolarBeam;
+ TM23; Iron Tail; Iron Tail; Iron Tail;
+ TM27; Return; Return; Return;
+ TM30; Shadow Ball; Shadow Ball; Shadow Ball;
+ TM31; Mud-Slap;;;
+ TM32; Double Team; Double Team; Double Team;
+ TM34; Swagger;;;
+ TM35; Sleep Talk; Flamethrower; Flamethrower;
+ TM36; Sludge Bomb; Sludge Bomb; Sludge Bomb;
+ TM38; Fire Blast; Fire Blast; Fire Blast;
+ TM39; Swift;;;
+ TM41;; Torment; Torment;
+ TM42; Dream Eater; Facade; Facade;
+ TM43; Detect; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest;
+ TM45; Attract; Attract; Attract;
+ TM46; Thief; Thief; Thief;
+ TM49;; Snatch; Snatch;
+ TM50; Nightmare; Overheat; Overheat;
+ TM58;;; Endure;
+ TM61;;; Will-O-Wisp;
+ TM63;;; Embargo;
+ TM66;;; Payback;
+ TM78;;; Captivate;
+ TM79;;; Dark Pulse;
+ TM82;;; Sleep Talk;
+ TM83;;; Natural Gift;
+ TM85;;; Dream Eater;
+ TM87;;; Swagger;
+ TM90;;; Substitute;
+ HM06;; Rock Smash; Rock Smash;
+
+  Tutores 
+Pokémon Crystal
+Flamethrower
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Counter; Double-Edge; Dream Eater; Mimic; Substitute
+Pokémon Emerald
+Body Slam; Counter; Double-Edge; Dream Eater; Endure; Mimic; Mud-Slap; Sleep Talk; Snore; Substitute; Swagger; Swift
+Pokémon XD
+Body Slam; Double-Edge; Dream Eater; Mimic; Nightmare; Substitute; Swagger*

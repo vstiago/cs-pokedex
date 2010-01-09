@@ -1,0 +1,103 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração RBY; Geração RBY; Geração GSC; Geração ADV; Geração ADV; Geração DP;
+ Red/Blue; Yellow; Ru/Sa/Em; Fire/Leaf;
+ Lv.01; Scratch*Leer; ScratchLeer; Scratch*Leer; Scratch*Leer; ScratchLeer; Scratch*Leer*Low Kick*Focus Energy*Covet;
+ Lv.06;;;;; Low Kick;;
+ Lv.09;; Low Kick; Low Kick; Low Kick;; Fury Swipes;
+ Lv.11;;;;; Karate Chop;;
+ Lv.13;;;;;; Karate Chop;
+ Lv.15; Karate Chop; Karate Chop; Karate Chop; Karate Chop;;;
+ Lv.16;;;;; Fury Swipes;;
+ Lv.17;;;;;; Seismic Toss;
+ Lv.21; Fury Swipes; Fury Swipes; Fury Swipes; Fury Swipes; Focus Energy; Screech;
+ Lv.25;;;;;; Assurance;
+ Lv.26;;;;; Seismic Toss;;
+ Lv.27; Focus Energy; Focus Energy; Focus Energy; Focus Energy;;;
+ Lv.31;;;;; Cross Chop;;
+ Lv.33; Seismic Toss; Seismic Toss; Seismic Toss; Seismic Toss;; Swagger;
+ Lv.36;;;;; Swagger;;
+ Lv.37;;;;;; Cross Chop;
+ Lv.39; Thrash; Thrash; Cross Chop; Cross Chop;;;
+ Lv.41;;;;; Screech; Thrash;
+ Lv.45;; Screech; Screech; Screech;; Punishment;
+ Lv.46;;;;; Thrash;;
+ Lv.49;;;;;; Close Combat;
+ Lv.51;;; Thrash; Thrash;;;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Beat Up; ✓; ✓; ✓;
+ Close Combat;;; ✓;
+ Counter; ✓; ✓; ✓;
+ Foresight; ✓; ✓; ✓;
+ Meditate; ✓; ✓; ✓;
+ Revenge;; ✓; ✓;
+ Reversal; ✓; ✓; ✓;
+ Rock Slide; ✓; ✓; ✓;
+ SmellingSalt;; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ TM01; Mega Punch; DynamicPunch; Focus Punch; Focus Punch;
+ TM02;; Headbutt;;;
+ TM03;; Curse;;;
+ TM05; Mega Kick;;;;
+ TM06; Toxic; Toxic; Toxic; Toxic;
+ TM08; Body Slam; Rock Smash; Bulk Up; Bulk Up;
+ TM09; Take Down; Psych Up;;;
+ TM10; Double-Edge; Hidden Power; Hidden Power; Hidden Power;
+ TM11;; Sunny Day; Sunny Day; Sunny Day;
+ TM12;;; Taunt; Taunt;
+ TM13;; Snore;;;
+ TM16; Pay Day;;;;
+ TM17; Submission; Protect; Protect; Protect;
+ TM18; Counter;; Rain Dance; Rain Dance;
+ TM19; Seismic Toss;;;;
+ TM20; Rage; Endure;;;
+ TM21;; Frustration; Frustration; Frustration;
+ TM23;; Iron Tail; Iron Tail; Iron Tail;
+ TM24; Thunderbolt;; Thunderbolt; Thunderbolt;
+ TM25; Thunder; Thunder; Thunder; Thunder;
+ TM26;;; Earthquake; Earthquake;
+ TM27;; Return; Return; Return;
+ TM28; Dig; Dig; Dig; Dig;
+ TM31; Mimic; Mud-Slap; Brick Break; Brick Break;
+ TM32; Double Team; Double Team; Double Team; Double Team;
+ TM33;; Ice Punch;;;
+ TM34; Bide; Swagger;;;
+ TM35; Metronome; Sleep Talk;;;
+ TM39; Swift; Swift; Rock Tomb; Rock Tomb;
+ TM40; Skull Bash; Defense Curl; Aerial Ace; Aerial Ace;
+ TM41;; ThunderPunch;;;
+ TM42;;; Facade; Facade;
+ TM43;; Detect; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest; Rest;
+ TM45;; Attract; Attract; Attract;
+ TM46;; Thief; Thief; Thief;
+ TM48; Rock Slide; Fire Punch;;;
+ TM50; Substitute;; Overheat; Overheat;
+ TM52;;;; Focus Blast;
+ TM56;;;; Fling;
+ TM58;;;; Endure;
+ TM66;;;; Payback;
+ TM78;;;; Captivate;
+ TM80;;;; Rock Slide;
+ TM82;;;; Sleep Talk;
+ TM83;;;; Natural Gift;
+ TM84;;;; Poison Jab;
+ TM87;;;; Swagger;
+ TM89;;;; U-turn;
+ TM90;;;; Substitute;
+ HM04; Strength; Strength; Strength; Strength;
+ HM06;;; Rock Smash; Rock Smash;
+ HM08;;;; Rock Climb;
+
+  Tutores 
+Pokémon Crystal
+Thunderbolt
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Counter; Double-Edge; Mega Kick; Mega Punch; Metronome; Mimic; Rock Slide; Seismic Toss; Substitute
+Pokémon Emerald
+Body Slam; Counter; Defense Curl; Double-Edge; DynamicPunch; Endure; Fire Punch; Ice Punch; Mega Kick; Mega Punch; Metronome; Mimic; Mud-Slap; Psych Up; Rock Slide; Seismic Toss; Sleep Talk; Snore; Substitute; Swagger; Swift; ThunderPunch
+Pokémon XD
+Body Slam; Double-Edge; Mimic; Seismic Toss; Substitute; Swagger*

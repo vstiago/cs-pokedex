@@ -1,0 +1,88 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Scratch*Leer; Scratch*Leer; Scratch*Leer;
+ Lv.06;;; Water Gun;
+ Lv.07; Rage; Rage;;
+ Lv.08;;; Rage;
+ Lv.13; Water Gun; Water Gun; Bite;
+ Lv.15;;; Scary Face;
+ Lv.20; Bite; Bite; Ice Fang;
+ Lv.22;;; Thrash;
+ Lv.27; Scary Face; Scary Face; Crunch;
+ Lv.29;;; Slash;
+ Lv.34;;; Screech;
+ Lv.35; Slash; Slash;;
+ Lv.36;;; Aqua Tail;
+ Lv.41;;; Superpower;
+ Lv.43; Screech; Screech; Hydro Pump;
+ Lv.52; Hydro Pump; Hydro Pump;;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ AncientPower; ✓; ✓; ✓;
+ Crunch; ✓; ✓; ✓;
+ Dragon Claw;; ✓; ✓;
+ Dragon Dance;;; ✓;
+ Hydro Pump; ✓; ✓; ✓;
+ Ice Punch;;; ✓;
+ Metal Claw;;; ✓;
+ Mud Sport;; ✓; ✓;
+ Razor Wind; ✓;;;
+ Rock Slide; ✓; ✓; ✓;
+ Thrash; ✓; ✓; ✓;
+ Water Sport;; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração GSC; Geração ADV; Geração DP;
+ TM01; DynamicPunch; Focus Punch; Focus Punch;
+ TM02; Headbutt;;;
+ TM03; Curse; Water Pulse; Water Pulse;
+ TM06; Toxic; Toxic; Toxic;
+ TM07;; Hail; Hail;
+ TM10; Hidden Power; Hidden Power; Hidden Power;
+ TM13; Snore; Ice Beam; Ice Beam;
+ TM14; Blizzard; Blizzard; Blizzard;
+ TM16; Icy Wind;;;
+ TM17; Protect; Protect; Protect;
+ TM18; Rain Dance; Rain Dance; Rain Dance;
+ TM20; Endure;;;
+ TM21; Frustration; Frustration; Frustration;
+ TM23; Iron Tail; Iron Tail; Iron Tail;
+ TM27; Return; Return; Return;
+ TM28; Dig; Dig; Dig;
+ TM31; Mud-Slap; Brick Break; Brick Break;
+ TM32; Double Team; Double Team; Double Team;
+ TM33; Ice Punch;;;
+ TM34; Swagger;;;
+ TM35; Sleep Talk;;;
+ TM39;;; Rock Tomb;
+ TM40;; Aerial Ace; Aerial Ace;
+ TM42;; Facade; Facade;
+ TM43; Detect; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest;
+ TM45; Attract; Attract; Attract;
+ TM56;;; Fling;
+ TM58;;; Endure;
+ TM65;;; Shadow Claw;
+ TM75;;; Swords Dance;
+ TM78;;; Captivate;
+ TM80;;; Rock Slide;
+ TM82;;; Sleep Talk;
+ TM83;;; Natural Gift;
+ TM87;;; Swagger;
+ TM90;;; Substitute;
+ HM01; Cut; Cut; Cut;
+ HM03; Surf; Surf; Surf;
+ HM06; Whirlpool;;;
+ HM07;; Waterfall; Waterfall;
+ HM08;; Dive;;
+
+  Tutores 
+Pokémon Crystal
+Ice Beam
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Counter; Double-Edge; Mega Kick; Mega Punch; Mimic; Rock Slide; Seismic Toss; Substitute; Swords Dance
+Pokémon Emerald
+Body Slam; Counter; Double-Edge; DynamicPunch; Endure; Icy Wind; Mega Kick; Mega Punch; Mimic; Mud-Slap; Rock Slide; Seismic Toss; Sleep Talk; Snore; Substitute; Swagger; Swords Dance; ThunderPunch
+Pokémon XD
+Body Slam; Double-Edge; Icy Wind; Mimic; Seismic Toss; Substitute; Swagger*

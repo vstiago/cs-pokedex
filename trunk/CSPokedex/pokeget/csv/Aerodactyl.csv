@@ -1,0 +1,100 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ Lv.01; Wing Attack*Agility; Wing Attack; Wing Attack; Wing Attack*Bite*Supersonic*Scary Face*Thunder Fang*Ice Fang*Fire Fang;
+ Lv.08;; Agility; Agility;;
+ Lv.09;;;; Roar;
+ Lv.15;; Bite; Bite;;
+ Lv.17;;;; Agility;
+ Lv.22;; Supersonic; Supersonic;;
+ Lv.25;;;; AncientPower;
+ Lv.29;; AncientPower; AncientPower;;
+ Lv.33; Supersonic;;; Crunch;
+ Lv.36;; Scary Face; Scary Face;;
+ Lv.38; Bite;;;;
+ Lv.41;;;; Take Down;
+ Lv.43;; Take Down; Take Down;;
+ Lv.45; Take Down;;;;
+ Lv.49;;;; Iron Head;
+ Lv.50;; Hyper Beam; Hyper Beam;;
+ Lv.54; Hyper Beam;;;;
+ Lv.57;;;; Hyper Beam;
+ Lv.65;;;; Rock Slide;
+ Lv.73;;;; Giga Impact;
+
+  Egg Moves 
+ Golpe; Geração GSC; Geração ADV; Geração DP;
+ Assurance;;; ✓;
+ Curse;; ✓; ✓;
+ DragonBreath;; ✓; ✓;
+ Foresight; ✓; ✓; ✓;
+ Pursuit; ✓; ✓; ✓;
+ Steel Wing;; ✓; ✓;
+ Whirlwind; ✓; ✓; ✓;
+
+  TMs e HMs 
+ TM; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ TM02; Razor Wind; Headbutt; Dragon Claw; Dragon Claw;
+ TM03;; Curse;;;
+ TM04; Whirlwind;;;;
+ TM05;; Roar; Roar; Roar;
+ TM06; Toxic; Toxic; Toxic; Toxic;
+ TM08;; Rock Smash;;;
+ TM09; Take Down;;;;
+ TM10; Double-Edge; Hidden Power; Hidden Power; Hidden Power;
+ TM11;;; Sunny Day; Sunny Day;
+ TM12;;; Taunt; Taunt;
+ TM13;; Snore;;;
+ TM15; Hyper Beam; Hyper Beam; Hyper Beam; Hyper Beam;
+ TM17;; Protect; Protect; Protect;
+ TM18;; Rain Dance; Rain Dance; Rain Dance;
+ TM20; Rage; Endure;;;
+ TM21;; Frustration; Frustration; Frustration;
+ TM23; Dragon Rage; Iron Tail; Iron Tail; Iron Tail;
+ TM24;; DragonBreath;;;
+ TM26;; Earthquake; Earthquake; Earthquake;
+ TM27;; Return; Return; Return;
+ TM31; Mimic;;;;
+ TM32; Double Team; Double Team; Double Team; Double Team;
+ TM33; Reflect;;;;
+ TM34; Bide; Swagger;;;
+ TM35;; Sleep Talk; Flamethrower; Flamethrower;
+ TM37;; Sandstorm; Sandstorm; Sandstorm;
+ TM38; Fire Blast; Fire Blast; Fire Blast; Fire Blast;
+ TM39; Swift; Swift; Rock Tomb; Rock Tomb;
+ TM40;;; Aerial Ace; Aerial Ace;
+ TM41;;; Torment; Torment;
+ TM42;;; Facade; Facade;
+ TM43; Sky Attack; Detect; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest; Rest;
+ TM45;; Attract; Attract; Attract;
+ TM46;;; Thief; Thief;
+ TM47;; Steel Wing; Steel Wing; Steel Wing;
+ TM50; Substitute;;;;
+ TM51;;;; Roost;
+ TM58;;;; Endure;
+ TM59;;;; Dragon Pulse;
+ TM66;;;; Payback;
+ TM68;;;; Giga Impact;
+ TM69;;;; Rock Polish;
+ TM71;;;; Stone Edge;
+ TM76;;;; Stealth Rock;
+ TM78;;;; Captivate;
+ TM80;;;; Rock Slide;
+ TM82;;;; Sleep Talk;
+ TM83;;;; Natural Gift;
+ TM87;;;; Swagger;
+ TM90;;;; Substitute;
+ HM02; Fly; Fly; Fly; Fly;
+ HM04;;; Strength; Strength;
+ HM05;;;; Defog;
+ HM06;;; Rock Smash; Rock Smash;
+
+  Tutores 
+Pokémon Crystal
+Flamethrower
+Pokémon FireRed / Pokémon LeafGreen
+Double-Edge; Mimic; Rock Slide; Substitute
+Pokémon Emerald
+Double-Edge; Endure; Mimic; Rock Slide; Sleep Talk; Snore; Substitute; Swagger; Swift
+Pokémon XD
+Double-Edge; Mimic; Sky Attack; Substitute; Swagger*

@@ -1,0 +1,74 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração ADV; Geração DP;
+ Lv.01; Wrap; Wrap;
+ Lv.06; Growl; Growl;
+ Lv.09; Astonish; Astonish;
+ Lv.14; Confusion; Confusion;
+ Lv.17; Take Down; Uproar;
+ Lv.22; Uproar; Take Down;
+ Lv.25; Yawn; Yawn;
+ Lv.30; Psywave; Psywave;
+ Lv.33; Double-Edge; Double-Edge;
+ Lv.38; Heal Bell; Heal Bell;
+ Lv.41; Safeguard; Safeguard;
+ Lv.46; Psychic; Extrasensory;
+ Lv.49;; Healing Wish;
+
+  Egg Moves 
+ Golpe; Geração ADV; Geração DP;
+ Curse; ✓; ✓;
+ Disable; ✓; ✓;
+ Dream Eater; ✓; ✓;
+ Future Sight;; ✓;
+ Hypnosis; ✓; ✓;
+ Wish;; ✓;
+
+  TMs e HMs 
+ TM; Geração ADV; Geração DP;
+ TM04; Calm Mind; Calm Mind;
+ TM06; Toxic; Toxic;
+ TM10; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day;
+ TM12; Taunt; Taunt;
+ TM16; Light Screen; Light Screen;
+ TM17; Protect; Protect;
+ TM18; Rain Dance; Rain Dance;
+ TM20; Safeguard; Safeguard;
+ TM21; Frustration; Frustration;
+ TM27; Return; Return;
+ TM29; Psychic; Psychic;
+ TM30; Shadow Ball; Shadow Ball;
+ TM32; Double Team; Double Team;
+ TM33; Reflect; Reflect;
+ TM34; Shock Wave; Shock Wave;
+ TM41; Torment; Torment;
+ TM42; Facade; Facade;
+ TM43; Secret Power; Secret Power;
+ TM44; Rest; Rest;
+ TM45; Attract; Attract;
+ TM48; Skill Swap; Skill Swap;
+ TM49; Snatch; Snatch;
+ TM53;; Energy Ball;
+ TM57;; Charge Beam;
+ TM58;; Endure;
+ TM67;; Recycle;
+ TM70;; Flash;
+ TM73;; Thunder Wave;
+ TM77;; Psych Up;
+ TM78;; Captivate;
+ TM82;; Sleep Talk;
+ TM83;; Natural Gift;
+ TM85;; Dream Eater;
+ TM86;; Grass Knot;
+ TM87;; Swagger;
+ TM90;; Substitute;
+ TM92;; Trick Room;
+ HM05; Flash;;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Double-Edge; Dream Eater; Mimic; Substitute
+Pokémon Emerald
+Defense Curl; Double-Edge; Dream Eater; Endure; Icy Wind; Mimic; Psych Up; Rollout; Sleep Talk; Snore; Substitute; Swagger
+Pokémon XD
+Double-Edge; Dream Eater; Icy Wind; Mimic; Nightmare; Substitute; Swagger*

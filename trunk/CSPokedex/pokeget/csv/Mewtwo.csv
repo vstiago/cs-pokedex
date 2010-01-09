@@ -1,0 +1,119 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração RBY; Geração GSC; Geração ADV; Geração ADV; Geração DP;
+ Ru/Sa/Em; Fire/Leaf;
+ Lv.01; Disable*Confusion*Psychic*Swift; Disable*Confusion; Disable*Confusion; DisableConfusion; Disable*Confusion;
+ Lv.08;;;;; Barrier;
+ Lv.11;; Barrier; Barrier; Barrier;;
+ Lv.15;;;;; Swift;
+ Lv.22;; Swift; Swift; Mist; Future Sight;
+ Lv.29;;;;; Psych Up;
+ Lv.33;; Psych Up; Psych Up; Swift;;
+ Lv.36;;;;; Miracle Eye;
+ Lv.43;;;;; Mist;
+ Lv.44;; Future Sight; Future Sight; Recover;;
+ Lv.50;;;;; Psycho Cut;
+ Lv.55;; Mist; Mist; Safeguard;;
+ Lv.57;;;;; Amnesia;
+ Lv.63; Barrier;;;;;
+ Lv.64;;;;; Power Swap*Guard Swap;
+ Lv.66; Psychic; Psychic; Psychic; Psychic;;
+ Lv.70; Recover;;;;;
+ Lv.71;;;;; Psychic;
+ Lv.75; Mist;;;;;
+ Lv.77;; Amnesia; Amnesia; Psych Up;;
+ Lv.79;;;;; Me First;
+ Lv.81; Amnesia;;;;;
+ Lv.86;;;;; Recover;
+ Lv.88;; Recover; Recover; Future Sight;;
+ Lv.93;;;;; Safeguard;
+ Lv.99;; Safeguard; Safeguard; Amnesia;;
+ L.100;;;;; Aura Sphere;
+
+  TMs e HMs 
+ TM; Geração RBY; Geração GSC; Geração ADV; Geração DP;
+ TM01; Mega Punch; DynamicPunch; Focus Punch; Focus Punch;
+ TM02;; Headbutt;;;
+ TM03;; Curse; Water Pulse; Water Pulse;
+ TM04;;; Calm Mind; Calm Mind;
+ TM05; Mega Kick;;;;
+ TM06; Toxic; Toxic; Toxic; Toxic;
+ TM07;; Zap Cannon; Hail; Hail;
+ TM08; Body Slam; Rock Smash; Bulk Up; Bulk Up;
+ TM09; Take Down; Psych Up;;;
+ TM10; Double-Edge; Hidden Power; Hidden Power; Hidden Power;
+ TM11; BubbleBeam; Sunny Day; Sunny Day; Sunny Day;
+ TM12; Water Gun;; Taunt; Taunt;
+ TM13; Ice Beam; Snore; Ice Beam; Ice Beam;
+ TM14; Blizzard; Blizzard; Blizzard; Blizzard;
+ TM15; Hyper Beam; Hyper Beam; Hyper Beam; Hyper Beam;
+ TM16;; Icy Wind; Light Screen; Light Screen;
+ TM17; Submission; Protect; Protect; Protect;
+ TM18; Counter; Rain Dance; Rain Dance; Rain Dance;
+ TM19; Seismic Toss;;;;
+ TM20; Rage; Endure; Safeguard; Safeguard;
+ TM21;; Frustration; Frustration; Frustration;
+ TM22; SolarBeam; SolarBeam; SolarBeam; SolarBeam;
+ TM23;; Iron Tail; Iron Tail; Iron Tail;
+ TM24; Thunderbolt;; Thunderbolt; Thunderbolt;
+ TM25; Thunder; Thunder; Thunder; Thunder;
+ TM26;;; Earthquake; Earthquake;
+ TM27;; Return; Return; Return;
+ TM29; Psychic; Psychic; Psychic; Psychic;
+ TM30; Teleport; Shadow Ball; Shadow Ball; Shadow Ball;
+ TM31; Mimic; Mud-Slap; Brick Break; Brick Break;
+ TM32; Double Team; Double Team; Double Team; Double Team;
+ TM33; Reflect; Ice Punch; Reflect; Reflect;
+ TM34; Bide; Swagger; Shock Wave; Shock Wave;
+ TM35; Metronome; Sleep Talk; Flamethrower; Flamethrower;
+ TM36; Selfdestruct;;;;
+ TM37;;; Sandstorm; Sandstorm;
+ TM38; Fire Blast; Fire Blast; Fire Blast; Fire Blast;
+ TM39;; Swift; Rock Tomb; Rock Tomb;
+ TM40; Skull Bash;; Aerial Ace; Aerial Ace;
+ TM41;; ThunderPunch; Torment; Torment;
+ TM42;; Dream Eater; Facade; Facade;
+ TM43;; Detect; Secret Power; Secret Power;
+ TM44; Rest; Rest; Rest; Rest;
+ TM45; Thunder Wave;;;;
+ TM46; Psywave;;;;
+ TM48;; Fire Punch; Skill Swap; Skill Swap;
+ TM49; Tri Attack;; Snatch; Snatch;
+ TM50; Substitute; Nightmare;;;
+ TM52;;;; Focus Blast;
+ TM53;;;; Energy Ball;
+ TM56;;;; Fling;
+ TM57;;;; Charge Beam;
+ TM58;;;; Endure;
+ TM60;;;; Drain Punch;
+ TM61;;;; Will-O-Wisp;
+ TM63;;;; Embargo;
+ TM67;;;; Recycle;
+ TM68;;;; Giga Impact;
+ TM70;;;; Flash;
+ TM71;;;; Stone Edge;
+ TM72;;;; Avalanche;
+ TM73;;;; Thunder Wave;
+ TM77;;;; Psych Up;
+ TM80;;;; Rock Slide;
+ TM82;;;; Sleep Talk;
+ TM83;;;; Natural Gift;
+ TM84;;;; Poison Jab;
+ TM85;;;; Dream Eater;
+ TM86;;;; Grass Knot;
+ TM87;;;; Swagger;
+ TM90;;;; Substitute;
+ TM92;;;; Trick Room;
+ HM04; Strength; Strength; Strength; Strength;
+ HM05; Flash; Flash; Flash;;
+ HM06;;; Rock Smash; Rock Smash;
+ HM08;;;; Rock Climb;
+
+  Tutores 
+Pokémon Crystal
+Flamethrower; Ice Beam; Thunderbolt
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Counter; Double-Edge; Dream Eater; Mega Kick; Mega Punch; Metronome; Mimic; Seismic Toss; Substitute; Thunder Wave
+Pokémon Emerald
+Body Slam; Counter; Double-Edge; Dream Eater; DynamicPunch; Endure; Fire Punch; Ice Punch; Icy Wind; Mega Kick; Mega Punch; Metronome; Mimic; Mud-Slap; Psych Up; Seismic Toss; Sleep Talk; Snore; Substitute; Swagger; Swift; Thunder Wave; ThunderPunch
+Pokémon XD
+Body Slam; Double-Edge; Dream Eater; Icy Wind; Mimic; Nightmare; Seismic Toss; Selfdestruct; Substitute; Swagger; Thunder Wave*

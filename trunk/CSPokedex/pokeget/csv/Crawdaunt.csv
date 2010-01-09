@@ -1,0 +1,79 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração ADV; Geração ADV; Geração DP;
+ Ru/Sa/Em; Fire/Leaf;
+ Lv.01; ViceGrip*Leer*Harden*Bubble; ViceGripLeerHardenBubble; ViceGrip*Leer*Harden*Bubble;
+ Lv.07; Harden; Harden; Harden;
+ Lv.10; ViceGrip; ViceGrip; ViceGrip;
+ Lv.13; Leer; Leer; Leer;
+ Lv.19;; BubbleBeam;;
+ Lv.20; BubbleBeam;; BubbleBeam;
+ Lv.22;; Protect;;
+ Lv.23; Protect;; Protect;
+ Lv.25;; Knock Off;;
+ Lv.26; Knock Off;; Knock Off;
+ Lv.30;;; Swift;
+ Lv.33;; Taunt;;
+ Lv.34; Taunt;; Taunt;
+ Lv.38;; Crabhammer;;
+ Lv.39; Crabhammer;; Night Slash;
+ Lv.43;; Swords Dance;;
+ Lv.44; Swords Dance;; Crabhammer;
+ Lv.51;; Crunch;;
+ Lv.52; Guillotine;; Swords Dance;
+ Lv.56;; Guillotine;;
+ Lv.57;;; Crunch;
+ Lv.65;;; Guillotine;
+
+  TMs e HMs 
+ TM; Geração ADV; Geração DP;
+ TM03; Water Pulse; Water Pulse;
+ TM06; Toxic; Toxic;
+ TM07; Hail; Hail;
+ TM10; Hidden Power; Hidden Power;
+ TM12; Taunt; Taunt;
+ TM13; Ice Beam; Ice Beam;
+ TM14; Blizzard; Blizzard;
+ TM15; Hyper Beam; Hyper Beam;
+ TM17; Protect; Protect;
+ TM18; Rain Dance; Rain Dance;
+ TM21; Frustration; Frustration;
+ TM27; Return; Return;
+ TM28; Dig; Dig;
+ TM31; Brick Break; Brick Break;
+ TM32; Double Team; Double Team;
+ TM36; Sludge Bomb; Sludge Bomb;
+ TM39; Rock Tomb; Rock Tomb;
+ TM40; Aerial Ace; Aerial Ace;
+ TM42; Facade; Facade;
+ TM43; Secret Power; Secret Power;
+ TM44; Rest; Rest;
+ TM45; Attract; Attract;
+ TM54;; False Swipe;
+ TM56;; Fling;
+ TM58;; Endure;
+ TM66;; Payback;
+ TM68;; Giga Impact;
+ TM72;; Avalanche;
+ TM75;; Swords Dance;
+ TM78;; Captivate;
+ TM79;; Dark Pulse;
+ TM80;; Rock Slide;
+ TM81;; X-Scissor;
+ TM82;; Sleep Talk;
+ TM83;; Natural Gift;
+ TM87;; Swagger;
+ TM90;; Substitute;
+ HM01; Cut; Cut;
+ HM03; Surf; Surf;
+ HM04; Strength; Strength;
+ HM06; Rock Smash; Rock Smash;
+ HM07; Waterfall; Waterfall;
+ HM08; Dive;;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Counter; Double-Edge; Mimic; Substitute; Swords Dance
+Pokémon Emerald
+Body Slam; Counter; Double-Edge; Endure; Fury Cutter; Icy Wind; Mimic; Mud-Slap; Sleep Talk; Snore; Substitute; Swagger; Swift; Swords Dance
+Pokémon XD
+Body Slam; Double-Edge; Icy Wind; Mimic; Substitute; Swagger*

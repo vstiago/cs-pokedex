@@ -1,0 +1,76 @@
+  Golpes que aprende   Level-up 
+ Nível; Geração ADV; Geração DP;
+ Lv.01; Gust*Leer; Gust*Leer;
+ Lv.07; Growth; Growth;
+ Lv.11; Razor Leaf; Razor Leaf;
+ Lv.17; Stomp; Stomp;
+ Lv.21; Sweet Scent; Sweet Scent;
+ Lv.27; Whirlwind; Whirlwind;
+ Lv.31; Magical Leaf; Magical Leaf;
+ Lv.37; Body Slam; Body Slam;
+ Lv.41; SolarBeam; Synthesis;
+ Lv.47; Synthesis; Air Slash;
+ Lv.51;; SolarBeam;
+ Lv.57;; Natural Gift;
+ Lv.61;; Leaf Storm;
+
+  Egg Moves 
+ Golpe; Geração ADV; Geração DP;
+ Curse;; ✓;
+ Headbutt; ✓; ✓;
+ Leaf Blade;; ✓;
+ Leaf Storm;; ✓;
+ Leech Seed; ✓; ✓;
+ Nature Power; ✓; ✓;
+ Razor Wind; ✓; ✓;
+ Slam; ✓; ✓;
+ Synthesis;; ✓;
+
+  TMs e HMs 
+ TM; Geração ADV; Geração DP;
+ TM05; Roar; Roar;
+ TM06; Toxic; Toxic;
+ TM09; Bullet Seed; Bullet Seed;
+ TM10; Hidden Power; Hidden Power;
+ TM11; Sunny Day; Sunny Day;
+ TM15; Hyper Beam; Hyper Beam;
+ TM17; Protect; Protect;
+ TM19; Giga Drain; Giga Drain;
+ TM20; Safeguard; Safeguard;
+ TM21; Frustration; Frustration;
+ TM22; SolarBeam; SolarBeam;
+ TM26; Earthquake; Earthquake;
+ TM27; Return; Return;
+ TM32; Double Team; Double Team;
+ TM40; Aerial Ace; Aerial Ace;
+ TM42; Facade; Facade;
+ TM43; Secret Power; Secret Power;
+ TM44; Rest; Rest;
+ TM45; Attract; Attract;
+ TM47; Steel Wing; Steel Wing;
+ TM51;; Roost;
+ TM53;; Energy Ball;
+ TM58;; Endure;
+ TM62;; Silver Wind;
+ TM68;; Giga Impact;
+ TM70;; Flash;
+ TM75;; Swords Dance;
+ TM78;; Captivate;
+ TM82;; Sleep Talk;
+ TM83;; Natural Gift;
+ TM86;; Grass Knot;
+ TM87;; Swagger;
+ TM90;; Substitute;
+ HM01; Cut; Cut;
+ HM02; Fly; Fly;
+ HM04; Strength; Strength;
+ HM05; Flash; Defog;
+ HM06; Rock Smash; Rock Smash;
+
+  Tutores 
+Pokémon FireRed / Pokémon LeafGreen
+Body Slam; Double-Edge; Mimic; Substitute; Swords Dance
+Pokémon Emerald
+Body Slam; Double-Edge; Endure; Fury Cutter; Mimic; Mud-Slap; Sleep Talk; Snore; Substitute; Swagger; Swords Dance
+Pokémon XD
+Body Slam; Double-Edge; Mimic; Substitute; Swagger*
