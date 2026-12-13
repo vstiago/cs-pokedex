@@ -214,8 +214,13 @@
     $("hb-2-desc").textContent = h2 ? h2.desc : "";
 
     // Tab 5: Criação
-    $("cr-machos").textContent =
-      p.machos > 0 ? `${formatNumberBR(p.machos)}%` : "—";
+    if (p.machos > 0) {
+      $("cr-machos").textContent = `${formatNumberBR(p.machos)}%`;
+      $("cr-femeas").textContent = `${formatNumberBR(Math.max(0, 100 - p.machos))}%`;
+    } else {
+      $("cr-machos").textContent = "—";
+      $("cr-femeas").textContent = "—";
+    }
     $("cr-grupo1").textContent = EGG_GROUPS[p.grupo1] || String(p.grupo1);
     $("cr-grupo2").textContent = EGG_GROUPS[p.grupo2] || String(p.grupo2);
     $("cr-passos").textContent = `${p.passos} passos para chocar um ovo`;

@@ -113,10 +113,6 @@
                   <div class="black-box shiny-box" title="Sprite Shiny (não incluído na base original)">
                     <img src="assets/icons/interrogacao.png" alt="?" />
                   </div>
-                  <div class="kv-row">
-                    <div class="black-label">Nº</div>
-                    <div class="black-value" id="p1-num">0</div>
-                  </div>
                 </div>
                 <div class="sub-right">
                   <div class="black-value" id="p1-nome">MISSINGNO</div>
@@ -125,10 +121,16 @@
                     <div class="black-label label-med">Altura</div>
                     <div class="black-value" id="p1-altura">0</div>
                   </div>
-                  <div class="kv-row">
-                    <div class="black-label label-med">Peso</div>
-                    <div class="black-value" id="p1-peso">0</div>
-                  </div>
+                </div>
+              </div>
+              <div class="p1-row4">
+                <div class="p1-num-group">
+                  <div class="black-label label-num">Nº</div>
+                  <div class="black-value" id="p1-num">0</div>
+                </div>
+                <div class="kv-row p1-peso-group">
+                  <div class="black-label label-med">Peso</div>
+                  <div class="black-value" id="p1-peso">0</div>
                 </div>
               </div>
               <div class="black-memo desc-box" id="p1-desc"></div>
@@ -253,15 +255,19 @@
                 </div>
                 <div class="sub-right">
                   <div class="kv-row">
-                    <div class="black-label label-med">Machos</div>
-                    <div class="black-value" id="cr-machos">0%</div>
+                    <div class="black-label label-gender">Machos</div>
+                    <div class="black-value" id="cr-machos">—</div>
+                  </div>
+                  <div class="kv-row">
+                    <div class="black-label label-gender">Fêmeas</div>
+                    <div class="black-value" id="cr-femeas">—</div>
                   </div>
                   <div class="black-label full-header">GRUPO DE CRIAÇÃO</div>
-                  <div class="two-col-row">
-                    <div class="black-value" id="cr-grupo1">—</div>
-                    <div class="black-value" id="cr-grupo2">—</div>
-                  </div>
                 </div>
+              </div>
+              <div class="two-col-row">
+                <div class="black-value" id="cr-grupo1">—</div>
+                <div class="black-value" id="cr-grupo2">—</div>
               </div>
               <div class="black-value" id="cr-passos">0 passos para chocar um ovo</div>
               <div class="black-memo local-box" id="cr-local"></div>
