@@ -873,50 +873,62 @@ body {
 
 /* About Dialog */
 .about-window {
-  width: 400px;
+  width: 390px;
   max-width: 100%;
 }
 
 .about-body {
-  padding: 12px;
+  padding: 12px 14px 10px 8px;
 }
 
 .about-top {
   display: flex;
-  gap: 14px;
+  gap: 8px;
   align-items: flex-start;
 }
 
 .about-logo {
-  width: 64px;
-  height: 64px;
+  width: 89px;
+  height: 81px;
   image-rendering: pixelated;
+  object-fit: contain;
   flex-shrink: 0;
 }
 
 .about-text h1 {
-  font-size: 26px;
+  font-family: "Courier New", Consolas, monospace;
+  font-size: 34px;
   font-weight: 700;
-  margin-bottom: 6px;
+  line-height: 1;
+  margin-bottom: 4px;
+  letter-spacing: -1px;
 }
 
 .about-text p {
-  font-size: 12px;
-  line-height: 1.4;
+  font-size: 11.5px;
+  line-height: 1.38;
 }
 
 .about-sep {
-  height: 1px;
-  background: #b8b8b8;
-  margin: 12px 0 10px;
+  height: 2px;
+  border-top: 1px solid #a0a0a0;
+  border-bottom: 1px solid #ffffff;
+  margin: 12px 0 8px 97px;
+}
+
+.about-mem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 0 10px 97px;
+  font-size: 11.5px;
+  color: #000;
 }
 
 .about-footer {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  font-size: 11.5px;
-  color: #333;
+  justify-content: flex-end;
 }
 
 /* Desktop Footer */
