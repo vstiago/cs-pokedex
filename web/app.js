@@ -463,9 +463,11 @@
         break;
       case "set-rs":
         setLearnsetMode("rs");
+        switchTab("golpes");
         break;
       case "set-frlg":
         setLearnsetMode("frlg");
+        switchTab("golpes");
         break;
     }
   }
@@ -476,7 +478,7 @@
       btn.addEventListener("click", () => switchTab(btn.dataset.tab));
     });
 
-    // Menu bar triggers
+    // Menu bar triggers (click to toggle, hover to switch when a menu is already open)
     document.querySelectorAll(".menu-trigger").forEach((trigger) => {
       trigger.addEventListener("click", (e) => {
         e.stopPropagation();
@@ -484,6 +486,14 @@
         const wasOpen = item.classList.contains("open");
         closeAllMenus();
         if (!wasOpen) item.classList.add("open");
+      });
+      trigger.addEventListener("mouseenter", () => {
+        const anyOpen = document.querySelector(".menu-item.open");
+        const item = trigger.closest(".menu-item");
+        if (anyOpen && anyOpen !== item) {
+          closeAllMenus();
+          item.classList.add("open");
+        }
       });
     });
 

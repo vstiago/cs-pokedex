@@ -28,33 +28,100 @@
         <div class="menu-item" data-menu="arquivo">
           <button class="menu-trigger" type="button"><u>A</u>rquivo</button>
           <div class="menu-dropdown">
-            <button type="button" class="menu-action" data-action="open-golpes"><u>G</u>olpe</button>
+            <button type="button" class="menu-action" data-action="open-golpes">
+              <span class="menu-gutter"></span>
+              <span class="menu-label"><u>G</u>olpe</span>
+            </button>
+            <button type="button" class="menu-action disabled" disabled title="Somente leitura na versão web">
+              <span class="menu-gutter"><img src="assets/icons/salvar.png" alt="" /></span>
+              <span class="menu-label"><u>S</u>alvar</span>
+              <span class="shortcut">Ctrl+S</span>
+            </button>
             <div class="menu-sep"></div>
-            <button type="button" class="menu-action" data-action="open-about">So<u>b</u>re a PokéDex</button>
+            <button type="button" class="menu-action" data-action="open-about">
+              <span class="menu-gutter"><img src="assets/icons/sair.png" alt="" /></span>
+              <span class="menu-label">Sai<u>r</u></span>
+              <span class="shortcut">Alt+F4</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-item" data-menu="editar">
+          <button class="menu-trigger" type="button"><u>E</u>ditar</button>
+          <div class="menu-dropdown">
+            <button type="button" class="menu-action disabled" disabled title="Somente leitura na versão web">
+              <span class="menu-gutter"><img src="assets/icons/soco.png" alt="" /></span>
+              <span class="menu-label"><u>G</u>olpes</span>
+            </button>
           </div>
         </div>
 
         <div class="menu-item" data-menu="exibir">
           <button class="menu-trigger" type="button">E<u>x</u>ibir</button>
           <div class="menu-dropdown">
-            <button type="button" class="menu-action" data-action="find-nome">
-              <span><u>L</u>ocalizar por Nome...</span><span class="shortcut">F3</span>
-            </button>
-            <button type="button" class="menu-action" data-action="find-tipo">Localizar por Tipo...</button>
-            <button type="button" class="menu-action" data-action="find-golpe">Localizar por Golpe...</button>
-            <button type="button" class="menu-action" data-action="find-habilidade">Localizar por Habilidade...</button>
+            <div class="menu-submenu-wrap">
+              <button type="button" class="menu-action has-submenu" data-action="find-nome">
+                <span class="menu-gutter"><img src="assets/icons/localizar.png" alt="" /></span>
+                <span class="menu-label"><u>L</u>ocalizar</span>
+                <span class="submenu-arrow">▸</span>
+              </button>
+              <div class="menu-submenu">
+                <button type="button" class="menu-action" data-action="find-nome">
+                  <span class="menu-gutter"></span>
+                  <span class="menu-label"><u>N</u>ome</span>
+                  <span class="shortcut">F3</span>
+                </button>
+                <button type="button" class="menu-action" data-action="find-tipo">
+                  <span class="menu-gutter"></span>
+                  <span class="menu-label"><u>T</u>ipo</span>
+                </button>
+                <button type="button" class="menu-action" data-action="find-golpe">
+                  <span class="menu-gutter"></span>
+                  <span class="menu-label"><u>G</u>olpe</span>
+                </button>
+                <button type="button" class="menu-action" data-action="find-habilidade">
+                  <span class="menu-gutter"></span>
+                  <span class="menu-label"><u>H</u>abilidade</span>
+                </button>
+              </div>
+            </div>
+
             <div class="menu-sep"></div>
-            <button type="button" class="menu-action" data-action="tab-pokemon"><u>P</u>okémon</button>
-            <button type="button" class="menu-action" data-action="tab-status"><u>S</u>tatus</button>
-            <button type="button" class="menu-action" data-action="tab-golpes"><u>G</u>olpes</button>
-            <button type="button" class="menu-action" data-action="tab-habilidade"><u>H</u>abilidade</button>
-            <button type="button" class="menu-action" data-action="tab-criacao"><u>C</u>riação</button>
-            <div class="menu-sep"></div>
-            <button type="button" class="menu-action" data-action="set-rs" id="menu-rs">
-              <span class="check-mark" id="check-rs">✓</span> Ruby/Saphire/Emerald
+
+            <button type="button" class="menu-action" data-action="tab-pokemon">
+              <span class="menu-gutter"></span>
+              <span class="menu-label"><u>P</u>okémon</span>
             </button>
-            <button type="button" class="menu-action" data-action="set-frlg" id="menu-frlg">
-              <span class="check-mark" id="check-frlg"></span> Fire Red/Leaf Green
+            <button type="button" class="menu-action" data-action="tab-status">
+              <span class="menu-gutter"></span>
+              <span class="menu-label"><u>S</u>tatus</span>
+            </button>
+
+            <div class="menu-submenu-wrap">
+              <button type="button" class="menu-action has-submenu" data-action="tab-golpes">
+                <span class="menu-gutter"></span>
+                <span class="menu-label"><u>G</u>olpes</span>
+                <span class="submenu-arrow">▸</span>
+              </button>
+              <div class="menu-submenu">
+                <button type="button" class="menu-action" data-action="set-rs" id="menu-rs">
+                  <span class="menu-gutter check-mark" id="check-rs">✓</span>
+                  <span class="menu-label">Ruby/Saphire/Emerald</span>
+                </button>
+                <button type="button" class="menu-action" data-action="set-frlg" id="menu-frlg">
+                  <span class="menu-gutter check-mark" id="check-frlg"></span>
+                  <span class="menu-label">Fire Red/Leaf Green</span>
+                </button>
+              </div>
+            </div>
+
+            <button type="button" class="menu-action" data-action="tab-habilidade">
+              <span class="menu-gutter"></span>
+              <span class="menu-label"><u>H</u>abilidade</span>
+            </button>
+            <button type="button" class="menu-action" data-action="tab-criacao">
+              <span class="menu-gutter"></span>
+              <span class="menu-label"><u>C</u>riação</span>
             </button>
           </div>
         </div>
@@ -63,7 +130,9 @@
           <button class="menu-trigger" type="button">Aj<u>u</u>da</button>
           <div class="menu-dropdown">
             <button type="button" class="menu-action" data-action="open-about">
-              <span>So<u>b</u>re a PokéDex</span><span class="shortcut">F1</span>
+              <span class="menu-gutter"></span>
+              <span class="menu-label">So<u>b</u>re a PokéDex</span>
+              <span class="shortcut">F1</span>
             </button>
           </div>
         </div>
