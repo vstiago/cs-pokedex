@@ -1,0 +1,951 @@
+/* CaracaSoft PokéDex — Retro 2009 Windows / Delphi Tribute */
+
+:root {
+  --win-face: #f0f0f0;
+  --win-face-dark: #d9d9d9;
+  --win-border-light: #ffffff;
+  --win-border-mid: #a0a0a0;
+  --win-border-dark: #696969;
+  --win-select: #3399ff;
+  --win-select-text: #ffffff;
+  --black-bg: #000000;
+  --black-fg: #ffffff;
+  --ui-font: "Segoe UI", Tahoma, "MS Sans Serif", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: var(--ui-font);
+  font-size: 13px;
+  color: #000;
+  user-select: none;
+}
+
+/* Classic 2000s Windows desktop backdrop */
+.desktop {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 12px 36px;
+  background:
+    radial-gradient(ellipse at 25% 20%, rgba(124, 185, 232, 0.55) 0%, transparent 55%),
+    radial-gradient(ellipse at 80% 80%, rgba(56, 128, 175, 0.45) 0%, transparent 55%),
+    linear-gradient(160deg, #245edb 0%, #3a6ea5 45%, #1d4c7a 100%);
+}
+
+/* Windows Vista / XP Window Chrome */
+.win-window {
+  background: var(--win-face);
+  border: 1px solid #3c5472;
+  border-radius: 7px 7px 3px 3px;
+  box-shadow:
+    0 12px 34px rgba(0, 0, 0, 0.48),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  overflow: visible;
+  position: relative;
+}
+
+.main-window {
+  width: 700px;
+  max-width: 100%;
+}
+
+.main-window.expanded {
+  width: 860px;
+}
+
+.win-titlebar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 30px;
+  padding: 0 6px 0 8px;
+  border-radius: 6px 6px 0 0;
+  background: linear-gradient(
+    180deg,
+    #d7e4f2 0%,
+    #b7cde4 45%,
+    #9db8d6 50%,
+    #b5cbe2 100%
+  );
+  border-bottom: 1px solid #7f9db9;
+}
+
+.win-title-left {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.win-app-icon {
+  width: 16px;
+  height: 16px;
+  image-rendering: pixelated;
+  flex-shrink: 0;
+}
+
+.win-title-text {
+  font-size: 12.5px;
+  font-weight: 400;
+  color: #000;
+  text-shadow: 0 0 6px rgba(255, 255, 255, 0.9);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.win-controls {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.win-btn {
+  width: 26px;
+  height: 19px;
+  border: 1px solid #5c6c7c;
+  border-radius: 3px;
+  background: linear-gradient(180deg, #f3f6fa 0%, #d2dce8 50%, #bcc9d8 100%);
+  color: #1c2833;
+  font-size: 11px;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--ui-font);
+}
+
+.win-btn:hover {
+  filter: brightness(1.07);
+}
+
+.win-btn:active {
+  filter: brightness(0.92);
+}
+
+.win-btn-close {
+  width: 40px;
+  background: linear-gradient(180deg, #f09588 0%, #d95240 50%, #c13928 100%);
+  border-color: #7c2419;
+  color: #fff;
+  font-weight: 700;
+}
+
+/* Classic Menu Bar */
+.win-menubar {
+  display: flex;
+  align-items: center;
+  background: linear-gradient(180deg, #ffffff 0%, #e5eaf5 50%, #d4dbee 100%);
+  border-bottom: 1px solid #b6bccb;
+  padding: 1px 4px;
+  gap: 2px;
+  position: relative;
+  z-index: 20;
+}
+
+.menu-item {
+  position: relative;
+}
+
+.menu-trigger {
+  background: transparent;
+  border: 1px solid transparent;
+  padding: 2px 7px;
+  font-size: 12px;
+  font-family: var(--ui-font);
+  color: #000;
+  cursor: pointer;
+}
+
+.menu-trigger:hover,
+.menu-item.open .menu-trigger {
+  background: #d5e6f7;
+  border-color: #7da2ce;
+}
+
+.menu-dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 190px;
+  background: #f5f5f5;
+  border: 1px solid #979797;
+  box-shadow: 2px 3px 6px rgba(0, 0, 0, 0.28);
+  padding: 2px;
+  z-index: 50;
+}
+
+.menu-item.open .menu-dropdown {
+  display: block;
+}
+
+.menu-action {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  text-align: left;
+  background: transparent;
+  border: 1px solid transparent;
+  padding: 4px 10px 4px 20px;
+  font-size: 12px;
+  font-family: var(--ui-font);
+  color: #000;
+  cursor: pointer;
+  position: relative;
+}
+
+.menu-action:hover {
+  background: #d5e6f7;
+  border-color: #7da2ce;
+}
+
+.menu-action .shortcut {
+  color: #555;
+  font-size: 11px;
+}
+
+.check-mark {
+  position: absolute;
+  left: 6px;
+  font-weight: 700;
+}
+
+.menu-sep {
+  height: 1px;
+  background: #d7d7d7;
+  margin: 3px 4px;
+}
+
+.menubar-right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.menubar-quick-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 1px 6px;
+  font-size: 11.5px;
+  font-family: var(--ui-font);
+  background: transparent;
+  border: 1px solid transparent;
+  color: #111;
+  cursor: pointer;
+}
+
+.menubar-quick-btn:hover {
+  background: #d5e6f7;
+  border-color: #7da2ce;
+}
+
+.menubar-quick-btn img {
+  width: 14px;
+  height: 14px;
+  image-rendering: pixelated;
+}
+
+/* Main Body & Delphi TPageControl */
+.win-body {
+  padding: 5px 6px 6px;
+  background: var(--win-face);
+}
+
+.tab-strip {
+  display: flex;
+  align-items: flex-end;
+  padding-left: 2px;
+  position: relative;
+  z-index: 2;
+}
+
+.tab-btn {
+  background: linear-gradient(180deg, #f3f3f3 0%, #e1e1e1 100%);
+  border: 1px solid #898c95;
+  border-bottom: none;
+  border-radius: 3px 3px 0 0;
+  padding: 4px 11px;
+  margin-right: 1px;
+  font-size: 12px;
+  font-family: var(--ui-font);
+  color: #000;
+  cursor: pointer;
+  position: relative;
+  top: 1px;
+}
+
+.tab-btn:hover:not(.active) {
+  background: linear-gradient(180deg, #fbfbfb 0%, #eaf3fc 100%);
+}
+
+.tab-btn.active {
+  background: #ffffff;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #ffffff;
+  z-index: 3;
+}
+
+.tab-page {
+  display: grid;
+  grid-template-columns: 215px 106px 1fr;
+  gap: 6px;
+  background: #ffffff;
+  border: 1px solid #898c95;
+  padding: 6px;
+  height: 318px;
+}
+
+.main-window.expanded .tab-page {
+  grid-template-columns: 245px 124px 1fr;
+  height: 410px;
+}
+
+/* Sunken 3D Black Panels (the signature CaracaSoft Pokédex look!) */
+.black-listbox,
+.black-box,
+.black-value,
+.black-label,
+.black-memo {
+  background: var(--black-bg);
+  color: var(--black-fg);
+  border: 1px solid;
+  border-color: var(--win-border-dark) var(--win-border-light) var(--win-border-light) var(--win-border-dark);
+  box-shadow: inset 1px 1px 0 #333;
+}
+
+.black-label {
+  font-weight: 700;
+  padding: 3px 6px;
+  font-size: 12px;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+}
+
+.black-value {
+  padding: 3px 6px;
+  font-size: 12px;
+  min-height: 24px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  user-select: text;
+}
+
+.black-memo {
+  padding: 5px 6px;
+  font-size: 12px;
+  line-height: 1.38;
+  overflow-y: auto;
+  user-select: text;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* Left Column: Pokémon ListBox */
+.col-list {
+  display: flex;
+  min-height: 0;
+}
+
+.black-listbox {
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  font-size: 12px;
+  line-height: 1.35;
+  outline: none;
+}
+
+.list-row {
+  padding: 1px 5px;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.list-row:hover {
+  background: #1b2d44;
+}
+
+.list-row.selected {
+  background: var(--win-select);
+  color: var(--win-select-text);
+}
+
+/* Middle Column: Sprite + Versions */
+.col-mid {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-height: 0;
+}
+
+.sprite-box {
+  height: 92px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  flex-shrink: 0;
+}
+
+.sprite-box img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  image-rendering: pixelated;
+  object-fit: contain;
+}
+
+.versions-box {
+  flex: 1;
+  padding: 4px 6px;
+  font-size: 12px;
+  line-height: 1.32;
+  overflow-y: auto;
+  white-space: pre-line;
+}
+
+/* Right Column: Tab Panels */
+.col-right {
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+}
+
+.tab-panel {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+
+.tab-panel.active {
+  display: flex;
+}
+
+.top-split {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.sub-left {
+  width: 96px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.shiny-box {
+  height: 92px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+}
+
+.shiny-box img {
+  max-width: 72px;
+  max-height: 72px;
+  image-rendering: pixelated;
+}
+
+.sub-right {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.kv-row {
+  display: flex;
+  gap: 4px;
+  min-width: 0;
+}
+
+.kv-row .black-value {
+  flex: 1;
+  min-width: 0;
+}
+
+.label-sm {
+  width: 52px;
+  flex-shrink: 0;
+}
+
+.label-med {
+  width: 68px;
+  flex-shrink: 0;
+}
+
+.label-hab {
+  width: 96px;
+  flex-shrink: 0;
+}
+
+.two-col-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+}
+
+/* Tab 1: Description */
+.desc-box {
+  flex: 1;
+  min-height: 0;
+}
+
+/* Tab 2: Status & Evolutions */
+.stats-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 5px;
+}
+
+.stat-cell {
+  display: flex;
+  gap: 4px;
+  min-width: 0;
+}
+
+.stat-cell .black-label {
+  flex: 1;
+  min-width: 0;
+  padding: 3px 5px;
+}
+
+.stat-cell .stat-num {
+  width: 34px;
+  flex: none;
+  justify-content: flex-start;
+  padding: 3px 5px;
+}
+
+.full-header {
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.evol-list {
+  flex: 1;
+  min-height: 0;
+}
+
+.evol-row {
+  padding: 2px 6px;
+  cursor: pointer;
+}
+
+.evol-row:hover {
+  background: #1b2d44;
+}
+
+/* Tab 3: Golpes */
+.golpes-layout {
+  display: grid;
+  grid-template-columns: 104px 1fr;
+  gap: 6px;
+  height: 100%;
+  min-height: 0;
+}
+
+.golpes-left {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.golpes-left .shiny-box {
+  height: 92px;
+}
+
+.golpes-right {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-height: 0;
+}
+
+.move-list {
+  flex: 1.5;
+  min-height: 0;
+}
+
+.move-desc {
+  flex: 1;
+  min-height: 68px;
+}
+
+/* Tab 4: Habilidade */
+.hab-desc {
+  flex: 1;
+  min-height: 54px;
+}
+
+/* Tab 5: Criação */
+.local-box {
+  flex: 1;
+  min-height: 0;
+}
+
+/* Retro Status Bar */
+.win-statusbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 5px;
+  padding: 2px 4px;
+  font-size: 11px;
+  color: #333;
+  border-top: 1px solid #cfcfcf;
+  gap: 8px;
+}
+
+/* Modal Backdrops & Dialogs */
+.win-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(12, 24, 42, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 100;
+}
+
+.win-modal-backdrop.hidden {
+  display: none;
+}
+
+/* Tela de Golpes Window */
+.golpes-window {
+  width: 640px;
+  max-width: 100%;
+}
+
+.win-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 6px;
+  background: var(--win-face);
+  border-bottom: 1px solid #c5c5c5;
+}
+
+.toolbar-btn {
+  width: 26px;
+  height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--win-face);
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+.toolbar-btn:hover {
+  border-color: #7da2ce;
+  background: #d5e6f7;
+}
+
+.toolbar-btn img {
+  width: 16px;
+  height: 16px;
+  image-rendering: pixelated;
+}
+
+.toolbar-search {
+  flex: 1;
+  max-width: 240px;
+  height: 22px;
+  padding: 1px 6px;
+  font-size: 12px;
+  font-family: var(--ui-font);
+  border: 1px solid #7f9db9;
+  background: #fff;
+}
+
+.golpes-dialog-body {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 6px;
+  height: 360px;
+}
+
+.golpes-dialog-left {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-height: 0;
+}
+
+.golpes-dual-list {
+  flex: 1;
+  min-height: 0;
+}
+
+.golpe-row-indexed {
+  display: flex;
+  gap: 8px;
+}
+
+.golpe-idx {
+  width: 32px;
+  text-align: right;
+  color: #ccc;
+  flex-shrink: 0;
+}
+
+.list-row.selected .golpe-idx {
+  color: #fff;
+}
+
+.golpes-meta-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.golpes-meta-bottom {
+  display: flex;
+  gap: 5px;
+}
+
+.golpes-meta-nums {
+  width: 112px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.dlg-g-desc {
+  flex: 1;
+  height: 82px;
+}
+
+.golpes-dialog-right {
+  min-height: 0;
+}
+
+/* Localizar Dialog */
+.find-window {
+  width: 420px;
+  max-width: 100%;
+}
+
+.find-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+}
+
+.find-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.find-row label {
+  width: 72px;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.win-input {
+  flex: 1;
+  height: 24px;
+  padding: 2px 6px;
+  font-size: 12px;
+  font-family: var(--ui-font);
+  border: 1px solid #7f9db9;
+  background: #fff;
+}
+
+.find-count {
+  font-size: 11.5px;
+  color: #444;
+}
+
+.find-results {
+  height: 190px;
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.win-push-btn {
+  min-width: 76px;
+  height: 25px;
+  padding: 0 12px;
+  font-size: 12px;
+  font-family: var(--ui-font);
+  background: linear-gradient(180deg, #f5f5f5 0%, #dfdfdf 100%);
+  border: 1px solid #707070;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.win-push-btn:hover {
+  background: linear-gradient(180deg, #eaf6fd 0%, #bee6fd 100%);
+  border-color: #3c7fb1;
+}
+
+/* About Dialog */
+.about-window {
+  width: 400px;
+  max-width: 100%;
+}
+
+.about-body {
+  padding: 12px;
+}
+
+.about-top {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.about-logo {
+  width: 64px;
+  height: 64px;
+  image-rendering: pixelated;
+  flex-shrink: 0;
+}
+
+.about-text h1 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.about-text p {
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.about-sep {
+  height: 1px;
+  background: #b8b8b8;
+  margin: 12px 0 10px;
+}
+
+.about-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11.5px;
+  color: #333;
+}
+
+/* Desktop Footer */
+.desktop-footer {
+  margin-top: 14px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.88);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.desktop-footer a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* Scrollbar styling for retro feel */
+.black-listbox::-webkit-scrollbar,
+.black-memo::-webkit-scrollbar,
+.versions-box::-webkit-scrollbar {
+  width: 15px;
+}
+
+.black-listbox::-webkit-scrollbar-track,
+.black-memo::-webkit-scrollbar-track,
+.versions-box::-webkit-scrollbar-track {
+  background: #ededed;
+  border-left: 1px solid #b5b5b5;
+}
+
+.black-listbox::-webkit-scrollbar-thumb,
+.black-memo::-webkit-scrollbar-thumb,
+.versions-box::-webkit-scrollbar-thumb {
+  background: linear-gradient(90deg, #f3f3f3 0%, #d4d4d4 100%);
+  border: 1px solid #8a8a8a;
+}
+
+/* Responsive fallback for mobile screens */
+@media (max-width: 700px) {
+  .desktop {
+    padding: 8px 4px 20px;
+    justify-content: flex-start;
+  }
+
+  .tab-page {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  .col-list {
+    height: 160px;
+  }
+
+  .col-mid {
+    flex-direction: row;
+    height: 96px;
+  }
+
+  .sprite-box {
+    width: 96px;
+    height: 96px;
+  }
+
+  .golpes-dialog-body {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  .golpes-dual-list,
+  .golpes-dialog-right {
+    height: 180px;
+  }
+
+  .menubar-right {
+    display: none;
+  }
+}

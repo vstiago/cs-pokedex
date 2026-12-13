@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CaracaSoft PokéDex</title>
+  <link rel="icon" type="image/png" href="assets/icons/app-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="desktop">
+    <!-- Main PokéDex Window -->
+    <div class="win-window main-window" id="main-window" role="application" aria-label="CaracaSoft PokéDex">
+      <div class="win-titlebar" id="main-titlebar">
+        <div class="win-title-left">
+          <img src="assets/icons/app-icon.png" alt="" class="win-app-icon" />
+          <span class="win-title-text" id="window-title">PokeDéx: BULBASAUR</span>
+        </div>
+        <div class="win-controls">
+          <button class="win-btn win-btn-min" id="btn-min" title="Minimizar" aria-label="Minimizar">_</button>
+          <button class="win-btn win-btn-max" id="btn-max" title="Alternar tamanho" aria-label="Alternar tamanho">□</button>
+          <button class="win-btn win-btn-close" id="btn-close" title="Sobre / Fechar" aria-label="Fechar">✕</button>
+        </div>
+      </div>
+
+      <!-- Classic Menu Bar -->
+      <nav class="win-menubar" aria-label="Menu principal">
+        <div class="menu-item" data-menu="arquivo">
+          <button class="menu-trigger" type="button"><u>A</u>rquivo</button>
+          <div class="menu-dropdown">
+            <button type="button" class="menu-action" data-action="open-golpes"><u>G</u>olpe</button>
+            <div class="menu-sep"></div>
+            <button type="button" class="menu-action" data-action="open-about">So<u>b</u>re a PokéDex</button>
+          </div>
+        </div>
+
+        <div class="menu-item" data-menu="exibir">
+          <button class="menu-trigger" type="button">E<u>x</u>ibir</button>
+          <div class="menu-dropdown">
+            <button type="button" class="menu-action" data-action="find-nome">
+              <span><u>L</u>ocalizar por Nome...</span><span class="shortcut">F3</span>
+            </button>
+            <button type="button" class="menu-action" data-action="find-tipo">Localizar por Tipo...</button>
+            <button type="button" class="menu-action" data-action="find-golpe">Localizar por Golpe...</button>
+            <button type="button" class="menu-action" data-action="find-habilidade">Localizar por Habilidade...</button>
+            <div class="menu-sep"></div>
+            <button type="button" class="menu-action" data-action="tab-pokemon"><u>P</u>okémon</button>
+            <button type="button" class="menu-action" data-action="tab-status"><u>S</u>tatus</button>
+            <button type="button" class="menu-action" data-action="tab-golpes"><u>G</u>olpes</button>
+            <button type="button" class="menu-action" data-action="tab-habilidade"><u>H</u>abilidade</button>
+            <button type="button" class="menu-action" data-action="tab-criacao"><u>C</u>riação</button>
+            <div class="menu-sep"></div>
+            <button type="button" class="menu-action" data-action="set-rs" id="menu-rs">
+              <span class="check-mark" id="check-rs">✓</span> Ruby/Saphire/Emerald
+            </button>
+            <button type="button" class="menu-action" data-action="set-frlg" id="menu-frlg">
+              <span class="check-mark" id="check-frlg"></span> Fire Red/Leaf Green
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-item" data-menu="ajuda">
+          <button class="menu-trigger" type="button">Aj<u>u</u>da</button>
+          <div class="menu-dropdown">
+            <button type="button" class="menu-action" data-action="open-about">
+              <span>So<u>b</u>re a PokéDex</span><span class="shortcut">F1</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="menubar-right">
+          <button type="button" class="menubar-quick-btn" data-action="open-golpes" title="Abrir Tela de Golpes">
+            <img src="assets/icons/soco.png" alt="" /> Golpes
+          </button>
+          <button type="button" class="menubar-quick-btn" data-action="find-nome" title="Localizar Pokémon (F3)">
+            <img src="assets/icons/localizar.png" alt="" /> Localizar
+          </button>
+        </div>
+      </nav>
+
+      <!-- Main Client Area -->
+      <div class="win-body">
+        <!-- Delphi TPageControl Tabs -->
+        <div class="tab-strip" role="tablist">
+          <button class="tab-btn active" role="tab" aria-selected="true" data-tab="pokemon">Pokémon</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="status">Status</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="golpes">Golpes</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="habilidade">Habilidade</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="criacao">Criação</button>
+        </div>
+
+        <!-- Tab Sheet Frame -->
+        <div class="tab-page">
+          <!-- Shared Left Column: Pokémon List -->
+          <div class="col-list">
+            <div class="black-listbox" id="poke-list" tabindex="0" role="listbox" aria-label="Lista de Pokémon"></div>
+          </div>
+
+          <!-- Shared Middle Column: Sprite + Game Versions -->
+          <div class="col-mid">
+            <div class="black-box sprite-box">
+              <img id="poke-sprite" src="assets/icons/interrogacao.png" alt="Sprite do Pokémon" />
+            </div>
+            <div class="black-box versions-box" id="poke-versions" aria-label="Versões do jogo"></div>
+          </div>
+
+          <!-- Right Area: Tab-Specific Content -->
+          <div class="col-right">
+            <!-- TAB 1: POKÉMON -->
+            <div class="tab-panel active" id="panel-pokemon" role="tabpanel">
+              <div class="top-split">
+                <div class="sub-left">
+                  <div class="black-box shiny-box" title="Sprite Shiny (não incluído na base original)">
+                    <img src="assets/icons/interrogacao.png" alt="?" />
+                  </div>
+                  <div class="kv-row">
+                    <div class="black-label">Nº</div>
+                    <div class="black-value" id="p1-num">0</div>
+                  </div>
+                </div>
+                <div class="sub-right">
+                  <div class="black-value" id="p1-nome">MISSINGNO</div>
+                  <div class="black-value" id="p1-especie">???</div>
+                  <div class="kv-row">
+                    <div class="black-label label-med">Altura</div>
+                    <div class="black-value" id="p1-altura">0</div>
+                  </div>
+                  <div class="kv-row">
+                    <div class="black-label label-med">Peso</div>
+                    <div class="black-value" id="p1-peso">0</div>
+                  </div>
+                </div>
+              </div>
+              <div class="black-memo desc-box" id="p1-desc"></div>
+            </div>
+
+            <!-- TAB 2: STATUS -->
+            <div class="tab-panel" id="panel-status" role="tabpanel">
+              <div class="top-split">
+                <div class="sub-left">
+                  <div class="black-box shiny-box">
+                    <img src="assets/icons/interrogacao.png" alt="?" />
+                  </div>
+                </div>
+                <div class="sub-right stats-grid">
+                  <div class="stat-cell">
+                    <div class="black-label">HP</div>
+                    <div class="black-value stat-num" id="st-hp">0</div>
+                  </div>
+                  <div class="stat-cell">
+                    <div class="black-label">Esp.Ataque</div>
+                    <div class="black-value stat-num" id="st-espataq">0</div>
+                  </div>
+                  <div class="stat-cell">
+                    <div class="black-label">Ataque</div>
+                    <div class="black-value stat-num" id="st-ataque">0</div>
+                  </div>
+                  <div class="stat-cell">
+                    <div class="black-label">Esp.Defesa</div>
+                    <div class="black-value stat-num" id="st-espdef">0</div>
+                  </div>
+                  <div class="stat-cell">
+                    <div class="black-label">Defesa</div>
+                    <div class="black-value stat-num" id="st-defesa">0</div>
+                  </div>
+                  <div class="stat-cell">
+                    <div class="black-label">Velocidade</div>
+                    <div class="black-value stat-num" id="st-velocidade">0</div>
+                  </div>
+                </div>
+              </div>
+              <div class="black-label full-header">EVOLUÇÃO</div>
+              <div class="black-listbox evol-list" id="st-evol" aria-label="Cadeia de evolução"></div>
+            </div>
+
+            <!-- TAB 3: GOLPES -->
+            <div class="tab-panel" id="panel-golpes" role="tabpanel">
+              <div class="golpes-layout">
+                <div class="golpes-left">
+                  <div class="black-box shiny-box">
+                    <img src="assets/icons/interrogacao.png" alt="?" />
+                  </div>
+                  <div class="black-value" id="gp-nome">MISSINGNO</div>
+                  <div class="black-label">Tipo</div>
+                  <div class="black-value" id="gp-tipo">&nbsp;</div>
+                  <div class="kv-row">
+                    <div class="black-label label-sm">PP</div>
+                    <div class="black-value" id="gp-pp">&nbsp;</div>
+                  </div>
+                  <div class="kv-row">
+                    <div class="black-label label-sm">Força</div>
+                    <div class="black-value" id="gp-forca">&nbsp;</div>
+                  </div>
+                  <div class="kv-row">
+                    <div class="black-label label-sm">Acerto</div>
+                    <div class="black-value" id="gp-acerto">&nbsp;</div>
+                  </div>
+                </div>
+                <div class="golpes-right">
+                  <div class="black-listbox move-list" id="gp-list" tabindex="0" role="listbox" aria-label="Golpes do Pokémon"></div>
+                  <div class="black-memo move-desc" id="gp-desc"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- TAB 4: HABILIDADE -->
+            <div class="tab-panel" id="panel-habilidade" role="tabpanel">
+              <div class="top-split">
+                <div class="sub-left">
+                  <div class="black-box shiny-box">
+                    <img src="assets/icons/interrogacao.png" alt="?" />
+                  </div>
+                </div>
+                <div class="sub-right">
+                  <div class="black-value" id="hb-nome">MISSINGNO</div>
+                  <div class="two-col-row">
+                    <div class="black-value" id="hb-tipo1">&nbsp;</div>
+                    <div class="black-value" id="hb-tipo2">&nbsp;</div>
+                  </div>
+                  <div class="two-col-row">
+                    <div class="kv-row">
+                      <div class="black-label">Nº</div>
+                      <div class="black-value" id="hb-num-nat">0</div>
+                    </div>
+                    <div class="kv-row">
+                      <div class="black-label">Nº</div>
+                      <div class="black-value" id="hb-num-hoenn">0</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="kv-row">
+                <div class="black-label label-hab">Habilidade</div>
+                <div class="black-value" id="hb-1-nome">&nbsp;</div>
+              </div>
+              <div class="black-memo hab-desc" id="hb-1-desc"></div>
+
+              <div class="kv-row">
+                <div class="black-label label-hab">Habilidade</div>
+                <div class="black-value" id="hb-2-nome">&nbsp;</div>
+              </div>
+              <div class="black-memo hab-desc" id="hb-2-desc"></div>
+            </div>
+
+            <!-- TAB 5: CRIAÇÃO -->
+            <div class="tab-panel" id="panel-criacao" role="tabpanel">
+              <div class="top-split">
+                <div class="sub-left">
+                  <div class="black-box shiny-box">
+                    <img src="assets/icons/interrogacao.png" alt="?" />
+                  </div>
+                </div>
+                <div class="sub-right">
+                  <div class="kv-row">
+                    <div class="black-label label-med">Machos</div>
+                    <div class="black-value" id="cr-machos">0%</div>
+                  </div>
+                  <div class="black-label full-header">GRUPO DE CRIAÇÃO</div>
+                  <div class="two-col-row">
+                    <div class="black-value" id="cr-grupo1">—</div>
+                    <div class="black-value" id="cr-grupo2">—</div>
+                  </div>
+                </div>
+              </div>
+              <div class="black-value" id="cr-passos">0 passos para chocar um ovo</div>
+              <div class="black-memo local-box" id="cr-local"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Subtle Retro Status Bar -->
+        <div class="win-statusbar">
+          <span id="status-dataset">Versão Golpes: Ruby/Saphire/Emerald</span>
+          <span id="status-count">386 Pokémon • Base original 2009 (.tvs)</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Separate Floating Window: Tela de Golpes (UGolpe) -->
+    <div class="win-modal-backdrop hidden" id="golpes-backdrop">
+      <div class="win-window golpes-window" role="dialog" aria-modal="true" aria-labelledby="golpes-title">
+        <div class="win-titlebar">
+          <div class="win-title-left">
+            <img src="assets/icons/app-icon.png" alt="" class="win-app-icon" />
+            <span class="win-title-text" id="golpes-title">Golpe</span>
+          </div>
+          <div class="win-controls">
+            <button class="win-btn win-btn-close" data-close="golpes-backdrop" aria-label="Fechar">✕</button>
+          </div>
+        </div>
+        <div class="win-toolbar">
+          <button type="button" class="toolbar-btn" id="golpes-find-btn" title="Localizar Golpe">
+            <img src="assets/icons/localizar.png" alt="Localizar" />
+          </button>
+          <input type="text" class="toolbar-search" id="golpes-filter" placeholder="Filtrar golpe..." aria-label="Filtrar golpe" />
+        </div>
+        <div class="win-body golpes-dialog-body">
+          <div class="golpes-dialog-left">
+            <div class="golpes-dual-list">
+              <div class="black-listbox" id="all-golpes-list" tabindex="0" role="listbox" aria-label="Todos os golpes"></div>
+            </div>
+            <div class="golpes-meta-grid">
+              <div class="kv-row">
+                <div class="black-label label-sm">Tipo</div>
+                <div class="black-value" id="dlg-g-tipo">&nbsp;</div>
+                <div class="black-label" style="margin-left:4px;">Descrição</div>
+              </div>
+              <div class="golpes-meta-bottom">
+                <div class="golpes-meta-nums">
+                  <div class="kv-row">
+                    <div class="black-label label-sm">Força</div>
+                    <div class="black-value" id="dlg-g-forca">0</div>
+                  </div>
+                  <div class="kv-row">
+                    <div class="black-label label-sm">Acerto</div>
+                    <div class="black-value" id="dlg-g-acerto">0</div>
+                  </div>
+                  <div class="kv-row">
+                    <div class="black-label label-sm">PP</div>
+                    <div class="black-value" id="dlg-g-pp">0</div>
+                  </div>
+                </div>
+                <div class="black-memo dlg-g-desc" id="dlg-g-desc"></div>
+              </div>
+            </div>
+          </div>
+          <div class="golpes-dialog-right">
+            <div class="black-listbox" id="dlg-g-pokes" aria-label="Pokémon que aprendem este golpe"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Localizar Dialog -->
+    <div class="win-modal-backdrop hidden" id="find-backdrop">
+      <div class="win-window find-window" role="dialog" aria-modal="true" aria-labelledby="find-title">
+        <div class="win-titlebar">
+          <div class="win-title-left">
+            <img src="assets/icons/localizar.png" alt="" class="win-app-icon" />
+            <span class="win-title-text" id="find-title">Localizar</span>
+          </div>
+          <div class="win-controls">
+            <button class="win-btn win-btn-close" data-close="find-backdrop" aria-label="Fechar">✕</button>
+          </div>
+        </div>
+        <div class="win-body find-body">
+          <div class="find-row">
+            <label for="find-mode">Buscar por:</label>
+            <select id="find-mode" class="win-input">
+              <option value="nome">Nome</option>
+              <option value="tipo">Tipo</option>
+              <option value="golpe">Golpe</option>
+              <option value="habilidade">Habilidade</option>
+            </select>
+          </div>
+          <div class="find-row">
+            <label for="find-input">Localizar:</label>
+            <input type="text" id="find-input" class="win-input" placeholder="Digite para buscar..." autocomplete="off" />
+          </div>
+          <div class="find-count" id="find-count"></div>
+          <div class="black-listbox find-results" id="find-results" role="listbox"></div>
+          <div class="dialog-actions">
+            <button type="button" class="win-push-btn" data-close="find-backdrop">Fechar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sobre a PokéDex Dialog -->
+    <div class="win-modal-backdrop hidden" id="about-backdrop">
+      <div class="win-window about-window" role="dialog" aria-modal="true" aria-labelledby="about-title">
+        <div class="win-titlebar">
+          <div class="win-title-left">
+            <img src="assets/icons/app-icon.png" alt="" class="win-app-icon" />
+            <span class="win-title-text" id="about-title">Sobre a PokéDex</span>
+          </div>
+          <div class="win-controls">
+            <button class="win-btn win-btn-close" data-close="about-backdrop" aria-label="Fechar">✕</button>
+          </div>
+        </div>
+        <div class="win-body about-body">
+          <div class="about-top">
+            <img src="assets/icons/app-icon.png" alt="CaracaSoft PokéDex" class="about-logo" />
+            <div class="about-text">
+              <h1>PokéDex</h1>
+              <p>Versão 1.2 (Edição Web 2026)</p>
+              <p>Copyright 2002 - 2004 CaracaSoft International</p>
+              <p>Programação: Tiago Vieira da Silva</p>
+              <p>Banco de Dados: Tiago Vieira da Silva</p>
+              <p>Programação Visual: Tiago Vieira da Silva</p>
+              <br />
+              <p>Este programa é totalmente gratuito</p>
+              <p>Distribua para seus amigos</p>
+              <br />
+              <p><em>Viva o Ctrl+C Ctrl+V</em></p>
+            </div>
+          </div>
+          <div class="about-sep"></div>
+          <div class="about-footer">
+            <span>Base original: SourceForge SVN (2009)</span>
+            <button type="button" class="win-push-btn" data-close="about-backdrop">OK</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Retro Footer Link -->
+    <footer class="desktop-footer">
+      <span>CaracaSoft Pokédex (2009) • Versão Web</span>
+      <span>•</span>
+      <a href="https://github.com/vstiago/cs-pokedex" target="_blank" rel="noopener">GitHub</a>
+      <span>•</span>
+      <a href="https://github.com/vstiago/cs-pokedex/releases/tag/2009.07.04" target="_blank" rel="noopener">Download Windows (.exe)</a>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
