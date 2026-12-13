@@ -535,8 +535,8 @@ body {
 }
 
 .shiny-box img {
-  width: 74px;
-  height: 74px;
+  width: 80px;
+  height: 80px;
   image-rendering: pixelated;
   object-fit: contain;
 }

@@ -37,6 +37,8 @@
     if (num === 0) return "TM";
     if (num === 1) return "Breed";
     if (num === 2) return "Nivel:--";
+    if (num === 101) return "Tutor F/L";
+    if (num === 102) return "Tutor E";
     return `Nivel:${num}`;
   }
 
@@ -125,7 +127,7 @@
     $("window-title").textContent = `PokeDéx: ${p.nome}`;
     document.title = `PokeDéx: ${p.nome} — CaracaSoft`;
 
-    // Sprite
+    // Sprite (normal + shiny)
     const spriteImg = $("poke-sprite");
     if (p.sprite) {
       spriteImg.src = `assets/sprites/${p.sprite}`;
@@ -134,6 +136,18 @@
       spriteImg.src = "assets/icons/interrogacao.png";
       spriteImg.alt = "Sem imagem";
     }
+
+    document.querySelectorAll(".shiny-box img").forEach((img) => {
+      if (p.shiny) {
+        img.src = `assets/shiny/${p.shiny}`;
+        img.alt = `${p.nome} (Shiny)`;
+        img.parentElement.title = `${p.nome} (Shiny)`;
+      } else {
+        img.src = "assets/icons/interrogacao.png";
+        img.alt = "?";
+        img.parentElement.title = "Sem sprite Shiny";
+      }
+    });
 
     // Versions
     $("poke-versions").textContent = p.versoes.join("\n");
@@ -214,15 +228,18 @@
     $("hb-2-desc").textContent = h2 ? h2.desc : "";
 
     // Tab 5: Criação
-    if (p.machos > 0) {
-      $("cr-machos").textContent = `${formatNumberBR(p.machos)}%`;
-      $("cr-femeas").textContent = `${formatNumberBR(Math.max(0, 100 - p.machos))}%`;
-    } else {
+    if (p.id === 0) {
       $("cr-machos").textContent = "—";
       $("cr-femeas").textContent = "—";
+    } else if (p.machos === null || p.machos === undefined) {
+      $("cr-machos").textContent = "Sem gênero";
+      $("cr-femeas").textContent = "Sem gênero";
+    } else {
+      $("cr-machos").textContent = `${formatNumberBR(p.machos)}%`;
+      $("cr-femeas").textContent = `${formatNumberBR(100 - p.machos)}%`;
     }
-    $("cr-grupo1").textContent = EGG_GROUPS[p.grupo1] || String(p.grupo1);
-    $("cr-grupo2").textContent = EGG_GROUPS[p.grupo2] || String(p.grupo2);
+    $("cr-grupo1").textContent = p.grupo1 ? EGG_GROUPS[p.grupo1] || "" : "";
+    $("cr-grupo2").textContent = p.grupo2 ? EGG_GROUPS[p.grupo2] || "" : "";
     $("cr-passos").textContent = `${p.passos} passos para chocar um ovo`;
     $("cr-local").textContent = p.local || "";
   }
