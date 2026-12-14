@@ -198,7 +198,14 @@
       div.className = "list-row";
       div.dataset.slot = String(slotIdx);
       div.textContent = `${formatNivel(nivel)} - ${g.nome}`;
+      div.title = "Clique duplo para ver todos os Pokémon que aprendem este golpe";
       div.addEventListener("click", () => selectPokemonMove(slotIdx));
+      div.addEventListener("dblclick", () => {
+        selectedGlobalMoveId = golpeId;
+        globalMoveFilter = "";
+        $("golpes-filter").value = "";
+        openGolpesDialog();
+      });
       frag.appendChild(div);
     });
     moveListEl.innerHTML = "";
@@ -309,6 +316,7 @@
     const q = normalize(globalMoveFilter);
     const frag = document.createDocumentFragment();
     db.golpes.forEach((g) => {
+      if (!g.nome || !g.nome.trim()) return;
       if (q && !normalize(g.nome).includes(q) && !String(g.id).includes(q)) {
         return;
       }
@@ -593,7 +601,7 @@
       }
     });
 
-    // Golpes dialog filter
+    // Golpes dialog filter & keyboard navigation
     $("golpes-filter").addEventListener("input", (e) => {
       globalMoveFilter = e.target.value;
       renderGlobalMovesList();
@@ -601,14 +609,49 @@
     $("golpes-find-btn").addEventListener("click", () => {
       $("golpes-filter").focus();
     });
+    $("all-golpes-list").addEventListener("keydown", (e) => {
+      const rows = Array.from($("all-golpes-list").querySelectorAll(".list-row"));
+      if (!rows.length) return;
+      const curIdx = rows.findIndex((r) => Number(r.dataset.id) === selectedGlobalMoveId);
+      if (e.key === "ArrowDown") {
+        e.preventDefault();
+        const next = rows[Math.min(rows.length - 1, curIdx + 1)];
+        if (next) selectGlobalMove(Number(next.dataset.id), true);
+      } else if (e.key === "ArrowUp") {
+        e.preventDefault();
+        const prev = rows[Math.max(0, curIdx - 1)];
+        if (prev) selectGlobalMove(Number(prev.dataset.id), true);
+      }
+    });
+
+    // Clickable status bar learnset toggle (RS/E <-> FR/LG)
+    const statusDatasetEl = $("status-dataset");
+    statusDatasetEl.classList.add("clickable-status");
+    statusDatasetEl.title = "Clique para alternar entre Ruby/Saphire/Emerald e Fire Red/Leaf Green";
+    statusDatasetEl.addEventListener("click", () => {
+      setLearnsetMode(learnsetMode === "rs" ? "frlg" : "rs");
+    });
 
     // Find dialog events
     $("find-input").addEventListener("input", runFind);
     $("find-mode").addEventListener("change", runFind);
     $("find-input").addEventListener("keydown", (e) => {
-      if (e.key === "Enter") {
-        const first = $("find-results").querySelector(".list-row");
-        if (first) first.click();
+      const rows = Array.from($("find-results").querySelectorAll(".list-row"));
+      if (!rows.length) return;
+      const curIdx = rows.findIndex((r) => r.classList.contains("selected"));
+      if (e.key === "ArrowDown") {
+        e.preventDefault();
+        const nextIdx = Math.min(rows.length - 1, curIdx + 1);
+        rows.forEach((r, i) => r.classList.toggle("selected", i === nextIdx));
+        rows[nextIdx].scrollIntoView({ block: "nearest" });
+      } else if (e.key === "ArrowUp") {
+        e.preventDefault();
+        const prevIdx = Math.max(0, curIdx <= 0 ? 0 : curIdx - 1);
+        rows.forEach((r, i) => r.classList.toggle("selected", i === prevIdx));
+        rows[prevIdx].scrollIntoView({ block: "nearest" });
+      } else if (e.key === "Enter") {
+        const target = rows[curIdx >= 0 ? curIdx : 0];
+        if (target) target.click();
       }
     });
   }

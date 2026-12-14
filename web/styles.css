@@ -737,6 +737,15 @@ body {
   gap: 8px;
 }
 
+.clickable-status {
+  cursor: pointer;
+}
+
+.clickable-status:hover {
+  text-decoration: underline;
+  color: #004ea2;
+}
+
 /* Modal Backdrops & Dialogs */
 .win-modal-backdrop {
   position: fixed;
