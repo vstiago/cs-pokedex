@@ -469,6 +469,9 @@
       case "open-golpes":
         openGolpesDialog();
         break;
+      case "cache-offline":
+        cacheAllSpritesOffline();
+        break;
       case "open-about":
         $("about-backdrop").classList.remove("hidden");
         break;
@@ -667,6 +670,75 @@
         if (target) target.click();
       }
     });
+  }
+
+  let isCachingOffline = false;
+
+  async function cacheAllSpritesOffline() {
+    if (isCachingOffline || !db) return;
+    const statusEl = $("status-count");
+    if (!("caches" in window)) {
+      statusEl.textContent = "Cache offline indisponível neste navegador";
+      return;
+    }
+    isCachingOffline = true;
+    const urls = [];
+    const seen = new Set();
+    db.pokemons.forEach((p) => {
+      if (p.sprite) {
+        const u = `assets/sprites/${p.sprite}`;
+        if (!seen.has(u)) {
+          seen.add(u);
+          urls.push(u);
+        }
+      }
+      if (p.shiny) {
+        const u = `assets/shiny/${p.shiny}`;
+        if (!seen.has(u)) {
+          seen.add(u);
+          urls.push(u);
+        }
+      }
+    });
+
+    const total = urls.length;
+    let done = 0;
+    let failed = 0;
+    statusEl.textContent = `Baixando sprites offline: 0/${total}...`;
+
+    try {
+      const cache = await caches.open("cs-pokedex-v2.2");
+      const batchSize = 12;
+      for (let i = 0; i < urls.length; i += batchSize) {
+        const batch = urls.slice(i, i + batchSize);
+        await Promise.all(
+          batch.map(async (url) => {
+            try {
+              const existing = await cache.match(url);
+              if (!existing) {
+                const resp = await fetch(url);
+                if (resp.ok) await cache.put(url, resp);
+                else failed++;
+              }
+            } catch {
+              failed++;
+            } finally {
+              done++;
+            }
+          })
+        );
+        statusEl.textContent = `Baixando sprites offline: ${done}/${total}...`;
+      }
+      if (failed === 0) {
+        statusEl.textContent = `Offline pronto ✓ (${total} sprites em cache)`;
+      } else {
+        statusEl.textContent = `Offline parcial (${total - failed}/${total} sprites em cache)`;
+      }
+    } catch {
+      statusEl.textContent = "Erro ao salvar sprites offline";
+    } finally {
+      isCachingOffline = false;
+    }
   }
 
   async function init() {
