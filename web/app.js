@@ -684,4 +684,10 @@
     console.error("Erro ao carregar PokéDex:", err);
     $("p1-desc").textContent = "Erro ao carregar base de dados da PokéDex.";
   });
+
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    });
+  }
 })();
