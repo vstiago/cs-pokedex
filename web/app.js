@@ -22,8 +22,21 @@
     "Desconhecido",
   ];
 
+  function getPokemonOfTheDay(totalCount) {
+    const now = new Date();
+    const key = `${now.getFullYear()}-${now.getMonth() + 1}-${now.getDate()}`;
+    let hash = 2166136261;
+    for (let i = 0; i < key.length; i++) {
+      hash ^= key.charCodeAt(i);
+      hash = Math.imul(hash, 16777619);
+    }
+    // Pick from #1..#(totalCount-1), skipping #0 MISSINGNO
+    const usable = Math.max(1, totalCount - 1);
+    return (Math.abs(hash) % usable) + 1;
+  }
+
   let db = null;
-  let selectedPokeIdx = 9; // Blastoise (matches the classic SourceForge screenshot!)
+  let selectedPokeIdx = 1;
   let activeTab = "pokemon";
   let learnsetMode = "rs"; // 'rs' (Ruby/Saphire/Emerald) or 'frlg' (Fire Red/Leaf Green)
   let selectedMoveSlot = 0;
@@ -660,6 +673,7 @@
     bindEvents();
     const resp = await fetch("data/pokedex.json");
     db = await resp.json();
+    selectedPokeIdx = getPokemonOfTheDay(db.pokemons.length);
     readHash();
     renderPokeList();
     switchTab(activeTab);
