@@ -709,7 +709,7 @@
     statusEl.textContent = `Baixando sprites offline: 0/${total}...`;
 
     try {
-      const cache = await caches.open("cs-pokedex-v2.3");
+      const cache = await caches.open("cs-pokedex-v2.4");
       const batchSize = 12;
       for (let i = 0; i < urls.length; i += batchSize) {
         const batch = urls.slice(i, i + batchSize);
@@ -743,7 +743,43 @@
     }
   }
 
+  function isStandaloneMode() {
+    return (
+      (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
+      window.navigator.standalone === true
+    );
+  }
+
+  function syncStandaloneMode() {
+    const standalone = isStandaloneMode();
+    document.documentElement.classList.toggle("pwa-standalone", standalone);
+    return standalone;
+  }
+
+  function sizeStandaloneDesktopWindow() {
+    if (!isStandaloneMode()) return;
+    const isCoarse = window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
+    if (isCoarse || window.screen.availWidth < 640) return;
+    const chromeW = Math.max(0, window.outerWidth - window.innerWidth);
+    const chromeH = Math.max(0, window.outerHeight - window.innerHeight);
+    const targetW = Math.min(window.screen.availWidth, 650 + chromeW);
+    const targetH = Math.min(window.screen.availHeight, 384 + chromeH);
+    try {
+      window.resizeTo(targetW, targetH);
+    } catch {
+      // Ignore if the browser blocks programmatic resizing
+    }
+  }
+
   async function init() {
+    syncStandaloneMode();
+    if (window.matchMedia) {
+      const standaloneQuery = window.matchMedia("(display-mode: standalone)");
+      if (standaloneQuery.addEventListener) {
+        standaloneQuery.addEventListener("change", syncStandaloneMode);
+      }
+    }
+    requestAnimationFrame(sizeStandaloneDesktopWindow);
     bindEvents();
     const resp = await fetch("data/pokedex.json");
     db = await resp.json();
