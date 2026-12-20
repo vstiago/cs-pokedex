@@ -321,7 +321,9 @@
     $("golpes-backdrop").classList.remove("hidden");
     renderGlobalMovesList();
     selectGlobalMove(selectedGlobalMoveId, true);
-    $("golpes-filter").focus();
+    if (!window.matchMedia || !window.matchMedia("(pointer: coarse)").matches) {
+      $("golpes-filter").focus();
+    }
   }
 
   function renderGlobalMovesList() {
@@ -707,7 +709,7 @@
     statusEl.textContent = `Baixando sprites offline: 0/${total}...`;
 
     try {
-      const cache = await caches.open("cs-pokedex-v2.2");
+      const cache = await caches.open("cs-pokedex-v2.3");
       const batchSize = 12;
       for (let i = 0; i < urls.length; i += batchSize) {
         const batch = urls.slice(i, i + batchSize);

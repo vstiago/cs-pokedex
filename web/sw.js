@@ -1,5 +1,5 @@
 // CaracaSoft PokéDex — Offline-first Service Worker
-const CACHE_NAME = "cs-pokedex-v2.2";
+const CACHE_NAME = "cs-pokedex-v2.3";
 const APP_SHELL = [
   "./",
   "./index.html",
