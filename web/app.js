@@ -709,7 +709,7 @@
     statusEl.textContent = `Baixando sprites offline: 0/${total}...`;
 
     try {
-      const cache = await caches.open("cs-pokedex-v2.4");
+      const cache = await caches.open("cs-pokedex-v2.5");
       const batchSize = 12;
       for (let i = 0; i < urls.length; i += batchSize) {
         const batch = urls.slice(i, i + batchSize);
