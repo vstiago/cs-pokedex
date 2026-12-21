@@ -1144,52 +1144,43 @@ body {
   }
 }
 
-/* PWA Standalone Mode (installed app) */
-html.pwa-standalone,
-html.pwa-standalone body {
-  background: var(--win-face);
-}
+/* PWA Standalone Mode (installed desktop app only; mobile keeps classic floating window) */
+@media (min-width: 640px) and (pointer: fine) {
+  html.pwa-standalone,
+  html.pwa-standalone body {
+    background: var(--win-face);
+  }
 
-html.pwa-standalone .desktop {
-  padding: 0;
-  background: var(--win-face);
-  justify-content: flex-start;
-  align-items: stretch;
-  min-height: 100vh;
-  min-height: 100dvh;
-}
-
-html.pwa-standalone .main-window,
-html.pwa-standalone .main-window.expanded {
-  width: 100%;
-  max-width: none;
-  border: none;
-  border-radius: 0;
-  box-shadow: none;
-  display: flex;
-  flex-direction: column;
-}
-
-html.pwa-standalone .main-window > .win-body {
-  flex: 1;
-  min-height: 0;
-  display: flex;
-  flex-direction: column;
-}
-
-html.pwa-standalone .desktop-footer {
-  display: none;
-}
-
-/* Desktop standalone: use native OS titlebar and fill window */
-@media (min-width: 640px) {
   html.pwa-standalone .desktop {
+    padding: 0;
+    background: var(--win-face);
+    justify-content: flex-start;
+    align-items: stretch;
     height: 100vh;
+    min-height: 100vh;
   }
 
   html.pwa-standalone .main-window,
   html.pwa-standalone .main-window.expanded {
+    width: 100%;
+    max-width: none;
     height: 100%;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    display: flex;
+    flex-direction: column;
+  }
+
+  html.pwa-standalone .main-window > .win-body {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  html.pwa-standalone .desktop-footer {
+    display: none;
   }
 
   html.pwa-standalone #main-titlebar {
@@ -1211,29 +1202,5 @@ html.pwa-standalone .desktop-footer {
 
   html.pwa-standalone .golpes-dialog-body {
     height: min(360px, calc(100vh - 84px));
-  }
-}
-
-/* Mobile standalone: keep classic Windows titlebar for authentic retro feel */
-@media (max-width: 639px) {
-  html.pwa-standalone .main-window,
-  html.pwa-standalone .main-window.expanded {
-    min-height: 100vh;
-    min-height: 100dvh;
-  }
-
-  html.pwa-standalone #main-titlebar {
-    border-radius: 0;
-    padding-top: env(safe-area-inset-top);
-    height: calc(30px + env(safe-area-inset-top));
-  }
-
-  html.pwa-standalone .main-window > .win-body {
-    padding-bottom: calc(6px + env(safe-area-inset-bottom));
-  }
-
-  html.pwa-standalone .main-window .win-statusbar {
-    margin-top: auto;
-    padding-top: 6px;
   }
 }
