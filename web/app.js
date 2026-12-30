@@ -157,7 +157,7 @@
         img.parentElement.title = `${p.nome} (Shiny)`;
       } else {
         img.src = "assets/icons/interrogacao.png";
-        img.alt = "?";
+        img.alt = "Sem sprite Shiny";
         img.parentElement.title = "Sem sprite Shiny";
       }
     });
