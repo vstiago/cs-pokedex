@@ -147,7 +147,7 @@
       spriteImg.alt = p.nome;
     } else {
       spriteImg.src = "assets/icons/interrogacao.png";
-      spriteImg.alt = "Sem imagem";
+      spriteImg.alt = "Sem sprite";
     }
 
     document.querySelectorAll(".shiny-box img").forEach((img) => {
