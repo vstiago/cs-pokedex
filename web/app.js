@@ -147,7 +147,7 @@
       spriteImg.alt = p.nome;
     } else {
       spriteImg.src = "assets/icons/interrogacao.png";
-      spriteImg.alt = "Sem imagem";
+      spriteImg.alt = "Sem sprite";
     }
 
     document.querySelectorAll(".shiny-box img").forEach((img) => {
@@ -157,7 +157,7 @@
         img.parentElement.title = `${p.nome} (Shiny)`;
       } else {
         img.src = "assets/icons/interrogacao.png";
-        img.alt = "?";
+        img.alt = "Sem sprite Shiny";
         img.parentElement.title = "Sem sprite Shiny";
       }
     });
